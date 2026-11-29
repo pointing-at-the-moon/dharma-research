@@ -263,7 +263,7 @@ From P03 (Burning House) through P07 (Robe-Jewel and Topknot-Jewel), we have tra
 
 ## References
 
-All argumentation draws directly on Taishō Tripiṭaka primary sources. No modern Chinese Buddhist scholarship is cited as evidence (see PAPER_STYLE.md §2.1).
+All argumentation draws directly on Taishō Tripiṭaka primary sources. No modern Chinese Buddhist scholarship is cited as evidence.
 
 ### Sūtra & Śāstra Index
 

@@ -376,7 +376,7 @@ This is the slide into personalist theism — reading the Buddha as a subject wh
 
 ### Modern Scholarship
 
-This paper does not rely on modern scholarship as citational support; all arguments are grounded directly in the *Taishō* primary sources (see PAPER_STYLE.md §2.1 on citation principle).
+This paper does not rely on modern scholarship as citational support; all arguments are grounded directly in the *Taishō* primary sources.
 
 ### Sūtra & Śāstra Index
 

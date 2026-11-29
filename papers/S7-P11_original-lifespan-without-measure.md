@@ -291,7 +291,7 @@ The Lifespan chapter is often read as the highest evidence for "the *Lotus* is t
 > dimensional pen ends there. Deep-mind-faith is the work beyond the
 > line, the reader's own work.
 
-This failure-point marker was originally an S8-exclusive clause (PAPER_STYLE v2.1 §7.3); this paper is the first retroactive application of the S8 clause to S7, as an exception. The reason for the exception: the object of the Lifespan chapter (original-lifespan-without-measure) itself exceeds language, so the failure point here is not stylistic ornament but structural necessity. This exception does not automatically generalize to other S7 papers; it applies only to this paper, this once.
+This failure-point marker was originally an S8-exclusive clause (this series’ conventions); this paper is the first retroactive application of the S8 clause to S7, as an exception. The reason for the exception: the object of the Lifespan chapter (original-lifespan-without-measure) itself exceeds language, so the failure point here is not stylistic ornament but structural necessity. This exception does not automatically generalize to other S7 papers; it applies only to this paper, this once.
 
 ---
 

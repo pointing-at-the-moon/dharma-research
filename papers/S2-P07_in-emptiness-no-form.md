@@ -95,7 +95,7 @@ The *Mahāprajñāpāramitopadeśa*, fascicle 46, cites the *Mahāprajñāpāram
 
 The *Mahāprajñāpāramitopadeśa*, fascicle 37, further cites the sūtra:
 
-> "The eye-realm does not merge with emptiness, nor does emptiness merge with the eye-realm; up to: the consciousness-realm does not merge with emptiness, nor does emptiness merge with the consciousness-realm."[^4]
+> "The eye-realm does not merge with emptiness, nor does emptiness merge with the eye-realm; the form-realm does not merge with emptiness, nor does emptiness merge with the form-realm; the eye-consciousness-realm does not merge with emptiness, nor does emptiness merge with the eye-consciousness-realm; and so on up to: the mind-realm does not merge with emptiness, nor does emptiness merge with the mind-realm; the dharma-realm does not merge with emptiness, nor does emptiness merge with the dharma-realm; the mind-consciousness-realm does not merge with emptiness, nor does emptiness merge with the mind-consciousness-realm."[^4]
 
 Nāgārjuna comments: "These two dharmas are fundamentally empty." Emptiness and existence are not two things that can "merge" — if emptiness were empty and existence were existent, and the two then "combined," emptiness would still be a "thing" and existence would still be a "thing," no different from dualistic opposition. The emptiness that prajñā points to is not an emptiness opposed to existence, but the intrinsic nature of existence being empty.
 
@@ -471,7 +471,7 @@ This is the ultimate form of prajñā: illuminating everything, grasping nothing
 
 [^3]: *Mahāprajñāpāramitopadeśa* (大智度論), fasc. 46, "the eye — the eye is empty; such is its intrinsic nature," T25, No. 1509.
 
-[^4]: *Mahāprajñāpāramitopadeśa* (大智度論), fasc. 37, "the eye-realm does not merge with emptiness…," T25, No. 1509.
+[^4]: *Mahāprajñāpāramitopadeśa* (大智度論), fasc. 37, "the eye-realm does not merge with emptiness…," T25, No. 1509 (T25n1509 0334b29–0334c04).
 
 [^5]: *Mahāyānasaṃgrahabhāṣya* (攝大乘論釋), fasc. 1, citing *Saṃdhinirmocana Sūtra* Heart-Mind-Consciousness Chapter, "the ādāna-vijñāna as support and foundation…," T31, No. 1597.
 
