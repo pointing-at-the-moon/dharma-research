@@ -237,7 +237,7 @@ But that is for the next paper. Here and now, the outward-responsive logic of th
 
 ## References
 
-This paper does not rely on modern scholarship; all arguments are grounded directly in the Taishō canonical sources (cf. PAPER_STYLE.md §2.1).
+This paper does not rely on modern scholarship; all arguments are grounded directly in the Taishō canonical sources.
 
 ### Sūtra & Śāstra Index
 

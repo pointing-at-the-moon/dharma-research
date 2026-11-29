@@ -315,7 +315,7 @@ Following the present paper, the S7 series will proceed to the treatment of the 
 
 ## References
 
-This paper does not rely on modern secondary scholarship for its citations. All arguments are grounded directly in the primary texts of the Taishō canon (see *PAPER_STYLE.md* §2.1 on citation principles).
+This paper does not rely on modern secondary scholarship for its citations. All arguments are grounded directly in the primary texts of the Taishō canon.
 
 ### Sūtra & Śāstra Index
 
