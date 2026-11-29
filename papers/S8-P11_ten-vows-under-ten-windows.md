@@ -749,7 +749,7 @@ The formal argument for this small thesis belongs to the work of S8-P10 §VI. S8
 
 ### 6.3 Practice Guidance: The Concrete Daily Operation of the Ten Windows
 
-Per PAPER_STYLE convention, the conclusion must include "practice guidance" (so what for practice). This paper's practice guidance is extremely simple:
+Per this series’ conventions, the conclusion must include "practice guidance" (so what for practice). This paper's practice guidance is extremely simple:
 
 Starting tomorrow, in your daily practice, after completing each action, pause for one second and ask yourself one question—**"What is the inner structure of this action?"**
 
