@@ -95,11 +95,11 @@ The direct scriptural basis for "no increase, no decrease" appears most concentr
 
 > "Śāriputra! Those who hold the great wrong view are those who see the realm of beings as increasing, or see the realm of beings as decreasing."
 >
-> "Therefore, Śāriputra, there is no dharma body apart from the realm of beings, and no realm of beings apart from the dharma body; the realm of beings is the dharma body, and the dharma body is the realm of beings. Śāriputra, these two dharmas are one in meaning and different only in name."[^4]
+> "Therefore, Śāriputra, there is no dharma body apart from the realm of beings, and no realm of beings apart from the dharma body; the realm of beings is the dharma body, and the dharma body is the realm of beings. Śāriputra, these two dharmas are one in meaning and different in name."[^4]
 
 [^4]: *Anūnatvāpūrṇatva-nirdeśa Sūtra* (佛說不增不減經), trans. Bodhiruci, T16, No. 668 (T16n0668 0467b16–19). Later citation: Yongming Yanshou's *Zongjing lu* fascicle 17 quotes it as "Beings are the dharma body; the dharma body is beings. 'Beings' and 'dharma body' — the meaning is one, only the name differs" (眾生即法身，法身即眾生。眾生法身，義一名異; T48n2016 0509b15–16), an abridged paraphrase rather than the sūtra's own wording.
 
-The doctrinal impact of this sūtra is radical: the dharma body and the realm of beings are "one in meaning, different only in name." When beings attain buddhahood, the buddha-realm does not increase and the being-realm does not decrease. To perceive increase or decrease here, the Buddha directly judges as "the great wrong view."
+The doctrinal impact of this sūtra is radical: the dharma body and the realm of beings are "one in meaning, different in name." When beings attain buddhahood, the buddha-realm does not increase and the being-realm does not decrease. To perceive increase or decrease here, the Buddha directly judges as "the great wrong view."
 
 The *Vajra-ṛṣi-śāstra* (fascicle 9) further cites the *Mañjuśrī Prajñā Sūtra*:
 
