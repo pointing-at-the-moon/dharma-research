@@ -471,7 +471,7 @@ This is the ultimate form of prajñā: illuminating everything, grasping nothing
 
 [^3]: *Mahāprajñāpāramitopadeśa* (大智度論), fasc. 46, "the eye — the eye is empty; such is its intrinsic nature," T25, No. 1509.
 
-[^4]: *Mahāprajñāpāramitopadeśa* (大智度論), fasc. 37, "the eye-realm does not merge with emptiness…," T25, No. 1509 (T25n1509 0334b29–c04).
+[^4]: *Mahāprajñāpāramitopadeśa* (大智度論), fasc. 37, "the eye-realm does not merge with emptiness…," T25, No. 1509 (T25n1509 0334b29–0334c04).
 
 [^5]: *Mahāyānasaṃgrahabhāṣya* (攝大乘論釋), fasc. 1, citing *Saṃdhinirmocana Sūtra* Heart-Mind-Consciousness Chapter, "the ādāna-vijñāna as support and foundation…," T31, No. 1597.
 
