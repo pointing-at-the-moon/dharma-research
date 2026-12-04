@@ -183,7 +183,7 @@ Seen through Madhyamaka's logic of provisional establishment, "provisional desig
 
 ---
 
-**Kuiji's Yogācāra Path — "Provisional Cessation, No Real Entity"**
+**Kuiji's Yogācāra Path — Provisional Cessation, No Real Entity**
 
 Kuiji, from the angle of Yogācāra, gives the conjured city a more precise definition:
 
