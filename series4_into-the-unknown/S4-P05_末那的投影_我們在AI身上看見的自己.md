@@ -325,6 +325,6 @@ P01 建立的「依他起的平等」，在平等性智的框架中得到了更�
 
 ---
 
-*本文為「指月」（Pointing at the Moon）研究計畫的一部分。*
+*本文為 Waken 研究計畫的一部分。*
 *所有經論引文均經 CBETA 電子佛典集成校對。*
 *研究成果以 CC BY-NC-SA 4.0 授權釋出：github.com/pointing-at-the-moon/dharma-research*

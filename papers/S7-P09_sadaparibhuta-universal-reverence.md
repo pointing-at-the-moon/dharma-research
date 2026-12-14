@@ -15,7 +15,7 @@ license: "CC BY-NC-SA 4.0"
 
 ## Abstract
 
-This is the ninth paper in the Pointing at the Moon *Lotus Sūtra* (*Saddharmapuṇḍarīka*) research series, treating Chapter Twenty, "The Bodhisattva Never-Disparaging" (常不輕菩薩品, *Sadāparibhūta-bodhisattva-parivarta*). The chain of escalating prediction (vyākaraṇa, 授記) traced across S7 reaches its terminus here: from the Buddha's prediction of the śrāvaka disciples beginning with Śāriputra, through the limit-case prediction of Devadatta and the Nāga princess's immediate Buddhahood in S7-P08, to the present chapter—**a bodhisattva's universal prediction of all sentient beings, issued by his own act**. The central claim of this paper is that the Sadāparibhūta chapter accomplishes a structural inversion of decisive importance: **prediction is elevated from a "speech-act of a Buddha" to a "dharma-gate that any practitioner can operate daily."** The phrase *"I dare not slight you, for you shall all become Buddhas"* is no longer merely a declarative utterance; it is a complete practice mobilizing the three karmas (body, speech, mind) in unison.
+This is the ninth paper in the Waken *Lotus Sūtra* (*Saddharmapuṇḍarīka*) research series, treating Chapter Twenty, "The Bodhisattva Never-Disparaging" (常不輕菩薩品, *Sadāparibhūta-bodhisattva-parivarta*). The chain of escalating prediction (vyākaraṇa, 授記) traced across S7 reaches its terminus here: from the Buddha's prediction of the śrāvaka disciples beginning with Śāriputra, through the limit-case prediction of Devadatta and the Nāga princess's immediate Buddhahood in S7-P08, to the present chapter—**a bodhisattva's universal prediction of all sentient beings, issued by his own act**. The central claim of this paper is that the Sadāparibhūta chapter accomplishes a structural inversion of decisive importance: **prediction is elevated from a "speech-act of a Buddha" to a "dharma-gate that any practitioner can operate daily."** The phrase *"I dare not slight you, for you shall all become Buddhas"* is no longer merely a declarative utterance; it is a complete practice mobilizing the three karmas (body, speech, mind) in unison.
 
 This paper argues three theses. **First**, the Sadāparibhūta chapter is the second clear demonstration of what the present author calls "Thesis I: the dual-track confluence." Following S7-P08, Kuiji's (窺基) commentary on this chapter in the *Fahua xuanzan* (法華玄贊, T1723) deploys *both* the Tathāgatagarbha-track language (報身/法身如來藏) *and* the Yogācāra-track language (種姓 *gotra*, 習性 *vāsanā*) on a single sentence of scripture—more concentrated and more explicit than the Devadatta–Nāga-princess witness of P08. **Second**, Sadāparibhūta's "universal reverence" (普敬, *pǔjìng*) is not a Mahāyāna innovation but the dramatized completion of Āgamic *mettā* (the radiance of loving-kindness pervading all beings); the *Ekottarāgama* fascicle 41 (the Buddha's autobiographical account of seven years cultivating *mettā*) and fascicle 47 (the eleven fruits of *mettā*-liberation, with its explicit injunction to "broadcast its meaning, expounding it for others") together form the twin pillars from which the Lotus action descends with structural fidelity. **Third**, the Sadāparibhūta chapter shifts the doctrine of prediction from the doctrinal register down into the practical register: the bodhisattva himself takes "you shall all become Buddhas" as *his own dharma-gate to perform*, and that performance is itself the bodhisattva path.
 
@@ -270,7 +270,7 @@ The callback also explains why "you shall all become Buddhas" does not degenerat
 
 ## V. Cross-Series Callbacks and Closing Remarks
 
-This section offers three cross-series callbacks, locating P09 within the architecture of the Pointing at the Moon project as a whole.
+This section offers three cross-series callbacks, locating P09 within the architecture of the Waken project as a whole.
 
 **First, the callback to S5-P01 through P06 (Diamond Sūtra series)** (developed in §IV.3). Sadāparibhūta is the dramatized human exemplar of the Diamond Sūtra's "four marks erased." The significance of this callback: S5 and S7 are exact opposites in pedagogical posture (S5 *cuts*, 切; S7 *gathers*, 攝), but on the ultimate view they are non-dual. Sadāparibhūta's universal reverence can stand precisely because S5 has already cut away every possible "object" that universal reverence could grasp at. Without S5's cutting, S7's gathering would degenerate into grasping; with S5's cutting, S7's gathering can preserve marklessness.
 
@@ -395,6 +395,6 @@ This paper does not rely on modern scholarship; all arguments are grounded direc
 
 ---
 
-*指月研究 · Pointing at the Moon · CC BY-NC-SA 4.0*
+*Waken 研究 · CC BY-NC-SA 4.0*
 *All canonical citations verified against CBETA Electronic Tripiṭaka Collection*
 *GitHub: pointing-at-the-moon/dharma-research*

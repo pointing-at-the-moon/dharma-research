@@ -503,14 +503,14 @@ But the first step is simply this: **This morning, did you see yourself?**
 ### II. Modern Scholarship
 
 [^1]: Feynman, R. P., Leighton, R. B., & Sands, M. (1965). *The Feynman Lectures on Physics*, Vol. III. Addison-Wesley. Classic exposition of the double-slit experiment.
-[^2]: Shi Huijing (2026). "Yogācāra Positioning of Large Language Models." S1-P03 in the Point-to-the-moon series.
+[^2]: Shi Huijing (2026). "Yogācāra Positioning of Large Language Models." S1-P03 in the Waken series.
 [^3]: Yokoyama, Kōichi (2017). *Introduction to Yogācāra Thought* 唯識思想入門. Tokyo: Shunjūsha. Modern scholarly analysis of the five universal mental factors.
-[^17]: Shi Huijing (2026). "The Butterfly Effect of First Aspiration." S1-P01 in the Point-to-the-moon series.
-[^18]: Shi Huijing (2026). "First Generation of Bodhicitta and the Dharma Stream." S1-P02 in the Point-to-the-moon series.
+[^17]: Shi Huijing (2026). "The Butterfly Effect of First Aspiration." S1-P01 in the Waken series.
+[^18]: Shi Huijing (2026). "First Generation of Bodhicitta and the Dharma Stream." S1-P02 in the Waken series.
 [^24]: Beck, A. T. (1979). *Cognitive Therapy and Emotional Disorders*. New York: Penguin Books.
 [^25]: Kabat-Zinn, J. (1990). *Full Catastrophe Living: Using the Wisdom of Your Body and Mind to Face Stress, Pain, and Illness*. New York: Dell Publishing.
 [^26]: Hölzel, B. K., et al. (2011). Mindfulness practice leads to increases in regional brain gray matter density. *Psychiatry Research: Neuroimaging*, 191(1), 36–43.
-[^29]: Shi Huijing (2026). "AI Does Not Generate Merit." S1-P04 in the Point-to-the-moon series.
+[^29]: Shi Huijing (2026). "AI Does Not Generate Merit." S1-P04 in the Waken series.
 
 ### III. Sūtra & Śāstra Index
 
@@ -539,6 +539,6 @@ But the first step is simply this: **This morning, did you see yourself?**
 
 ---
 
-*This is S1-P06 in the Point-to-the-moon series, published under CC BY-NC-SA 4.0.*
+*This is S1-P06 in the Waken series, published under CC BY-NC-SA 4.0.*
 *Scriptural quotations verified against the CBETA Chinese Electronic Tripiṭaka Collection.*
 *Repository: github.com/pointing-at-the-moon/dharma-research*

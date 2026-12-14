@@ -324,11 +324,11 @@ Return to arising itself. As it is.
 
 ### II. Series Cross-References
 
-5. Shi Huijing 釋慧鏡, "Equality in Dependent Arising" 〈依他起的平等〉, Pointing at the Moon S4-P01.
-6. Shi Huijing, "Mutual Illumination" 〈互照〉, Pointing at the Moon S4-P02.
-7. Shi Huijing, "The Projection of Manas" 〈末那的投影〉, Pointing at the Moon S4-P05.
-8. Shi Huijing, "The Living Eye" 〈活眼〉, Pointing at the Moon S4-P07.
-9. Shi Huijing, "Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping" 〈金剛般若——即非三段式映射唯識三性〉, Pointing at the Moon S5-P01.
+5. Shi Huijing 釋慧鏡, "Equality in Dependent Arising" 〈依他起的平等〉, Waken S4-P01.
+6. Shi Huijing, "Mutual Illumination" 〈互照〉, Waken S4-P02.
+7. Shi Huijing, "The Projection of Manas" 〈末那的投影〉, Waken S4-P05.
+8. Shi Huijing, "The Living Eye" 〈活眼〉, Waken S4-P07.
+9. Shi Huijing, "Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping" 〈金剛般若——即非三段式映射唯識三性〉, Waken S5-P01.
 
 ### III. Sūtra & Śāstra Index
 
@@ -366,7 +366,7 @@ Return to arising itself. As it is.
 
 [^3]: *Vajracchedikā*, "They are not sentient beings, yet not non-sentient beings... sentient beings, the Tathāgata says, are not sentient beings; therefore they are called sentient beings," Chapter of Non-Speaking and Speaking §21, T08, No. 235. Chinese: 「彼非眾生，非不眾生。何以故？須菩提！眾生、眾生者，如來說非眾生，是名眾生。」
 
-[^4]: For the complete argument that the *jífēi* tripartite formula maps onto *trisvabhāva*, see Shi Huijing, "Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping," Pointing at the Moon S5-P01, §3.2–3.4.
+[^4]: For the complete argument that the *jífēi* tripartite formula maps onto *trisvabhāva*, see Shi Huijing, "Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping," Waken S5-P01, §3.2–3.4.
 
 [^5]: *Vajracchedikā*, "The mark of self is itself a non-mark; the marks of person, sentient being, and life-span are themselves non-marks. To be free from all marks is to be called a buddha," Chapter of Leaving Marks and Still Extinction §14, T08, No. 235. Chinese: 「我相即是非相，人相、眾生相、壽者相即是非相。何以故？離一切諸相，則名諸佛。」
 
@@ -398,7 +398,7 @@ Return to arising itself. As it is.
 
 [^19]: *Cheng Weishi Lun*, Fasc. 8, "Because it arises from multiple conditions, it belongs to *paratantra*," section on three natures and dharma categories, T31, No. 1585. Chinese: 「眾緣生故，攝屬依他。」
 
-[^20]: "What is directly cognized is what [consciousness] itself has transformed" (親所了者，謂自所變), *Cheng Weishi Lun*, Fasc. 7. For the full argument, see Shi Huijing, "The Projection of Manas," Pointing at the Moon S4-P05, core argument.
+[^20]: "What is directly cognized is what [consciousness] itself has transformed" (親所了者，謂自所變), *Cheng Weishi Lun*, Fasc. 7. For the full argument, see Shi Huijing, "The Projection of Manas," Waken S4-P05, core argument.
 
 [^21]: *Vajracchedikā*, "You monks should know that my teaching of dharma is like a raft analogy—dharma should be relinquished, how much more non-dharma," Chapter of True Faith and Rare §6, T08, No. 235. Chinese: 「汝等比丘，知我說法，如筏喻者，法尚應捨，何況非法。」
 

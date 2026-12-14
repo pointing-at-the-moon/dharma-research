@@ -331,8 +331,8 @@ The person who does not know this is still looking outside.
 [^17]: Brickman, P. and Campbell, D. T. "Hedonic Relativism and Planning the Good Society." In *Adaptation-Level Theory*, 1971.
 [^18]: Brickman, P., Coates, D., and Janoff-Bulman, R. "Lottery Winners and Accident Victims: Is Happiness Relative?" *JPSP* 36.8 (1978).
 [^19]: The Buddha accepting the cowherd woman's milky rice offering is recorded in the *Guoqu Xianzai Yinguo Jing* 《過去現在因果經》 and other biographical literature. His partaking of food after awakening is recorded in various Vinaya texts.
-[^20]: Shi Huijing 釋慧鏡, "Awareness Is the Turning Point — Manaskāra and the Quantum Observer Effect in Contemplative Doctrine" 「覺察即轉向——作意心所與量子觀測者效應的修行義理」, Point-to-the-moon dharma-research, 2026.
-[^21]: Shi Huijing 釋慧鏡, "Deep into the Causal Chain — Shaping Your Future" 「深入因果鏈——決定你的未來」, Point-to-the-moon dharma-research, 2026.
+[^20]: Shi Huijing 釋慧鏡, "Awareness Is the Turning Point — Manaskāra and the Quantum Observer Effect in Contemplative Doctrine" 「覺察即轉向——作意心所與量子觀測者效應的修行義理」, Waken dharma-research, 2026.
+[^21]: Shi Huijing 釋慧鏡, "Deep into the Causal Chain — Shaping Your Future" 「深入因果鏈——決定你的未來」, Waken dharma-research, 2026.
 
 ---
 

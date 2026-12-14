@@ -35,7 +35,7 @@ When the Heart Sūtra reaches "The true mark of all dharmas is: no arising, no c
 
 The preceding passages — from Avalokiteśvara's practice (S2-P02) through the deep practice of prajñāpāramitā (S2-P03) to the illumination that the five aggregates are empty (S2-P04/P05) — constitute a progressive deconstruction: the substantiality of form is dissolved, the self-nature of feeling, perception, formations, and consciousness is penetrated, until prajñā wisdom has seen through all appearances.[^1]
 
-[^1]: Shi Huijing, "The Avalokiteśvara Awakening Loop," Pointing at the Moon S2-P02; "Going Deep: Inward into the Formations," S2-P03.
+[^1]: Shi Huijing, "The Avalokiteśvara Awakening Loop," Waken S2-P02; "Going Deep: Inward into the Formations," S2-P03.
 
 But deconstruction is not the goal. The terminus of prajñā is not "everything is empty" — that would merely be another attachment, substituting emptiness-attachment for form-attachment. What prajñā truly points to is that which cannot be deconstructed.
 
@@ -329,7 +329,7 @@ Second, the phase transitions of water are passive — temperature and pressure 
 
 Third, the "simultaneous coexistence" of the triple point cannot be extended to "the Buddha simultaneously exists across past, present, and future in infinite dimensions." Speculating about higher dimensions from the standpoint of four-dimensional cognition has no epistemological basis. The doctrine that the dharma body transcends the three times has already been established through pure doctrinal reasoning in S1-P02,[^24] and does not require the dimensional concepts of physics.
 
-[^24]: Shi Huijing, "Bodhicitta and Dharma-Flow," Pointing at the Moon S1-P02.
+[^24]: Shi Huijing, "Bodhicitta and Dharma-Flow," Waken S1-P02.
 
 ---
 
@@ -381,11 +381,11 @@ This is why "deeply practicing prajñāpāramitā" is so critical. What you are 
 
 ### Related Papers
 
-- Shi Huijing, "The Heart Sūtra Title as Teaching," Pointing at the Moon S2-P01.
-- Shi Huijing, "The Avalokiteśvara Awakening Loop," Pointing at the Moon S2-P02.
-- Shi Huijing, "Going Deep: Inward into the Formations," Pointing at the Moon S2-P03.
-- Shi Huijing, "Bodhicitta and Dharma-Flow," Pointing at the Moon S1-P02.
-- Shi Huijing, "Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping," Pointing at the Moon S5-P01.
+- Shi Huijing, "The Heart Sūtra Title as Teaching," Waken S2-P01.
+- Shi Huijing, "The Avalokiteśvara Awakening Loop," Waken S2-P02.
+- Shi Huijing, "Going Deep: Inward into the Formations," Waken S2-P03.
+- Shi Huijing, "Bodhicitta and Dharma-Flow," Waken S1-P02.
+- Shi Huijing, "Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping," Waken S5-P01.
 
 ---
 

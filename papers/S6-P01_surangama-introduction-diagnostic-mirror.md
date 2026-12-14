@@ -494,7 +494,7 @@ This is the entry point for S6-P02.
 
 ---
 
-*Pointing at the Moon · S6-P01 · Introduction to the Śūraṅgama Sūtra: The Practitioner's Diagnostic Mirror · Version 1.1 · 2026*
+*Waken · S6-P01 · Introduction to the Śūraṅgama Sūtra: The Practitioner's Diagnostic Mirror · Version 1.1 · 2026*
 *The true nature of all dharmas is originally thus.*
 
 ---

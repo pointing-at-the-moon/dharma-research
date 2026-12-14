@@ -573,5 +573,5 @@ Heidegger, Martin. *Being and Time*. Translated by John Macquarrie and Edward Ro
 ---
 
 *All scriptural citations in this study have been verified against the CBETA Chinese Electronic Tripiṭaka Collection.*
-*Licensed under CC BY-NC-SA 4.0 | Pointing at the Moon 指月*
+*Licensed under CC BY-NC-SA 4.0 | Waken*
 *GitHub: pointing-at-the-moon/dharma-research*

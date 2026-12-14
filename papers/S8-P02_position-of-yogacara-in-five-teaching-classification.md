@@ -36,7 +36,7 @@ The first time a contemporary reader opens Fazang's *Treatise on the Distinct Do
                  └─── Lesser Vehicle
 ```
 
-Once that staircase is drawn, several conclusions follow almost automatically. The Round Teaching sits above the Sudden, the Sudden above the Final, the Final above the Initial. *Avataṃsaka* surpasses *tathāgatagarbha*; *tathāgatagarbha* surpasses Yogācāra; Yogācāra surpasses the Lesser Vehicle. Within the *Pointing at the Moon* research project, the entire S3 series on the *Treatise on the Hundred Dharmas (Bai-fa Ming-men Lun)* stands at the Initial Teaching tier. On the staircase reading, S3 is precisely the position S8 will eventually leave behind — "the place that *Avataṃsaka* will lead you out of."
+Once that staircase is drawn, several conclusions follow almost automatically. The Round Teaching sits above the Sudden, the Sudden above the Final, the Final above the Initial. *Avataṃsaka* surpasses *tathāgatagarbha*; *tathāgatagarbha* surpasses Yogācāra; Yogācāra surpasses the Lesser Vehicle. Within the *Waken* research project, the entire S3 series on the *Treatise on the Hundred Dharmas (Bai-fa Ming-men Lun)* stands at the Initial Teaching tier. On the staircase reading, S3 is precisely the position S8 will eventually leave behind — "the place that *Avataṃsaka* will lead you out of."
 
 If that reading were correct, the present author would have to retract three years of work on S3. The eight-consciousness model, the fifty-one mental factors, the four conditions, the three natures — all of these would be a too-fine-grained, too-analytic, too-"initial" set of distinctions, dissolved at the Round Teaching level into the unimpeded mutual interpenetration of phenomena (事事無礙).
 
@@ -168,7 +168,7 @@ Yogācāra's suchness is "inert" (凝然) — unmoving, not participating in dep
 
 Here Fazang names Xuanzang — the founding patriarch of Chinese Yogācāra — explicitly, and observes that Xuanzang's classificatory pedagogy reaches at most "the Initial and Final teachings within the three vehicles" and does not encompass the *Avataṃsaka*'s distinct one vehicle at all. In other words, **from Fazang's perspective, the founding patriarch of Yogācāra had not even completed the Final Teaching's territory in his classificatory pedagogy, let alone the Round Teaching**. This is why Yogācāra, in Fazang's system, sits at the Initial Teaching, not the Final.
 
-The five proofs together yield an unequivocal conclusion: **in Fazang's classificatory pedagogy, Yogācāra is the Initial Teaching**. The Final Teaching is the *tathāgatagarbha* corpus. If anywhere in the *Pointing at the Moon* research project an earlier text loosely associated "Yogācāra" with "Final Teaching," the present paper formally corrects that association.
+The five proofs together yield an unequivocal conclusion: **in Fazang's classificatory pedagogy, Yogācāra is the Initial Teaching**. The Final Teaching is the *tathāgatagarbha* corpus. If anywhere in the *Waken* research project an earlier text loosely associated "Yogācāra" with "Final Teaching," the present paper formally corrects that association.
 
 #### 2.C.3 The Common One Vehicle and the Distinct One Vehicle: The Container Framework in the Patriarch's Own Words
 
@@ -342,7 +342,7 @@ The four argumentative subsections (3.1 the restated thesis, 3.2 audience cosmol
 
 #### The Reader's Unnoticed Reorientation
 
-Set aside, for a moment, the argumentative details of §3.1 through §3.4 and perform a simple introspective experiment. If you are a reader who has followed the *Pointing at the Moon* research project through S1 (Faith), S2 (Understanding — the *Heart Sūtra*), S3 (Practice — the *Hundred Dharmas*), S4 (Inquiry — AI and the Dharma), S5 (Cutting — the *Diamond Sūtra*), S6 (Illumination — the *Śūraṅgama*), S7 (Embracing — the *Lotus Sūtra*), and have now arrived at S8 (Manifestation — the *Avataṃsaka*), please answer this question honestly:
+Set aside, for a moment, the argumentative details of §3.1 through §3.4 and perform a simple introspective experiment. If you are a reader who has followed the *Waken* research project through S1 (Faith), S2 (Understanding — the *Heart Sūtra*), S3 (Practice — the *Hundred Dharmas*), S4 (Inquiry — AI and the Dharma), S5 (Cutting — the *Diamond Sūtra*), S6 (Illumination — the *Śūraṅgama*), S7 (Embracing — the *Lotus Sūtra*), and have now arrived at S8 (Manifestation — the *Avataṃsaka*), please answer this question honestly:
 
 **When you now utter the line "*Namo Original Teacher Śākyamuni Buddha*," is what is actually happening in your mind the same thing that was happening three years ago, when you uttered the same line before encountering this research project?**
 
@@ -648,7 +648,7 @@ S8-P03 (*Cultivating Offerings Far and Wide · The Gate of the Mutually Self-Det
 
 [^5]: *Avataṃsaka-sūtra* (forty-fascicle recension), fascicle 40, *Practices and Vows of Samantabhadra* (〈入不思議解脫境界普賢行願品〉), the section on the second of the great vows: "言稱讚如來者：所有盡法界、虛空界十方三世一切剎土所有極微一一塵中，皆有一切世界極微塵數佛......" *Taishō* vol. 10, no. 293.
 
-[^6]: The "same word, different sense" principle is the methodological convention formally established in S3-SUP01 (*The Four Aids of Penetration*) of the *Pointing at the Moon* research project: when the same word appears both in the early canon and in Mahāyāna scriptural-treatise literature, one must be alert to the possibility that the word carries different functional content at different epistemic levels in the two contexts, and not simply equate the two. The S8 series automatically activates this principle whenever §2.A treats an Āgama leakage.
+[^6]: The "same word, different sense" principle is the methodological convention formally established in S3-SUP01 (*The Four Aids of Penetration*) of the *Waken* research project: when the same word appears both in the early canon and in Mahāyāna scriptural-treatise literature, one must be alert to the possibility that the word carries different functional content at different epistemic levels in the two contexts, and not simply equate the two. The S8 series automatically activates this principle whenever §2.A treats an Āgama leakage.
 
 [^7]: *Treatise*, fascicle 1, on "the holy teachings, in their ten-thousand differentiations, are essentially of five kinds": "聖教萬差要唯有五。一小乘教。二大乘始教。三終教。四頓教。五圓教。初一即愚法二乘教。後一即別教一乘。" *Taishō* vol. 45, no. 1866.
 
@@ -694,5 +694,5 @@ S8-P03 (*Cultivating Offerings Far and Wide · The Gate of the Mutually Self-Det
 
 *The Buddhist primary sources cited in this study are based on the CBETA Chinese Electronic Tripiṭaka Collection.*
 
-*Released under CC BY-NC-SA 4.0 · Shi Huijing · Pointing at the Moon Research*
+*Released under CC BY-NC-SA 4.0 · Shi Huijing · Waken Research*
 *GitHub: pointing-at-the-moon/dharma-research · YouTube: @PointingattheMoon*

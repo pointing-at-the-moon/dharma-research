@@ -16,7 +16,7 @@ license: "CC BY-NC-SA 4.0"
 
 ## Abstract
 
-The Diamond Sūtra is not a philosophical treatise awaiting comprehension. It is a mirror. A mirror teaches you nothing, does nothing to you — it simply reflects you as you are. You either see it or you don't. There is no middle ground, no way to fake it. This paper argues that the Diamond Sūtra's overall structure exhibits the defining characteristic of a Chan (Zen) kōan — mirror reflection rather than knowledge transmission — and takes the Sixth Patriarch Huineng's instantaneous awakening upon hearing "give rise to a mind that abides nowhere" as its central case study, demonstrating how the same mirror reveals different people. On this basis, the paper presents the Pointing-at-the-Moon project's methodological declaration: reverse-engineering the pedagogy — asking not "what does the sūtra say?" but "what does the sūtra do to its reader?" It further argues that each paper in the project is itself a jífēi structure (§III Core Argument = X; §V Middle Way Correction = is not X; the reader's post-reading cognition = is called X), and that the project's eight-series arc is a macro-scale Diamond Sūtra. The Middle Way Correction section frankly acknowledges: a paper that uses conceptual analysis on an anti-conceptual text is itself exactly the kind of behavior the Diamond Sūtra is designed to illuminate — but that is no reason not to write it. The raft analogy teaches: tools may be used, then set down.
+The Diamond Sūtra is not a philosophical treatise awaiting comprehension. It is a mirror. A mirror teaches you nothing, does nothing to you — it simply reflects you as you are. You either see it or you don't. There is no middle ground, no way to fake it. This paper argues that the Diamond Sūtra's overall structure exhibits the defining characteristic of a Chan (Zen) kōan — mirror reflection rather than knowledge transmission — and takes the Sixth Patriarch Huineng's instantaneous awakening upon hearing "give rise to a mind that abides nowhere" as its central case study, demonstrating how the same mirror reveals different people. On this basis, the paper presents the Waken project's methodological declaration: reverse-engineering the pedagogy — asking not "what does the sūtra say?" but "what does the sūtra do to its reader?" It further argues that each paper in the project is itself a jífēi structure (§III Core Argument = X; §V Middle Way Correction = is not X; the reader's post-reading cognition = is called X), and that the project's eight-series arc is a macro-scale Diamond Sūtra. The Middle Way Correction section frankly acknowledges: a paper that uses conceptual analysis on an anti-conceptual text is itself exactly the kind of behavior the Diamond Sūtra is designed to illuminate — but that is no reason not to write it. The raft analogy teaches: tools may be used, then set down.
 
 **摘要**
 
@@ -172,7 +172,7 @@ The distance itself is not a bad thing. Seeing the distance is where practice be
 
 S5-P01 proposes two different trisvabhāva mappings of the jífēi formula. The listener mapping reads "speaks of → parikalpita, is not → paratantra, is called → pariniṣpanna" (Kuiji's T1700 reads the sūtra through the three natures but contains no such three-segment correspondence; this is the author's interpretation); Pointing at the Moon maps "X → paratantra, is not → negation of parikalpita, is called → pariniṣpanna."[^4] Why the difference?
 
-[^4]: See Shi Huijing, "Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping," Pointing at the Moon S5-P01, §3.2–§3.4.
+[^4]: See Shi Huijing, "Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping," Waken S5-P01, §3.2–§3.4.
 
 Because they speak to people at different levels.
 
@@ -204,7 +204,7 @@ This way of framing the question is itself a methodological stance: it presuppos
 
 ### 4.2 Each Paper Is Itself a Jífēi Structure
 
-Every paper in the Pointing-at-the-Moon project replicates the jífēi structure at the level of composition:
+Every paper in the Waken project replicates the jífēi structure at the level of composition:
 
 §III "Core Argument" = X — establishing a clear doctrinal framework. The reader acquires a map here: trisvabhāva mapping, kōan mirror, pedagogical reverse-engineering. This framework is useful, is real — it is not false.
 
@@ -238,7 +238,7 @@ The Diamond Sūtra's power as a kōan lies in its being a mirror — the reader 
 
 ### 4.5 The Honest Boundary of Knowledge and Realization
 
-Every paper in the Pointing-at-the-Moon project operates within the domain of knowledge. What academic papers can do is limited to conceptual analysis, structural identification, and doctrinal comparison — all of which are knowledge.
+Every paper in the Waken project operates within the domain of knowledge. What academic papers can do is limited to conceptual analysis, structural identification, and doctrinal comparison — all of which are knowledge.
 
 But every paper must also mark the existence of realization and then acknowledge that it cannot reach there.
 
@@ -330,7 +330,7 @@ First, the Diamond Sūtra is a mirror — you either see it or you don't. The de
 
 Second, the Sixth Patriarch's instantaneous awakening upon hearing "give rise to a mind that abides nowhere" occurred not because this line possesses magical power, but because his practice had already brought him to the threshold. Shenxiu's and Huineng's different responses to the same mirror — "diligently polish it always" versus "originally there is not a single thing" — constitute the most complete historical case study of the kōan mirror: the same mirror reveals different people.
 
-Third, the Pointing-at-the-Moon project's methodology is reverse-engineering the pedagogy: asking not "what does the sūtra say?" but "what does the sūtra do to its reader?" The answer to this question varies by person — just as the image in a mirror varies by person — but the mirror's structure can be identified.
+Third, the Waken project's methodology is reverse-engineering the pedagogy: asking not "what does the sūtra say?" but "what does the sūtra do to its reader?" The answer to this question varies by person — just as the image in a mirror varies by person — but the mirror's structure can be identified.
 
 Fourth, each paper in the project is itself a jífēi structure: §III Core Argument = X; §V Middle Way Correction = is not X; the reader's post-reading cognition = is called X. The eight-series macro-architecture — S1–S3 construction, S5 the cut, S6–S8 re-establishment — is a macro-scale Diamond Sūtra.
 
@@ -384,7 +384,7 @@ AI as the kōan mirror of the digital age — AI holds all knowledge but possess
 
 ---
 
-*Pointing at the Moon · S5-P02 · The Kōan Mirror: Pedagogical Architecture of the Diamond Sūtra and the Zhǐyuè Method · Version 1.1 · 2026*
+*Waken · S5-P02 · The Kōan Mirror: Pedagogical Architecture of the Diamond Sūtra and the Zhǐyuè Method · Version 1.1 · 2026*
 *The true nature of all dharmas — as it has always been.*
 
 ---

@@ -539,5 +539,5 @@ Vygotsky, Lev S. *Mind in Society: The Development of Higher Psychological Proce
 ---
 
 *All Buddhist scripture citations in this paper have been verified against the CBETA Chinese Electronic Tripiṭaka Collection.*
-*Licensed under CC BY-NC-SA 4.0 | Pointing at the Moon 指月*
+*Licensed under CC BY-NC-SA 4.0 | Waken*
 *GitHub: pointing-at-the-moon/dharma-research*

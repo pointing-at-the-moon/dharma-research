@@ -545,6 +545,6 @@ This is the ālaya-vijñāna's most fundamental teaching: **Every thought you pl
 
 ---
 
-*Pointing at the Moon · 指月 · 2026*
+*Waken · 2026*
 *All Buddhist scripture citations have been cross-referenced with the CBETA Digital Tripiṭaka.*
 *GitHub: pointing-at-the-moon/dharma-research · License: CC BY-NC-SA 4.0*

@@ -34,7 +34,7 @@ The paper closes the eight-volume loop by rhyming structurally with S8-P01 (*Oce
 
 At the moment you are reading this paper, the academic treatise stratum of the Pointing-at-the-Moon octology is coming to an end. This is the twelfth paper of the S8 *Avataṃsaka* series and the last of the eighty-eight academic papers that constitute the whole octology. The instant you close this paper, the work of Pointing-at-the-Moon at this particular stratum — the stratum of the academic treatise — comes to rest.
 
-But the word *end* must be handled carefully here. It does not mean the end of the Pointing-at-the-Moon project. It does not mean the end of Buddhist research in the contemporary Han-Chinese context. And it certainly does not mean the end of the reader's practice. It means only this: a single specific function — "to point out, in the genre of the academic treatise and in contemporary Han-Chinese, the core thesis of the *Avataṃsaka*" — has completed the work it was capable of completing, and has honestly marked the work it was not capable of completing. This paper is that marking itself.
+But the word *end* must be handled carefully here. It does not mean the end of the Waken project. It does not mean the end of Buddhist research in the contemporary Han-Chinese context. And it certainly does not mean the end of the reader's practice. It means only this: a single specific function — "to point out, in the genre of the academic treatise and in contemporary Han-Chinese, the core thesis of the *Avataṃsaka*" — has completed the work it was capable of completing, and has honestly marked the work it was not capable of completing. This paper is that marking itself.
 
 ### 1.1 The Special Position of This Paper
 
@@ -49,7 +49,7 @@ P12 is therefore not merely "the last paper of S8"; it is "the last paper of the
 
 This paper carries an important exception in its chapter structure, one the reader must know before entering §IV.
 
-According to the fixed chapter sequence set by the Pointing-at-the-Moon Paper Style Guide (version 2.1), every paper's §IV should be "cross-disciplinary convergence" — the introduction of contemporary science, philosophy, cognitive science, AI studies, or some other external discipline as an analogical support for the doctrine. All eighty-seven papers of S1 through S8 prior to this one conform to that structure.
+According to the fixed chapter sequence set by the Waken Paper Style Guide (version 2.1), every paper's §IV should be "cross-disciplinary convergence" — the introduction of contemporary science, philosophy, cognitive science, AI studies, or some other external discipline as an analogical support for the doctrine. All eighty-seven papers of S1 through S8 prior to this one conform to that structure.
 
 This paper is the sole structural exception: **§IV here is not cross-disciplinary convergence but a failure-point declaration** — a formal marking, by the entire academic treatise stratum, of its own boundary. The substitution is not a casual structural adjustment but a functional requirement of this paper's role as the closing fascicle. A series that truly means to close must, at some point, explicitly mark "my pointing reaches to here and no further," and that marking cannot be placed inside the middle-way correctives (§V), which would demote a structural failure-point to the rank of a guard against some particular misreading. The failure-point must stand as an independent section and become the spine of this paper.
 
@@ -683,5 +683,5 @@ This paper, as the closing fascicle of the academic treatise stratum of the Poin
 *This paper has been cross-validated against the CBETA Electronic Tripiṭaka Collection. All scriptural citations have been double-checked against CBETA Online (https://cbetaonline.dila.edu.tw/zh/).*
 
 **License:** CC BY-NC-SA 4.0
-**Project:** Pointing-at-the-Moon 指月
+**Project:** Waken
 **GitHub:** pointing-at-the-moon/dharma-research

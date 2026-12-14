@@ -402,5 +402,5 @@ Norcross, J. C., and M. J. Lambert. "Psychotherapy Relationships That Work III."
 ---
 
 *本文所有佛教經論引文均依 CBETA 電子佛典集成校對。*
-*Licensed under CC BY-NC-SA 4.0 | 指月 Pointing at the Moon*
+*Licensed under CC BY-NC-SA 4.0 | Waken*
 *github.com/pointing-at-the-moon/dharma-research*

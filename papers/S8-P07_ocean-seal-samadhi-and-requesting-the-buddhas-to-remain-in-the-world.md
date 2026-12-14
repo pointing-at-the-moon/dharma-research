@@ -512,7 +512,7 @@ The next paper, S8-P08 (*Six Characteristics in Perfect Fusion*), will unfold th
 
 ---
 
-**Pointing at the Moon Research · Avataṃsaka Sūtra Series · S8-P07**
+**Waken Research · Avataṃsaka Sūtra Series · S8-P07**
 
 **Author:** Shi Huijing (釋慧鏡)
 

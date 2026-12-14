@@ -805,6 +805,6 @@ Next, we turn to the fifth category of mental factors — the twenty subsidiary 
 
 *All Buddhist canonical citations verified against CBETA Digital Tripiṭaka.*
 
-*Pointing at the Moon · 指月 · 2026*
+*Waken · 2026*
 *GitHub: [pointing-at-the-moon/dharma-research](https://github.com/pointing-at-the-moon/dharma-research)*
 *CC BY-NC-SA 4.0*

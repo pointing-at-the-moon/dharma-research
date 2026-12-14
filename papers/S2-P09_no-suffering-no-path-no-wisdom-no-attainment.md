@@ -426,10 +426,10 @@ Yet "letting go" sounds easy but doing it triggers the deepest fear on the path.
 
 ### III. Related Papers
 
-- Shi Huijing, "Illuminating the Emptiness of the Five Aggregates." Pointing at the Moon S2-P04.
-- Shi Huijing, "The True Mark of All Dharmas: This Mind, Unborn and Unceasing." Pointing at the Moon S2-P06.
-- Shi Huijing, "Ignorance as Perceptual Inversion." Pointing at the Moon S2-P08.
-- Shi Huijing, "Deep into the Causal Chain." Pointing at the Moon S1-P07.
+- Shi Huijing, "Illuminating the Emptiness of the Five Aggregates." Waken S2-P04.
+- Shi Huijing, "The True Mark of All Dharmas: This Mind, Unborn and Unceasing." Waken S2-P06.
+- Shi Huijing, "Ignorance as Perceptual Inversion." Waken S2-P08.
+- Shi Huijing, "Deep into the Causal Chain." Waken S1-P07.
 
 ---
 

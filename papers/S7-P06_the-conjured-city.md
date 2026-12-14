@@ -487,6 +487,6 @@ This paper does not rely on modern scholarship as citational support; all argume
 
 ---
 
-*Pointing at the Moon · Dharma Research · CC BY-NC-SA 4.0*
+*Waken · Dharma Research · CC BY-NC-SA 4.0*
 *All primary-source citations verified against CBETA electronic Tripiṭaka.*
 *GitHub: pointing-at-the-moon/dharma-research*

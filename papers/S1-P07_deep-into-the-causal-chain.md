@@ -395,7 +395,7 @@ But the premise is—you must, like the farmer, plant first.
 [^16]: Carey, N. *The Epigenetics Revolution.* Columbia University Press, 2012, Ch. 1.
 [^17]: Jablonka, E. and Lamb, M. J. *Evolution in Four Dimensions.* MIT Press, 2014, Ch. 4.
 [^18]: Yehuda, R. et al. "Holocaust Exposure Induced Intergenerational Effects on FKBP5 Methylation." *Biological Psychiatry* 80.5 (2016): 372–380.
-[^19]: 釋慧鏡，「覺察即轉向——作意心所與量子觀測者效應的修行義理」，指月 dharma-research，2026。Shi Huijing, "Awareness as Turning Point—Manaskāra and the Quantum Observer Effect in Buddhist Practice," Point-to-the-moon dharma-research, 2026.
+[^19]: 釋慧鏡，「覺察即轉向——作意心所與量子觀測者效應的修行義理」，Waken dharma-research，2026。Shi Huijing, "Awareness as Turning Point—Manaskāra and the Quantum Observer Effect in Buddhist Practice," Waken dharma-research, 2026.
 [^20]: 「眾生畏果，菩薩畏因」見諸祖師語錄。此為佛教因果觀的經典概括。"Sentient beings fear fruit; bodhisattvas fear cause"—found in various patriarchal records. A classic summation of the Buddhist view of causality.
 
 ---

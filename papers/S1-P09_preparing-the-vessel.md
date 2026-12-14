@@ -402,7 +402,7 @@ See if you can do it.
 [^16]: Georgetown University digital detox study. See also Newport, C. *Digital Minimalism: Choosing a Focused Life in a Noisy World*. Portfolio, 2019. Related experiments demonstrate significant attention recovery from short-term digital detox.
 [^17]: Csikszentmihalyi, M. *Flow: The Psychology of Optimal Experience*. Harper & Row, 1990. Core of flow theory: the balance between challenge and skill.
 [^18]: *Saṃyukta Āgama* 《雜阿含經》, fascicle 24, sūtra 615, "the mind seeks externally, and then one must restrain it to seek the mind" (心於外求，然後制令求其心), *Taishō* vol. 2, No. 0099. See S1-P08 in this series for full discussion.
-[^19]: Shi Huijing 釋慧鏡, "Do Not Seek Outside — Take Refuge in Your Own Nature" (心不向外求——依止自性), Point-to-the-moon dharma-research, 2026.
+[^19]: Shi Huijing 釋慧鏡, "Do Not Seek Outside — Take Refuge in Your Own Nature" (心不向外求——依止自性), Waken dharma-research, 2026.
 [^20]: The thirty-seven factors of awakening (saptatriṃśad-bodhipakṣa-dharmāḥ), the Buddha's most complete practice system, to be discussed in S1-P10 of this series.
 
 ---

@@ -423,7 +423,7 @@ Original-lifespan-without-measure is not a factual statement about the Buddha; i
 | Fahua Xuanzan | *Fahua xuanzan* (妙法蓮華經玄贊) | T1723 | Kuiji |
 | Cheng Weishi Lun | *Cheng weishi lun* (成唯識論) | T1585 | Dharmapāla et al., tr. Xuanzang |
 
-## Pointing-at-the-Moon Cross-Reference Index
+## Waken Cross-Reference Index
 
 | Cross-Reference Target | Position in This Paper | Linked Content |
 |---|---|---|
@@ -447,10 +447,10 @@ Original-lifespan-without-measure is not a factual statement about the Buddha; i
 ---
 
 *The true mark of all dharmas is, from the very beginning, just thus.*
-*Shi Huijing · Pointing at the Moon · 2026*
+*Shi Huijing · Waken · 2026*
 
 ---
 
-*Pointing at the Moon Research · CC BY-NC-SA 4.0*  
+*Waken Research · CC BY-NC-SA 4.0*  
 *All canonical citations collated against CBETA Electronic Tripiṭaka*  
 *GitHub: pointing-at-the-moon/dharma-research*

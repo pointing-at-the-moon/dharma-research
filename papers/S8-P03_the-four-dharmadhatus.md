@@ -587,7 +587,7 @@ May this small contemplation become the one step from the *Heart Sūtra* to the 
 
 ---
 
-**Pointing at the Moon · Avataṃsaka Sūtra Series · S8-P03**
+**Waken · Avataṃsaka Sūtra Series · S8-P03**
 
 **Author**: Shi Huijing (釋慧鏡)
 

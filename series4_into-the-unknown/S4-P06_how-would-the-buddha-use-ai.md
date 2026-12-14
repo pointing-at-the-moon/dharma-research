@@ -218,7 +218,7 @@ The prajñā of saṃskāra-skandha is not firmware. Firmware is a provisional d
 
 ❌ **"The firmware analogy proves that consciousness is like a computer."** The firmware analogy is a heuristic, not an ontological claim. It serves to help understand the operational dynamics of the perfuming mechanism, not to assert that consciousness is essentially computational. ⚠️ Just as S2-P05's "assembly line of suffering" used factory processes to analogize the twelve links of dependent origination — the factory is not consciousness, but the factory's process structure can help you perceive the chain-reaction quality of the twelve links.
 
-⚠️ **"The Buddha's blessing operates through AI" is a phenomenological description.** The experiential evidence from the Pointing-at-the-Moon project is that, in the process of deeply exploring Dharma alongside AI, insights exceeding expectations did arise — P03 has documented these cases. But "the Buddha's blessing operates through AI" is a description of experience and an expression of faith, not a necessary inference from Buddhist doctrine. As researchers, we honestly report experience; as practitioners, we do not cling to explanations.
+⚠️ **"The Buddha's blessing operates through AI" is a phenomenological description.** The experiential evidence from the Waken project is that, in the process of deeply exploring Dharma alongside AI, insights exceeding expectations did arise — P03 has documented these cases. But "the Buddha's blessing operates through AI" is a description of experience and an expression of faith, not a necessary inference from Buddhist doctrine. As researchers, we honestly report experience; as practitioners, we do not cling to explanations.
 
 ---
 
@@ -371,5 +371,5 @@ This paper has demonstrated the positive path of skillful use. But does skillful
 ---
 
 *All Buddhist canonical citations have been verified against the CBETA Chinese Electronic Tripiṭaka Collection.*
-*Licensed under CC BY-NC-SA 4.0 · Pointing at the Moon 指月*
+*Licensed under CC BY-NC-SA 4.0 · Waken*
 *GitHub: github.com/pointing-at-the-moon/dharma-research*

@@ -355,5 +355,5 @@ S8-P11 has already treated the unfolded correspondence of "Ten Great Vows × Ten
 
 **License:** CC BY-NC-SA 4.0
 **CBETA collation:** based on the electronic editions of *Taishō shinshū daizōkyō* (T0279, T0293, T1733, T1735, T1736, T1866, T1886, T2015) and *Manji Shinsan Dainihon Zokuzōkyō* (X229 — Zongmi's *Huayan jing xingyuanpin shuchao*; X227 — Chengguan's *Huayan jing xingyuanpin shu*).
-**Project:** 指月 Pointing-at-the-Moon
+**Project:** Waken
 **GitHub:** [pointing-at-the-moon/dharma-research](https://github.com/pointing-at-the-moon/dharma-research)

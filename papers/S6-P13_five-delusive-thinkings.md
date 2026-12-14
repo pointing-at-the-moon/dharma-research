@@ -1,7 +1,7 @@
 ---
 title: "The Five Delusive Thinkings and the Path to Cessation"
 author: "釋慧鏡 (Shi Huijing)"
-series: "Pointing at the Moon · S6 Illumination (*Śūraṅgama-sūtra*) — Paper 13 (Series Capstone)"
+series: "Waken · S6 Illumination (*Śūraṅgama-sūtra*) — Paper 13 (Series Capstone)"
 series_short: "S6"
 paper_id: "S6-P13"
 paper_number: 13
@@ -694,6 +694,6 @@ P13 is the formal construction of this bridge. From the close of this section on
 
 ---
 
-*Shi Huijing 釋慧鏡 | Pointing at the Moon 指月 | CC BY-NC-SA 4.0*
+*Shi Huijing 釋慧鏡 | Waken | CC BY-NC-SA 4.0*
 *CBETA 電子佛典集成 verified | https://github.com/pointing-at-the-moon/dharma-research*
 *S6 Illumination (*Śūraṅgama-sūtra*) Series Capstone | April 2026*

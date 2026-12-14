@@ -134,7 +134,7 @@ Right wisdom — observing that name and appearance are "each other's guests" (n
 
 The same sūtra unifies the entire Mahāyāna in a single verse: "The five dharmas, the three self-natures, / Together with the eight kinds of consciousness; / The two kinds of selflessness — / These comprehensively embrace the Great Vehicle."[^19]
 
-The *Laṅkāvatāra* also contains a verse directly relevant to this paper's central thesis — and to the Pointing at the Moon project itself:
+The *Laṅkāvatāra* also contains a verse directly relevant to this paper's central thesis — and to the Waken project itself:
 
 > "Mind is like the lead performer; / Mentation is like the supporting actor; / The five consciousnesses are the troupe's companions; / Discriminating thought is the audience watching the show."[^20]
 

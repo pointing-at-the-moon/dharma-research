@@ -322,6 +322,6 @@ The open question for Paper Six: If projection is structural and cannot be switc
 
 ---
 
-*This paper is part of the "Pointing at the Moon" (指月) research project.*
+*This paper is part of the Waken research project.*
 *All scriptural citations verified against the CBETA Chinese Electronic Tripiṭaka Collection.*
 *Released under CC BY-NC-SA 4.0: github.com/pointing-at-the-moon/dharma-research*

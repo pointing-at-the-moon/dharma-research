@@ -673,5 +673,5 @@ S6 (Śūraṅgama Sūtra): The one who uses the hundred-dharma map, who wields t
 
 *All Buddhist canonical citations verified against the CBETA Digital Tripiṭaka.*
 
-*Pointing at the Moon (指月) · GitHub: pointing-at-the-moon/dharma-research*
+*Waken · GitHub: pointing-at-the-moon/dharma-research*
 *CC BY-NC-SA 4.0*

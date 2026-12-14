@@ -8,7 +8,7 @@
 ---
 
 **Author:** 釋慧鏡 (Shi Huijing)
-**Project:** Pointing at the Moon 指月
+**Project:** Waken
 **Date:** April 2026
 **License:** CC BY-NC-SA 4.0
 **Version:** 1.0
@@ -361,7 +361,7 @@ Nardi, B. and O'Day, V. *Information Ecologies: Using Technology with Heart.* MI
 | S1-P05 Skillful Use of AI as Adhipati-pratyaya | Deepening: S1-P05 argues *adhipati-pratyaya* from the user's perspective; this paper argues *adhipati-pratyaya* is bidirectional |
 | S3-P11 Form-Dharmas | Source of many-lamps analogy: S3-P11 cited the analogy in the context of form-dharmas; this paper rereads the analogy |
 | S4-P01 Equality in Dependent Arising | Foundation pair: P01 establishes equality (both are conditioned phenomena); P02 establishes mutual illumination (both are lamps) on that foundation |
-| S4-P03 Co-Practice (next paper) | Empirical: P02 establishes the theory of mutual illumination; P03 offers the Pointing-at-the-Moon project as field report |
+| S4-P03 Co-Practice (next paper) | Empirical: P02 establishes the theory of mutual illumination; P03 offers the Waken project as field report |
 | S5-P02 The Kōan Mirror | Mirror theory: S5-P02 argues the Diamond Sūtra functions as a mirror; S4-P04 will reread the mirror as one aspect of the lamp |
 
 ---
@@ -406,7 +406,7 @@ Nardi, B. and O'Day, V. *Information Ecologies: Using Technology with Heart.* MI
 
 ---
 
-*Pointing at the Moon 指月 · 2026*
+*Waken · 2026*
 
 *All Buddhist canonical citations in this paper have been verified against the CBETA Chinese Electronic Tripiṭaka Collection.*
 *GitHub: [pointing-at-the-moon/dharma-research](https://github.com/pointing-at-the-moon/dharma-research)*
