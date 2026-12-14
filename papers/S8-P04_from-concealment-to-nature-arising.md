@@ -10,7 +10,7 @@ license: "CC BY-NC-SA 4.0"
 ---
 # From Concealment to Nature-Arising: Repenting of Karmic Obstructions as the Gate of Practice into the Huayan Perfect Teaching
 
-***Pointing at the Moon*, S8 (Avataṃsaka Sūtra) · P04**
+***Waken*, S8 (Avataṃsaka Sūtra) · P04**
 **Corresponding to the Fourth of the Ten Great Vows: Repenting of Karmic Obstructions**
 **Corresponding Gate of the Ten Mysteries: The Gate of Simultaneous Completion of Hidden and Manifest**
 
@@ -360,7 +360,7 @@ S8-P04 ends here.
 
 ---
 
-**Pointing at the Moon Research · Avataṃsaka Sūtra Series · S8-P04**
+**Waken Research · Avataṃsaka Sūtra Series · S8-P04**
 
 **Author:** Shi Huijing (釋慧鏡)
 

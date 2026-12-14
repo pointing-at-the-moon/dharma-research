@@ -1,7 +1,7 @@
 ---
 title: "S8-P05　Rejoicing in Merit and Virtue and the Gate of Perfect-Luminous Host-Companion Completion: The Dharmadhātu Structure of *Tongōng* through *Cetanā*"
 author: "釋慧鏡 (Shi Huijing)"
-series: "Pointing at the Moon Academic Papers · Series Eight \"Manifestation\" (Avataṃsaka Sūtra) · Paper Five"
+series: "Waken Academic Papers · Series Eight \"Manifestation\" (Avataṃsaka Sūtra) · Paper Five"
 series_short: "S8"
 paper_id: "S8-P05"
 paper_number: 5
@@ -452,7 +452,7 @@ The present paper closes here.
 
 ---
 
-**Pointing at the Moon Research · Avataṃsaka Series · S8-P05**
+**Waken Research · Avataṃsaka Series · S8-P05**
 
 **Author:** Shi Huijing (釋慧鏡)
 

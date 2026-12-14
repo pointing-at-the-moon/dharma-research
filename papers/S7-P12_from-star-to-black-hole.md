@@ -15,7 +15,7 @@ license: "CC BY-NC-SA 4.0"
 
 ## Abstract
 
-This paper concludes the twelve-paper arc of S7 (*Lotus Sūtra: The Gathering*) of the Pointing at the Moon project. Unlike the preceding eleven papers, P12 establishes no new doctrinal thesis. It performs two structural tasks: it formally consolidates Proposition Two—that the *Saddharmapuṇḍarīka Sūtra* 妙法蓮華經 and the *Buddhāvataṃsaka Sūtra* 大方廣佛華嚴經 constitute a functional star–black hole duality—and it hands the eighth-arc baton to S8. The argument draws on the Lotus's four "transmission division" (流通分) chapters (*Stūpa* 見寶塔品, *Tathāgata's Supernatural Powers* 如來神力品, *Entrustment* 囑累品, *Encouragements of Samantabhadra* 普賢菩薩勸發品), with the opening *Prologue* chapter (序品) forming a closing inclusion; on the Āgama "one path" (一道) formula in the *Madhyama-āgama Satipaṭṭhāna-sutta* and the Brahmā-entreaty narratives in the *Dīrgha-āgama* and *Ekottara-āgama* as the evolutionary substrate of Proposition Two; and on the *Lokadhātu-vyūha* chapter (世主妙嚴品) of the Eighty *Avataṃsaka* together with Samantabhadra's appearance in fascicle forty of the Forty *Avataṃsaka* (*Bhadracarī-praṇidhāna* 普賢行願品) as the two handoff gateways—venue and person. Patriarchal commentaries by Zhiyi 智顗 (*Fahua xuanyi* 法華玄義 T1716), Kuiji 窺基 (*Fahua xuanzan* 法華玄贊 T1723), Fazang 法藏 (*Huayan wujiao zhang* 華嚴五教章 T1866), and Chengguan 澄觀 (*Huayan jingshu* 華嚴經疏 T1735) provide the doctrinal scaffolding. Section 5 addresses three Middle-Way corrections—gathering ≠ supremacy, duality ≠ dualism, functional-duality reading vs. hierarchical classification—and Section 6 completes the handoff in two movements (venue and person) and seals the series with a failure-point marker. With P12, the S7 arc *Gathering: The Lotus Sūtra* is formally closed.
+This paper concludes the twelve-paper arc of S7 (*Lotus Sūtra: The Gathering*) of the Waken project. Unlike the preceding eleven papers, P12 establishes no new doctrinal thesis. It performs two structural tasks: it formally consolidates Proposition Two—that the *Saddharmapuṇḍarīka Sūtra* 妙法蓮華經 and the *Buddhāvataṃsaka Sūtra* 大方廣佛華嚴經 constitute a functional star–black hole duality—and it hands the eighth-arc baton to S8. The argument draws on the Lotus's four "transmission division" (流通分) chapters (*Stūpa* 見寶塔品, *Tathāgata's Supernatural Powers* 如來神力品, *Entrustment* 囑累品, *Encouragements of Samantabhadra* 普賢菩薩勸發品), with the opening *Prologue* chapter (序品) forming a closing inclusion; on the Āgama "one path" (一道) formula in the *Madhyama-āgama Satipaṭṭhāna-sutta* and the Brahmā-entreaty narratives in the *Dīrgha-āgama* and *Ekottara-āgama* as the evolutionary substrate of Proposition Two; and on the *Lokadhātu-vyūha* chapter (世主妙嚴品) of the Eighty *Avataṃsaka* together with Samantabhadra's appearance in fascicle forty of the Forty *Avataṃsaka* (*Bhadracarī-praṇidhāna* 普賢行願品) as the two handoff gateways—venue and person. Patriarchal commentaries by Zhiyi 智顗 (*Fahua xuanyi* 法華玄義 T1716), Kuiji 窺基 (*Fahua xuanzan* 法華玄贊 T1723), Fazang 法藏 (*Huayan wujiao zhang* 華嚴五教章 T1866), and Chengguan 澄觀 (*Huayan jingshu* 華嚴經疏 T1735) provide the doctrinal scaffolding. Section 5 addresses three Middle-Way corrections—gathering ≠ supremacy, duality ≠ dualism, functional-duality reading vs. hierarchical classification—and Section 6 completes the handoff in two movements (venue and person) and seals the series with a failure-point marker. With P12, the S7 arc *Gathering: The Lotus Sūtra* is formally closed.
 
 **Keywords:** *Saddharmapuṇḍarīka Sūtra*; transmission division; *Stūpa* chapter; *Tathāgata's Supernatural Powers*; *Entrustment*; *Encouragements of Samantabhadra*; Samantabhadra; *sāgara-mudrā-samādhi* (Ocean Seal Samādhi); Brahmā-entreaty; *Madhyama-āgama Satipaṭṭhāna-sutta* "one path that purifies beings"; One Buddha-Vehicle; Proposition Two; gathering–manifesting duality; star–black hole duality; Zhiyi's five-flavor classification; Fazang's distinct/shared one-vehicle; Kuiji's one-vehicle/three-vehicle reading; Chengguan's ten-meaning classification; functional-duality reading vs. hierarchical classification; pedagogical hazard #1 (sectarian supremacy); S7 series conclusion; seventh baton of the Eight-Arc Project.
 
@@ -221,7 +221,7 @@ P12's pen-laying-down position is here: the venue has been handed over, the pers
 
 S7's one character is "gathering." The deepest meaning of gathering is not "I take everything in," but "I hand everything out." The Lotus ends with stroking heads and entrusting, ends with Samantabhadra's appearance as its very last act—both of these are acts of "handing out." S7 ends with P12 doing the same act: handing out, in the posture of "to S8, to the reader," all the doctrine, propositions, and structure accumulated across twelve papers.
 
-The S7 series formally concludes here. Twelve papers are written; the three principal lines—Proposition One (the confluence of the Tathāgatagarbha track and the Yogācāra track), Proposition Two (the gathering–manifesting duality), and Proposition Three (the dramatic completion of the Āgama seeds)—have each completed their respective work. The seventh arc of the Pointing at the Moon project, *Gathering: The Lotus Sūtra*, is closed in April 2026.
+The S7 series formally concludes here. Twelve papers are written; the three principal lines—Proposition One (the confluence of the Tathāgatagarbha track and the Yogācāra track), Proposition Two (the gathering–manifesting duality), and Proposition Three (the dramatic completion of the Āgama seeds)—have each completed their respective work. The seventh arc of the Waken project, *Gathering: The Lotus Sūtra*, is closed in April 2026.
 
 The venue and the person of S8, *Manifesting: The Buddhāvataṃsaka Sūtra*, are already in place ahead. The road that remains is in S8.
 
@@ -280,7 +280,7 @@ The true mark of all dharmas is just so, originally so.[^12]
 
 [^11]: The description of stars and black holes in this cross-disciplinary bridge is at the level of popular physics as a reading aid, not a strict physical formulation. Pointing at the Moon maintains the ⚠️ non-reducibility declaration in all cross-disciplinary bridges.
 
-[^12]: "The true mark of all dharmas is just so, originally so" (諸法實相，本來如是) is the motto of the Pointing at the Moon project, drawn from the joint reading of the *Lotus Sūtra*'s *Upāyakauśalya* chapter line "only Buddhas with Buddhas can fully exhaust the true mark of all dharmas" (唯佛與佛乃能究盡諸法實相) and the Ten Suchnesses formula. See S7-P01 for the full exposition.
+[^12]: "The true mark of all dharmas is just so, originally so" (諸法實相，本來如是) is the motto of the Waken project, drawn from the joint reading of the *Lotus Sūtra*'s *Upāyakauśalya* chapter line "only Buddhas with Buddhas can fully exhaust the true mark of all dharmas" (唯佛與佛乃能究盡諸法實相) and the Ten Suchnesses formula. See S7-P01 for the full exposition.
 
 ---
 
@@ -317,7 +317,7 @@ The true mark of all dharmas is just so, originally so.[^12]
 | *Huayan Wujiao Zhang* | *Huayan yi sheng jiao yi fen qi zhang* (華嚴一乘教義分齊章) | T1866 | Fazang |
 | *Huayan Jingshu* | *Dafang guang fo huayan jing shu* (大方廣佛華嚴經疏) | T1735 | Chengguan |
 
-## Pointing-at-the-Moon Cross-Reference Index
+## Waken Cross-Reference Index
 
 | Cross-Reference Target | Position in This Paper | Linked Content |
 |---|---|---|
@@ -342,11 +342,11 @@ The true mark of all dharmas is just so, originally so.[^12]
 ---
 
 *The true mark of all dharmas is, from the very beginning, just thus.*
-*Shi Huijing · Pointing at the Moon · 2026*
+*Shi Huijing · Waken · 2026*
 *S7 (Gathering: The Lotus Sūtra) series concluded.*
 
 ---
 
-*Pointing at the Moon Research · CC BY-NC-SA 4.0*  
+*Waken Research · CC BY-NC-SA 4.0*  
 *All canonical citations collated against CBETA Electronic Tripiṭaka*  
 *GitHub: pointing-at-the-moon/dharma-research*

@@ -600,7 +600,7 @@ The six similes of §32 (dream, illusion, bubble, shadow, dew, lightning) repres
 
 ---
 
-*Pointing at the Moon · S5-P04 · Dharma Should Still Be Let Go · Version 1.2 · 2026*
+*Waken · S5-P04 · Dharma Should Still Be Let Go · Version 1.2 · 2026*
 *The true nature of all dharmas — just as it is.*
 
 ---

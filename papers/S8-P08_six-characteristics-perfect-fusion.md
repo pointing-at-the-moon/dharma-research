@@ -946,7 +946,7 @@ The present paper is grounded primarily in the primary sources and does not draw
 
 ---
 
-**Pointing at the Moon · Avataṃsaka Sūtra Series · S8-P08**
+**Waken · Avataṃsaka Sūtra Series · S8-P08**
 
 **Author**: Shi Huijing (釋慧鏡)
 

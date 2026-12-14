@@ -1,7 +1,7 @@
 ---
 title: "Dissociated Factors: Conceptual Constructs"
 author: "釋慧鏡 (Shi Huijing)"
-series: "Pointing at the Moon · S3 Practice: Hundred Dharmas · Paper Twelve"
+series: "Waken · S3 Practice: Hundred Dharmas · Paper Twelve"
 series_short: "S3"
 paper_id: "S3-P12"
 paper_number: 12
@@ -850,5 +850,5 @@ The next step takes us into the fifth and final category — unconditioned dharm
 
 ---
 
-*Pointing at the Moon · 指月 · 2026*
+*Waken · 2026*
 *The true nature of all dharmas, just as it is.*

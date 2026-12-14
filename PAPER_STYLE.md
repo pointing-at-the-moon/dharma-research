@@ -1,5 +1,5 @@
-# 指月研究論文風格指南
-# Point-to-the-moon Paper Style Guide
+# Waken 研究論文風格指南
+# Waken Paper Style Guide
 
 Version: 2.1 | 2026-04
 
@@ -11,7 +11,7 @@ Version: 2.1 | 2026-04
 
 ```
 作者 Author: 釋慧鏡 (Shi Huijing)
-Project: 指月 Point-to-the-moon
+Project: Waken
 授權 License: CC BY-NC-SA 4.0
 ```
 
@@ -560,7 +560,7 @@ P11 與 P12 為元層特例：P11 主題是十玄門綜論本身；P12 是整個
 
 ### 7.6 ❌ 教學危險編號延伸
 
-指月項目維護一個跨系列的 ❌ 教學危險累計編號。S1–S7 累計到 #10；S8 從 #11 開始。
+Waken 項目維護一個跨系列的 ❌ 教學危險累計編號。S1–S7 累計到 #10；S8 從 #11 開始。
 
 **S8-P01 新增：**
 - ❌ #11 「華嚴非佛說」的潛在焦慮（S8-P01 §五·一）

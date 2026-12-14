@@ -546,7 +546,7 @@ This upgrade cannot be completed by reading a paper. But knowing the architectur
 
 [^19]: The *Ghanavyūha Sūtra* verse is among the rare scriptural passages directly describing manas's operating mechanism. 「執取阿賴耶」("grasps the ālaya") corresponds to 「依彼轉緣彼」("turns dependent on that, takes that as its object"); 「能為我事業」("performing the activities of self") corresponds to 「思量為性相」("deliberation as its nature and characteristic"); 「增長於我所」("expanding mine") corresponds to the perpetual intensification of the four afflictions; 「復與意識俱」("together with mind-consciousness") corresponds to "bridging cognition and root."
 
-[^20]: This is a transparent methodological declaration. The Pointing at the Moon project follows a "sūtras as primary, treatises as supporting" citation principle, but also faithfully presents the depth and shallowness of each consciousness's scriptural footprint. The ālaya-vijñāna (P03) has the *Ghanavyūha*, *Saṃdhinirmocana*, and *Laṅkāvatāra* sūtras with dedicated expositions; the manas-vijñāna's scriptural footprint is comparatively thinner, and ~43–50% sūtra ratio represents an honest ceiling.
+[^20]: This is a transparent methodological declaration. The Waken project follows a "sūtras as primary, treatises as supporting" citation principle, but also faithfully presents the depth and shallowness of each consciousness's scriptural footprint. The ālaya-vijñāna (P03) has the *Ghanavyūha*, *Saṃdhinirmocana*, and *Laṅkāvatāra* sūtras with dedicated expositions; the manas-vijñāna's scriptural footprint is comparatively thinner, and ~43–50% sūtra ratio represents an honest ceiling.
 
 [^21]: *Cheng Weishi Lun*, fasc. 4, second transformation verse: 「次第二能變，是識名末那……阿羅漢滅定出世道無有。」("Next, the second transformation is the consciousness called manas... Arhats, cessation attainment, and supramundane paths are without it.") *Taishō* vol. 31, No. 1585.
 
@@ -632,6 +632,6 @@ This upgrade cannot be completed by reading a paper. But knowing the architectur
 
 ---
 
-*Pointing at the Moon · 指月 · 2026*
+*Waken · 2026*
 *All Buddhist scripture citations have been cross-referenced with the CBETA Digital Tripiṭaka.*
 *GitHub: pointing-at-the-moon/dharma-research · License: CC BY-NC-SA 4.0*

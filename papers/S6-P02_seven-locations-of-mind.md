@@ -450,6 +450,6 @@ This is not rhetoric. It is the subject of the next paper.
 
 ---
 
-*Pointing at the Moon 指月 · 2026*
+*Waken · 2026*
 *All Buddhist scriptural citations verified against the CBETA Chinese Electronic Tripiṭaka Collection.*
 *GitHub: [pointing-at-the-moon/dharma-research](https://github.com/pointing-at-the-moon/dharma-research)*

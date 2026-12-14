@@ -384,12 +384,12 @@ What this requires is not conceptual understanding but the accumulation of pract
 
 ### III. Related Papers
 
-- Shi Huijing, "Prajñā · Heart · Sūtra — The Title Is the Teaching," Pointing at the Moon S2-P01.
-- Shi Huijing, "Avalokiteśvara — The Awakening Loop," Pointing at the Moon S2-P02.
-- Shi Huijing, "Going Deep — Turning Inward into the Formations," Pointing at the Moon S2-P03.
-- Shi Huijing, "The True Mark of All Dharmas — This Mind Neither Arises Nor Ceases," Pointing at the Moon S2-P06.
-- Shi Huijing, "In Emptiness There Is No Form — Awareness of Sense-Bases, Objects, and Consciousness," Pointing at the Moon S2-P07.
-- Shi Huijing, "Deep into the Causal Chain," Pointing at the Moon S1-P07.
+- Shi Huijing, "Prajñā · Heart · Sūtra — The Title Is the Teaching," Waken S2-P01.
+- Shi Huijing, "Avalokiteśvara — The Awakening Loop," Waken S2-P02.
+- Shi Huijing, "Going Deep — Turning Inward into the Formations," Waken S2-P03.
+- Shi Huijing, "The True Mark of All Dharmas — This Mind Neither Arises Nor Ceases," Waken S2-P06.
+- Shi Huijing, "In Emptiness There Is No Form — Awareness of Sense-Bases, Objects, and Consciousness," Waken S2-P07.
+- Shi Huijing, "Deep into the Causal Chain," Waken S1-P07.
 
 ---
 

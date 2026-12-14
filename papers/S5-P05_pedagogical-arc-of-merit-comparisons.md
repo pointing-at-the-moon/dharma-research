@@ -623,7 +623,7 @@ S5-P09 will analyze the §32 six similes — this paper has touched on the simil
 
 ---
 
-*Pointing at the Moon · S5-P05 · The Pedagogical Arc of Merit Comparisons · Version 1.2 · 2026*
+*Waken · S5-P05 · The Pedagogical Arc of Merit Comparisons · Version 1.2 · 2026*
 *The true nature of all dharmas has always been thus.*
 
 ---

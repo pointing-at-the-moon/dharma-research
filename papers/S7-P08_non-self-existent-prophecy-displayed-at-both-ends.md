@@ -371,6 +371,6 @@ This paper does not rely on modern secondary scholarship for its citations. All 
 
 ---
 
-*指月研究 · Pointing at the Moon · CC BY-NC-SA 4.0*
+*Waken 研究 · CC BY-NC-SA 4.0*
 *All canonical citations verified against CBETA Electronic Tripiṭaka Collection*
 *GitHub: pointing-at-the-moon/dharma-research*

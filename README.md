@@ -1,4 +1,4 @@
-# 指月 Dharma Research 🌙
+# Waken Dharma Research 🌙
 
 **開源佛學研究 ── Open Buddhist Scholarship**
 
@@ -73,7 +73,7 @@ The eight are not a ladder but one Dharma-realm shown from eight sides; the clos
 
 ```
 作者 Author: 釋慧鏡 (Shi Huijing)
-Project: 指月 Pointing at the Moon
+Project: Waken
 Repository: https://github.com/pointing-at-the-moon/dharma-research
 License: CC BY-NC-SA 4.0
 ```
@@ -84,7 +84,7 @@ License: CC BY-NC-SA 4.0
 
 ---
 
-## 姊妹軸 Companion Axes — 指月 · 信解行證
+## 姊妹軸 Companion Axes — Waken · 信解行證
 
 八部曲立其**信**（見地）。其餘三軸與實修課程：
 

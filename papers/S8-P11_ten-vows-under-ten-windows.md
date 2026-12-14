@@ -904,5 +904,5 @@ The argumentative axis of this paper comes entirely from primary sources. The cr
 *This paper has been cross-validated against the CBETA Electronic Tripiṭaka Collection. All scriptural citations have been double-checked against CBETA Online (https://cbetaonline.dila.edu.tw/zh/).*
 
 **License:** CC BY-NC-SA 4.0
-**Project:** Pointing-at-the-Moon 指月
+**Project:** Waken
 **GitHub:** pointing-at-the-moon/dharma-research

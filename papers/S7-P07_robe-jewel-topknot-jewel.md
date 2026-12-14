@@ -356,6 +356,6 @@ All argumentation draws directly on Taishō Tripiṭaka primary sources. No mode
 
 ---
 
-*Pointing at the Moon · Dharma Research · CC BY-NC-SA 4.0*
+*Waken · Dharma Research · CC BY-NC-SA 4.0*
 *All primary-source citations verified against CBETA electronic Tripiṭaka.*
 *GitHub: pointing-at-the-moon/dharma-research*

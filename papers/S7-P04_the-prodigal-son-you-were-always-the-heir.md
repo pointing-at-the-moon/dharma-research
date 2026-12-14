@@ -456,6 +456,6 @@ This paper does not cite modern secondary interpretive works.
 
 ---
 
-*CC BY-NC-SA 4.0 · Shi Huijing (釋慧鏡) · Pointing at the Moon (指月)*
+*CC BY-NC-SA 4.0 · Shi Huijing (釋慧鏡) · Waken*
 *CBETA-verified · all citations may be checked against the CBETA Electronic Tripiṭaka*
 *GitHub: pointing-at-the-moon/dharma-research*

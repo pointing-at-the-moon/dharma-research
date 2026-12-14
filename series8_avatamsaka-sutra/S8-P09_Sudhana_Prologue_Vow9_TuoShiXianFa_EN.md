@@ -425,7 +425,7 @@ The argument has unfolded in three layers: **textual fact** (the four-step closi
 
 ---
 
-**Pointing-at-the-Moon Research · *Avataṃsaka* Series · S8-P09**
+**Waken Research · *Avataṃsaka* Series · S8-P09**
 
 **Author**: Shi Huijing 釋慧鏡
 

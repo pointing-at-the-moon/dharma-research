@@ -1022,5 +1022,5 @@ Lusthaus, Dan. *Buddhist Phenomenology: A Philosophical Investigation of Yogāc�
 ---
 
 *All sūtra and śāstra citations in this paper have been verified against the CBETA Chinese Electronic Tripiṭaka Collection.*
-*Licensed under CC BY-NC-SA 4.0 · 指月 Pointing at the Moon*
+*Licensed under CC BY-NC-SA 4.0 · Waken*
 *GitHub: pointing-at-the-moon/dharma-research*

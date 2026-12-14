@@ -422,12 +422,12 @@ This is the ultimate form of prajñā: illuminating everything, grasping nothing
 
 ### III. Related Papers
 
-- Shi Huijing, "The Heart Sūtra Title as Teaching," Pointing at the Moon S2-P01.
-- Shi Huijing, "The Avalokiteśvara Awakening Loop," Pointing at the Moon S2-P02.
-- Shi Huijing, "Going Deep: Inward into the Formations," Pointing at the Moon S2-P03.
-- Shi Huijing, "Illuminating the Emptiness of the Five Aggregates," Pointing at the Moon S2-P04.
-- Shi Huijing, "Form Is Emptiness: The Assembly Line of Suffering," Pointing at the Moon S2-P05.
-- Shi Huijing, "The True Mark of All Dharmas: This Mind Is Unborn and Unceasing," Pointing at the Moon S2-P06.
+- Shi Huijing, "The Heart Sūtra Title as Teaching," Waken S2-P01.
+- Shi Huijing, "The Avalokiteśvara Awakening Loop," Waken S2-P02.
+- Shi Huijing, "Going Deep: Inward into the Formations," Waken S2-P03.
+- Shi Huijing, "Illuminating the Emptiness of the Five Aggregates," Waken S2-P04.
+- Shi Huijing, "Form Is Emptiness: The Assembly Line of Suffering," Waken S2-P05.
+- Shi Huijing, "The True Mark of All Dharmas: This Mind Is Unborn and Unceasing," Waken S2-P06.
 
 ---
 

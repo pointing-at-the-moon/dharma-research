@@ -1,7 +1,7 @@
 ---
 title: "The Three Transformations: A Panorama of the Eight Consciousnesses"
 author: "Shi Huijing (釋慧鏡)"
-series: "Pointing at the Moon · S3 Practice: Yogācāra Toolkit — Paper 2"
+series: "Waken · S3 Practice: Yogācāra Toolkit — Paper 2"
 series_short: "S3"
 paper_id: "S3-P02"
 paper_number: 2
@@ -480,6 +480,6 @@ This paper is the bird's-eye view of the S3 series. From the next paper onward, 
 
 *All Buddhist sūtra and śāstra quotations have been verified against the CBETA Digital Tripiṭaka.*
 
-*Licensed under CC BY-NC-SA 4.0 | Pointing at the Moon 指月*
+*Licensed under CC BY-NC-SA 4.0 | Waken*
 
 *Open Source: github.com/pointing-at-the-moon/dharma-research*

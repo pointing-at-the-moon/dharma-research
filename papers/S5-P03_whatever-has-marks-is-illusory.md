@@ -491,7 +491,7 @@ In the merit-comparison passages, "upholding four lines of verse surpasses givin
 [^9]: Zixuan, *Jingang jing zuanyao kanding ji*, fasc. 4, "凡聖染淨勝劣雖殊，皆從念生無不虛妄" (All arise from thought and none are not illusory) and "念是所依、相是能依，所依尚虛，能依何有" (Thought is the support, marks the supported; if the support is empty, how can the supported exist?), T33, No. 1702. Zixuan's remark on Sēngzhào's note, "便希無相之佛昭然目前，若如是者，何殊彼相," is also from this fascicle (0202a20–a23).
 [^10]: *Yogācārabhūmi*, fasc. 73, "一切愚夫於諸相中名言所縛" (All the unawakened are bound by language within marks) and the verse "愚昧思凡夫，於相為言縛；牟尼脫言縛，於相得自在" (The deluded are bound by speech within marks; the sage, freed from the bonds of speech, is at ease within marks), T30, No. 1579. The analysis of language not corresponding to self-nature (於一相所立名言有眾多故) is also from this fascicle.
 [^11]: This analysis of Subhūti's cognitive process is a doctrinal inference, not a direct scriptural record. It is based on the functional distinction between the sixth consciousness (manovijñāna, conceptual judgment) and the seventh consciousness (manas, self-centered cognitive habit) in Yogācāra theory. See the S3 series papers on manas.
-[^11a]: The Diamond Sūtra's linguistic upgrade from the four "marks" (lakṣaṇa 相) to the four "views" (dṛṣṭi 見) is analyzed in detail in Shi Huijing, "The Diamond Sūtra's Self-Replay," Pointing at the Moon S5-P07, §2.3. "Marks" refer to the object of cognition (the grasped); "views" refer to the mode of cognition itself (the grasping) — the progression from deconstructing the grasped to deconstructing the grasping maps the progression from kleśāvaraṇa to jñeyāvaraṇa.
+[^11a]: The Diamond Sūtra's linguistic upgrade from the four "marks" (lakṣaṇa 相) to the four "views" (dṛṣṭi 見) is analyzed in detail in Shi Huijing, "The Diamond Sūtra's Self-Replay," Waken S5-P07, §2.3. "Marks" refer to the object of cognition (the grasped); "views" refer to the mode of cognition itself (the grasping) — the progression from deconstructing the grasped to deconstructing the grasping maps the progression from kleśāvaraṇa to jñeyāvaraṇa.
 [^12]: Gregory, Richard L. "The Intelligent Eye." Weidenfeld & Nicolson, 1970. A foundational work on constructive perception theory.
 [^13]: Kahneman, Daniel. *Thinking, Fast and Slow*. Farrar, Straus and Giroux, 2011. A systematic study of cognitive biases.
 [^14]: Whorf, Benjamin Lee. *Language, Thought, and Reality*. MIT Press, 1956. The original literature of the Sapir-Whorf hypothesis.
@@ -499,7 +499,7 @@ In the merit-comparison passages, "upholding four lines of verse surpasses givin
 
 ---
 
-*Pointing at the Moon · S5-P03 · Whatever Has Marks Is Illusory: The Diamond Sūtra's First Cut · Version 1.1 · 2026*
+*Waken · S5-P03 · Whatever Has Marks Is Illusory: The Diamond Sūtra's First Cut · Version 1.1 · 2026*
 *The true nature of all dharmas — just as they are.*
 
 ---

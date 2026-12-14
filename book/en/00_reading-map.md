@@ -335,4 +335,4 @@ One final reminder: this book is for being read through, but even more for keepi
 > but the thing behind the words that has been waiting all along to be recognized.
 
 *Shi Huijing, in the spring of 2026*
-*Pointing at the Moon · dharma-research · book v1.0 · reading map*
+*Waken · dharma-research · book v1.0 · reading map*

@@ -92,7 +92,7 @@ The three layers are not parallel but progressive: you first see "emptiness" (La
 
 The title of the Diamond Sūtra has already foretold the entire teaching of the sūtra. This is consistent with the analytical method applied to the Heart Sūtra's title in S2-P01: the form of a Buddhist sūtra is itself the teaching.[^4]
 
-[^4]: Shi Huijing, "The Heart Sūtra's Title Is Already the Teaching," Pointing at the Moon S2-P01.
+[^4]: Shi Huijing, "The Heart Sūtra's Title Is Already the Teaching," Waken S2-P01.
 
 ### 1.1 The Problem
 
@@ -462,7 +462,7 @@ Construction and dimensional upgrade — S3's *Treatise on the Doors of the Hund
 
 ---
 
-*Pointing at the Moon · S5-P01 · Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping · Version 1.2 · 2026*
+*Waken · S5-P01 · Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping · Version 1.2 · 2026*
 *The true nature of all dharmas — as it has always been.*
 
 ---

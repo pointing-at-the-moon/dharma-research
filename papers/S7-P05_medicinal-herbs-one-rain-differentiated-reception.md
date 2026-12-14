@@ -470,6 +470,6 @@ The next paper takes up the conjured city. The conjured city is an expedient nir
 
 ---
 
-*CC BY-NC-SA 4.0 · 釋慧鏡 (Shi Huijing) · 指月 Pointing at the Moon*
+*CC BY-NC-SA 4.0 · 釋慧鏡 (Shi Huijing) · Waken*
 *CBETA verified · All citations can be cross-checked against the Taishō digital canon*
 *GitHub: pointing-at-the-moon/dharma-research*
