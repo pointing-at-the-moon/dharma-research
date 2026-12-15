@@ -420,7 +420,7 @@ This is the ālaya-vijñāna's most fundamental teaching: **Every thought you pl
 | S3-P01 All Dharmas Without Self | The five-category framework and trisvabhāva methodology; this paper deepens the eighth mind-dharma |
 | S3-P02 Three Transformations | The first transformation (初能變) is fully unpacked here; this paper is the deep-dive of P02's ālaya section |
 | S3-P04 Manas: The Invisible Ego | Manas takes the ālaya's cognitive aspect as its object — understanding the ālaya (this paper) is prerequisite for understanding manas (P04) |
-| S3-P07 Universal & Object-Specific Factors | The ālaya associates only with the five universals; P07 unfolds their complete doctrine |
+| S3-P07 Omnipresent & Object-Specific Factors | The ālaya associates only with the five universals; P07 unfolds their complete doctrine |
 | S3-P11 Form Dharmas | Collective/individual-specific seeds directly depend on the ālaya's "body and world" function |
 | S3-P13 Unconditioned Dharmas | Great mirror wisdom is the ālaya's ultimate transformation — P13 closes with the unconditioned; this paper previews the destination |
 | S1-P03 Yogācāra Positioning of LLM | S1-P03 argued AI lacks the full five universals; this paper expounds the ālaya's five-universal association — one deconstructs, one constructs |

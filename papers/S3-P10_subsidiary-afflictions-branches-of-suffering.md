@@ -1,5 +1,5 @@
 ---
-title: "Subsidiary Afflictions: The Branches of Suffering"
+title: "Secondary Afflictions: The Branches of Suffering"
 author: "Shi Huijing (釋慧鏡)"
 series: "S3 Practice — Śatadharmaprakāśamukha & Yogācāra Praxis (S3-P10)"
 series_short: "S3"
@@ -9,7 +9,7 @@ date: "2026-04"
 version: "1.1"
 license: "CC BY-NC-SA 4.0"
 ---
-# Subsidiary Afflictions: The Branches of Suffering
+# Secondary Afflictions: The Branches of Suffering
 
 **A Systematic Unfolding of Three Classes — From Root to Branch**
 
@@ -438,7 +438,7 @@ The *Bashi guiju buzhu*'s explanation of the line "the two medium, eight major, 
 
 > "As for 'the two medium, eight major, greed, hatred, delusion': these defiled mental factors number twenty-six in all. The first five consciousnesses have only thirteen — three of the six root afflictions and ten of the twenty derivative ones. The derivative afflictions, twenty in all, divide into three grades, minor, medium, and major: the first ten, anger and the rest, are the minor, and do not associate with the five consciousnesses; only the two medium together with the eight major belong to the first five. They are called secondary afflictions because they are positional variants and homogeneous outflows following upon the root afflictions. Arising together within their own class, pervading the two defiled natures, pervading all defiled minds — that which possesses all three of these characteristics is called major; that which possesses one is called medium; that which possesses none is called minor."[^85]
 
-"Possessing all three is major, possessing one is medium, possessing none is minor" — the major possess three features (三義): arising together within their own class (the eight major can arise simultaneously), pervading the two natures (the unwholesome and the obscured-indeterminate), and pervading all defiled minds; the medium possess only one (arising together within their own class); the minor possess none of the three (they arise individually, are exclusively unwholesome, and do not pervade all defiled minds).
+"Possessing all three is major, possessing one is medium, possessing none is minor" — the major possess three features (三義): arising together within their own class (the eight major can arise simultaneously), pervading the two natures (the unwholesome and the obscured-indeterminate), and pervading all defiled minds; the medium possess only one (arising together within their own class); the minor possess none of the three (they arise individually, do not pervade the two natures, and do not pervade all defiled minds).
 
 #### 2.16 The Pañcaskandhaka: Concise Definitions
 
@@ -782,7 +782,7 @@ Next, we enter the third of the five categories — the eleven form dharmas (S3-
 | S3-P04 Manas: The Invisible Ego | P04 discusses "four afflictions and eight major arising together"; §2.13 and §3.8 of this paper explain why manas associates only with the eight major |
 | S3-P05 The Sixth Consciousness: The Only Mirror | P05 discusses "root, secondary, faith, and the rest — all connected"; §2.13 of this paper explains why the sixth consciousness can have all twenty secondary afflictions |
 | S3-P06 The First Five Consciousnesses: Directness of Perception | P06 discusses the mental-factor configuration of the first five consciousnesses; §2.13 and §3.8 of this paper explain "the ten minor, being coarse and fierce, are absent from the five consciousnesses" |
-| S3-P07 Universal & Object-Specific Factors | P07 discusses the five object-specific factors; §3.6 of this paper argues loss-of-mindfulness, distraction, and improper-knowing are their corrupted forms |
+| S3-P07 Omnipresent & Object-Specific Factors | P07 discusses the five object-specific factors; §3.6 of this paper argues loss-of-mindfulness, distraction, and improper-knowing are their corrupted forms |
 | S3-P08 Wholesome Mental Factors: Fuel for Practice | P08 discusses faith, vigor, shame and dread-of-blame, and non-heedlessness; §3.3 (lack-of-shame and lack-of-dread) and §3.5 (lack-of-faith, indolence, heedlessness) of this paper are their mirror opposites |
 | S3-P09 Root Afflictions & Indeterminates | P09 establishes the six root afflictions as essential-nature sources; §3.9 of this paper argues the practice strategy of "cut the root, not the branches" |
 | S1-P06 Awareness as Turning Point | P10 takes secondary afflictions as the concrete objects of awareness — what practitioners first notice are branch afflictions such as anger, enmity, and distraction |

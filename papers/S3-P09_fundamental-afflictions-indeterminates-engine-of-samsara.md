@@ -1,5 +1,5 @@
 ---
-title: "Fundamental Afflictions and Indeterminates: The Engine of Saṃsāra"
+title: "Root Afflictions and Indeterminates: The Engine of Saṃsāra"
 author: "Shi Huijing (釋慧鏡)"
 series: "S3-P09 · Practice: Śatadharmaprakāśamukha-śāstra · Yogācāra Praxis"
 series_short: "S3"
@@ -9,7 +9,7 @@ date: "2026-04"
 version: "1.2"
 license: "CC BY-NC-SA 4.0"
 ---
-# Fundamental Afflictions and Indeterminates: The Engine of Saṃsāra
+# Root Afflictions and Indeterminates: The Engine of Saṃsāra
 
 **A Doctrinal Study of the Six Root Kleśas and Four Indeterminate Mental Factors in the Śatadharmaprakāśamukha-śāstra**
 
@@ -33,13 +33,13 @@ The Śatadharmaprakāśamukha-śāstra divides afflictions into two tiers among 
 
 The central thesis of this paper is that the six root afflictions are not six isolated negative qualities but a structured system of defilement with clear internal hierarchy:
 
-**First layer: delusion (moha, that is, ignorance) as the root.** The Cheng Weishi Lun explicitly states: "From ignorance arise doubt, wrong views, greed and other afflictions, secondary afflictions and karma, which bring about future contaminated dharmas."[^1] Ignorance is the soil of all afflictions; without it, greed, hatred, conceit, doubt, and views have no ground from which to arise.
+**First layer: delusion (moha, that is, ignorance) as the root.** The Cheng Weishi Lun explicitly states: "From ignorance arise doubt, wrong view, greed and other afflictions, secondary afflictions and karma, which bring about future contaminated dharmas."[^1] Ignorance is the soil of all afflictions; without it, greed, hatred, conceit, doubt, and views have no ground from which to arise.
 
 **Second layer: greed and hatred as twin wings.** Greed is attachment to "existence" (bhava); hatred is resistance to "suffering" (duḥkha) — one pulls, one pushes, driving sentient beings ceaselessly through the six destinies. Greed, hatred, and delusion together form the "three unwholesome roots" (akuśala-mūla), the oldest affliction classification in Buddhism.[^2]
 
 **Third layer: conceit and doubt as subtle obstacles.** Conceit is not as dramatic as greed or hatred, yet it is the most tenacious reef on the path — the Elder Khemaka's testimony that he had realized non-self yet not eliminated self-conceit is compelling evidence.[^3] Doubt prevents wholesome qualities from arising and constitutes the first critical barrier to entering the path.
 
-**Fourth layer: the five views as intellectual-level contamination.** The view of a self-entity (satkāya-dṛṣṭi), extreme views (antagrāha-dṛṣṭi), wrong views (mithyā-dṛṣṭi), attachment to views (dṛṣṭi-parāmarśa), and attachment to precepts and rituals (śīla-vrata-parāmarśa) — these five operate through "defiled wisdom" (kliṣṭa-prajñā), not emotional impulse but systematic cognitive error.
+**Fourth layer: the five views as intellectual-level contamination.** The view of the body (satkāya-dṛṣṭi), extreme view (antagrāha-dṛṣṭi), wrong view (mithyā-dṛṣṭi), clinging to views (dṛṣṭi-parāmarśa), and clinging to precepts and observances (śīla-vrata-parāmarśa) — these five operate through "defiled wisdom" (kliṣṭa-prajñā), not emotional impulse but systematic cognitive error.
 
 In traditional pedagogy, these six are classified as the "five dull afflictions" (pañca-manda-anuśaya: greed, hatred, delusion, conceit, doubt) and the "five sharp afflictions" (pañca-tīkṣṇa-anuśaya: the five views). "Dull" refers to afflictions of the affective-volitional layer — deeply rooted, slow in manifestation but enduring in force; "sharp" refers to afflictions of the intellectual layer — acute in manifestation but relatively amenable to correction through right view. This classification maps directly to two stages of practice: the path of seeing (darśana-mārga) eliminates discriminatively-arisen afflictions (breaking wrong view with right view), and the path of cultivation (bhāvanā-mārga) eliminates innately-arisen afflictions (subduing habitual tendencies with meditative concentration).
 
@@ -83,21 +83,21 @@ If the three unwholesome roots represent the "quality" of affliction, the five l
 
 "What is the fruit of stream-entry? The cutting of three fetters. What is the fruit of once-returning? The cutting of three fetters, with greed, hatred, and delusion thinned. What is the fruit of non-returning? The exhaustion of the five lower fetters. What is the fruit of arhatship? The permanent exhaustion of greed, hatred, and delusion — the permanent exhaustion of all afflictions."
 
-The three fetters (self-view, attachment to precepts and rituals, doubt) are the threshold of stream-entry — all three lie at the level of "view" (cognitive errors). The stream-enterer's breaking of the three fetters is the prototype of "seeing the path." The five lower fetters add sensual desire and hatred — moving from the intellectual to the affective level. Arhatship requires the "permanent exhaustion" of the three unwholesome roots.
+The three fetters (the view of the body, clinging to precepts and observances, doubt) are the threshold of stream-entry — all three lie at the level of "view" (cognitive errors). The stream-enterer's breaking of the three fetters is the prototype of "seeing the path." The five lower fetters add sensual desire and hatred — moving from the intellectual to the affective level. Arhatship requires the "permanent exhaustion" of the three unwholesome roots.
 
 The Saṃyuktāgama further links the five lower fetters to knowing the four noble truths as they truly are:
 
 > 「苦聖諦如實知，苦集聖諦如實知，苦滅聖諦如實知，苦滅道跡聖諦如實知。作如是知、如是見已，斷五下分結，謂身見、戒取、疑、貪欲、瞋恚。」[^8]
 
-"Knowing as it truly is the noble truth of suffering, the noble truth of the origin of suffering, the noble truth of the cessation of suffering, and the noble truth of the path leading to the cessation of suffering — having thus known and thus seen, one cuts the five lower fetters: self-view, attachment to precepts, doubt, sensual desire, and hatred." The key term is "as it truly is" (yathābhūta) — the antidote to affliction is not suppression but accurate knowing. This spirit is entirely consonant with the Yogācāra principle of "transforming consciousness into wisdom."
+"Knowing as it truly is the noble truth of suffering, the noble truth of the origin of suffering, the noble truth of the cessation of suffering, and the noble truth of the path leading to the cessation of suffering — having thus known and thus seen, one cuts the five lower fetters: the view of the body, clinging to precepts and observances, doubt, sensual desire, and hatred." The key term is "as it truly is" (yathābhūta) — the antidote to affliction is not suppression but accurate knowing. This spirit is entirely consonant with the Yogācāra principle of "transforming consciousness into wisdom."
 
-#### 2.3 The Āgamas: Self-View — The Root of Twenty Identity-Views
+#### 2.3 The Āgamas: The View of the Body — The Root of the Twenty Self-Views
 
-Among the six root afflictions, satkāya-dṛṣṭi holds a special position. The Saṃyuktāgama's analysis of twenty identity-views reveals the precise architecture of self-grasping:
+Among the six root afflictions, the view of the body (satkāya-dṛṣṭi) holds a special position. The Saṃyuktāgama's analysis of twenty views of the body reveals the precise architecture of self-grasping:
 
 > 「若諸沙門、婆羅門見有我者，一切皆於此五受陰見我。諸沙門、婆羅門見色是我，色異我，我在色，色在我；見受、想、行、識是我，識異我，我在識，識在我。」[^9]
 
-"Whatever ascetics and brahmins see a self, all of them see the self in these five appropriated aggregates. Those ascetics and brahmins see form as the self, form as other than the self, the self in form, form in the self; they see feeling, perception, formations, and consciousness as the self, consciousness as other than the self, the self in consciousness, consciousness in the self." Each of the five aggregates admits four modes of self-grasping (the aggregate is the self, the self is other than the aggregate, the self is within the aggregate, the aggregate is within the self), yielding twenty identity-views. This is not an ancient exercise in nomenclature — it systematically exhausts every location where "self" can hide. Yogācāra develops this into the complete theory of "pervasive discrimination" (parikalpita), while the Āgamas already provide the original analytical framework.
+"Whatever ascetics and brahmins see a self, all of them see the self in these five appropriated aggregates. Those ascetics and brahmins see form as the self, form as other than the self, the self in form, form in the self; they see feeling, perception, formations, and consciousness as the self, consciousness as other than the self, the self in consciousness, consciousness in the self." Each of the five aggregates admits four modes of self-grasping (the aggregate is the self, the self is other than the aggregate, the self is within the aggregate, the aggregate is within the self), yielding twenty views of the body. This is not an ancient exercise in nomenclature — it systematically exhausts every location where "self" can hide. Yogācāra develops this into the complete theory of "pervasive discrimination" (parikalpita), while the Āgamas already provide the original analytical framework.
 
 #### 2.4 The Āgamas: Conceit — The Elder Khemaka's Residual Trace of Realization
 
@@ -113,7 +113,7 @@ Khemaka had correctly seen that the five aggregates are not self — no error of
 
 "Then, through progressive contemplation of the five appropriated aggregates, observing arising and passing away … having thus observed arising and passing away in the five appropriated aggregates, self-conceit, self-desire, and self-tendency are all eliminated — this is called true right observation."
 
-This passage is crucial to this paper: it proves that "seeing" (correct understanding at the intellectual level) does not equal "severing" (complete clearing at the dispositional level). Discriminatively-arisen self-view can be eliminated at the path of seeing, but innately-arisen self-conceit requires repeated observation of arising and passing at the path of cultivation. This is the Āgama root of the Yogācāra distinction between discriminatively-arisen and innately-arisen afflictions.
+This passage is crucial to this paper: it proves that "seeing" (correct understanding at the intellectual level) does not equal "severing" (complete clearing at the dispositional level). The discriminatively-arisen view of the body can be eliminated at the path of seeing, but innately-arisen self-conceit requires repeated observation of arising and passing at the path of cultivation. This is the Āgama root of the Yogācāra distinction between discriminatively-arisen and innately-arisen afflictions.
 
 The Saṃyuktāgama further links the perception of impermanence directly to the elimination of self-conceit:
 
@@ -151,7 +151,7 @@ If the Āgamas provide the foundational taxonomy of affliction, the Śūraṅgam
 
 > 「魔境現前，汝不能識，洗心非正，落於邪見。或汝陰魔，或復天魔，或著鬼神，或遭魑魅；心中不明，認賊為子。」[^18]
 
-"When demonic states appear before you and you cannot recognize them, your cleansing of the mind is not right and you fall into wrong views. Whether it is a demon of your own aggregates, or a celestial demon, or possession by ghosts and spirits, or an encounter with goblins — the mind not clearly seeing, one takes the thief for one's own child." The four characters "taking the thief for one's child" are the core of the entire fifty skandha-demon teaching — the greatest danger of affliction lies not in its power but in the practitioner's mistaking affliction for realization. This is perfectly consonant with the Yogācāra definition of ignorance as "darkness regarding principles and things": the essence of ignorance is precisely "not recognizing."
+"When demonic states appear before you and you cannot recognize them, your cleansing of the mind is not right and you fall into wrong view. Whether it is a demon of your own aggregates, or a celestial demon, or possession by ghosts and spirits, or an encounter with goblins — the mind not clearly seeing, one takes the thief for one's own child." The four characters "taking the thief for one's child" are the core of the entire fifty skandha-demon teaching — the greatest danger of affliction lies not in its power but in the practitioner's mistaking affliction for realization. This is perfectly consonant with the Yogācāra definition of ignorance as "darkness regarding principles and things": the essence of ignorance is precisely "not recognizing."
 
 Among the ten demons of the feeling-aggregate, greed, hatred, delusion, conceit, and doubt all manifest. The mad-demon of conceit is especially vivid:
 
@@ -289,7 +289,7 @@ The Cheng Weishi Lun defines each affliction through the standard framework of "
 
 **Hatred (dveṣa):** "Resentful hostility toward suffering and its sources; its nature is hostility. Its function is to obstruct non-hatred and to serve as the basis of unease and of evil conduct. For hatred necessarily causes feverish torment of body and mind and gives rise to evil karma, because it is unwholesome in nature."[^37]
 
-**Delusion (moha):** "Darkness regarding all principles and things; its nature is obscuration. Its function is to obstruct non-delusion and to serve as the basis of all contamination. For from ignorance arise doubt, wrong views, greed and other afflictions, secondary afflictions and karma, which bring about future contaminated dharmas."[^38]
+**Delusion (moha):** "Darkness regarding all principles and things; its nature is obscuration. Its function is to obstruct non-delusion and to serve as the basis of all contamination. For from ignorance arise doubt, wrong view, greed and other afflictions, secondary afflictions and karma, which bring about future contaminated dharmas."[^38]
 
 **Conceit (māna):** "Exalting oneself over others; its nature is haughtiness. Its function is to obstruct non-conceit and produce suffering. For one who has conceit is not humble in mind toward virtue and the virtuous, and from this the turning of birth-and-death is without end and all sufferings are undergone. This conceit has seven or nine varieties."[^39]
 
@@ -305,17 +305,17 @@ Especially noteworthy in the definition of delusion is "serving as the basis of 
 
 The five views constitute the complete map of intellectual-level affliction:
 
-**Satkāya-dṛṣṭi** — "Grasping at self and what belongs to self within the five appropriated aggregates; its function is to serve as the basis of all views."[^42]
+**The view of the body (satkāya-dṛṣṭi)** — "Grasping at self and what belongs to self within the five appropriated aggregates; its function is to serve as the basis of all views."[^42]
 
-**Antagrāha-dṛṣṭi** — "Grasping at annihilationism or eternalism; it obstructs the middle path and liberation."[^43]
+**Extreme view (antagrāha-dṛṣṭi)** — "Grasping at annihilationism or eternalism; it obstructs the middle path and liberation."[^43]
 
-**Mithyā-dṛṣṭi** — "Denying cause and effect, function, and real entities, together with all other wrong adherences that are not among the other four views."[^44]
+**Wrong view (mithyā-dṛṣṭi)** — "Denying cause and effect, function, and real entities, together with all other wrong adherences that are not among the other four views."[^44]
 
-**Dṛṣṭi-parāmarśa** — "Grasping views and their supporting aggregates as supreme and as able to bring purity; it serves as the basis of all disputes."[^45]
+**Clinging to views (dṛṣṭi-parāmarśa)** — "Grasping views and their supporting aggregates as supreme and as able to bring purity; it serves as the basis of all disputes."[^45]
 
-**Śīla-vrata-parāmarśa** — "Grasping the precepts and observances that accord with those views, and their supporting aggregates, as supreme and as able to bring purity; it serves as the basis of fruitless, toilsome asceticism."[^46]
+**Clinging to precepts and observances (śīla-vrata-parāmarśa)** — "Grasping the precepts and observances that accord with those views, and their supporting aggregates, as supreme and as able to bring purity; it serves as the basis of fruitless, toilsome asceticism."[^46]
 
-The five views have a strict hierarchical relationship: satkāya-dṛṣṭi is "the basis of all views" — first comes self-grasping; only then come the two extremes of annihilation and permanence, the wrong view that denies cause and effect, the attachment to views that takes one's view as supreme, and the attachment to precepts that takes precepts as the path. Simultaneously, "the five views are mutually exclusive in arising, for there cannot be multiple wisdoms in a single mind-moment"[^47] — the five views share a single mental factor of "wisdom" (defiled wisdom), so in one moment of mind only one view can be active.
+The five views have a strict hierarchical relationship: the view of the body is "the basis of all views" — first comes self-grasping; only then come the two extremes of annihilation and permanence, the wrong view that denies cause and effect, the clinging to views that takes one's view as supreme, and the clinging to precepts and observances that takes precepts as the path. Simultaneously, "the five views are mutually exclusive in arising, for there cannot be multiple wisdoms in a single mind-moment"[^47] — the five views share a single mental factor of "wisdom" (defiled wisdom), so in one moment of mind only one view can be active.
 
 #### 2.11 Cheng Weishi Lun, Fascicle 6: Discriminative vs. Innate Arising
 
@@ -325,9 +325,9 @@ This is one of the paper's core analyses:
 
 "Among these ten afflictions, general and specific, six are both innate and discriminative in arising, because they can arise both spontaneously and through deliberation. Doubt and the latter three views are exclusively discriminative, because they arise only through the power of bad companions or false teachings together with one's own deliberate reflection."
 
-**Six are both innate and discriminative:** greed, hatred, delusion, conceit, satkāya-dṛṣṭi, and antagrāha-dṛṣṭi — these six have both an innate type that has arisen spontaneously since beginningless time and a discriminative type that arises through reflection prompted by false teachings and bad companions.
+**Six are both innate and discriminative:** greed, hatred, delusion, conceit, the view of the body, and extreme view — these six have both an innate type that has arisen spontaneously since beginningless time and a discriminative type that arises through reflection prompted by false teachings and bad companions.
 
-**Exclusively discriminative:** doubt, wrong views, attachment to views, and attachment to precepts and rituals — these four have only the discriminative form; they can arise only through external false teachings or one's own deliberation.
+**Exclusively discriminative:** doubt, wrong view, clinging to views, and clinging to precepts and observances — these four have only the discriminative form; they can arise only through external false teachings or one's own deliberation.
 
 The soteriological significance:
 
@@ -337,7 +337,7 @@ The soteriological significance:
 
 Discriminatively-arisen afflictions are coarse and evident; at the path of seeing, right view suffices to sever them — like pulling up the stems and leaves of weeds above ground. Innately-arisen afflictions are subtle; they require long meditative cultivation on the path of cultivation before they are gradually cleared away — like digging out roots that run deep into the soil.
 
-On whether antagrāha-dṛṣṭi has an innate form there are divergent positions:
+On whether extreme view has an innate form there are divergent positions:
 
 > 「有義：唯斷。常見相麁，惡友等力方引生故。《瑜伽》等說：何邊執見是俱生耶？謂斷見攝。」
 
@@ -391,11 +391,11 @@ The two-obstruction system represents the highest-level architecture of Yogācā
 
 > 「所知障者，謂執遍計所執實法，薩迦耶見而為上首，見、疑、無明、愛、恚、慢等。覆所知境無顛倒性，能障菩提，名所知障。」[^59]
 
-"The afflictive obstruction: grasping at the real self of what is pervasively imagined, with satkāya-dṛṣṭi at its head — the one hundred and twenty-eight root afflictions and the secondary afflictions that flow from them. All these disturb and torment the bodies and minds of sentient beings and can obstruct nirvāṇa; they are called the afflictive obstruction."
+"The afflictive obstruction: grasping at the real self of what is pervasively imagined, with the view of the body at its head — the one hundred and twenty-eight root afflictions and the secondary afflictions that flow from them. All these disturb and torment the bodies and minds of sentient beings and can obstruct nirvāṇa; they are called the afflictive obstruction."
 
-"The cognitive obstruction: grasping at the real dharmas of what is pervasively imagined, with satkāya-dṛṣṭi at its head — views, doubt, ignorance, love, hatred, conceit and the rest. They cover over the undistorted nature of the knowable object and can obstruct bodhi; they are called the cognitive obstruction."
+"The cognitive obstruction: grasping at the real dharmas of what is pervasively imagined, with the view of the body at its head — views, doubt, ignorance, love, hatred, conceit and the rest. They cover over the undistorted nature of the knowable object and can obstruct bodhi; they are called the cognitive obstruction."
 
-Both share satkāya-dṛṣṭi as their "chief," but differ in object: the afflictive obstruction grasps at a "real self" (pudgala-ātman), the cognitive obstruction grasps at "real dharmas" (dharma-ātman). The former obstructs liberation from saṃsāra; the latter obstructs omniscient awakening.
+Both share the view of the body as their "chief," but differ in object: the afflictive obstruction grasps at a "real self" (pudgala-ātman), the cognitive obstruction grasps at "real dharmas" (dharma-ātman). The former obstructs liberation from saṃsāra; the latter obstructs omniscient awakening.
 
 The path-differentiation is explicit: "The two vehicles can only sever the afflictive obstruction; bodhisattvas sever both. Permanent severance of both requires the noble path; suppression of both manifestations can be achieved through mundane paths as well."[^60] Here the fundamental difference between the bodhisattva path and the path of the two vehicles appears: the two vehicles need only sever the afflictive obstruction to enter nirvāṇa; the bodhisattva must sever both obstructions to attain buddhahood.
 
@@ -477,7 +477,7 @@ Eighth consciousness: "Its nature is solely unobscured [and indeterminate], with
 
 Vasubandhu's Pañcaskandhaka-prakaraṇa provides more concise definitions than the Cheng Weishi Lun: greed is "defiled attachment and clinging to the five appropriated aggregates"; hatred is "delighting in causing harm to sentient beings"; conceit is the seven kinds of conceit; ignorance is "lack of understanding regarding karmic results and the truths and jewels"; doubt is "vacillation regarding the truths and the rest."[^76]
 
-The treatise confirms the discriminative-innate classification: "Among the afflictions, the latter three views and doubt are exclusively discriminatively-arisen; the rest are both innate and discriminatively-arisen."[^77] "The latter three views" are wrong views, attachment to views, and attachment to precepts and rituals — together with doubt, four kinds that are exclusively discriminatively-arisen. This agrees with the Cheng Weishi Lun's determination.
+The treatise confirms the discriminative-innate classification: "Among the afflictions, the latter three views and doubt are exclusively discriminatively-arisen; the rest are both innate and discriminatively-arisen."[^77] "The latter three views" are wrong view, clinging to views, and clinging to precepts and observances — together with doubt, four kinds that are exclusively discriminatively-arisen. This agrees with the Cheng Weishi Lun's determination.
 
 ---
 
@@ -487,13 +487,13 @@ The treatise confirms the discriminative-innate classification: "Among the affli
 
 Traditional pedagogy often presents the six root afflictions as a flat list of negative qualities. But synthesizing the scriptural and treatise evidence reveals clear structural hierarchy among the six.
 
-**Layer one: delusion (ignorance) as the total root.** The Cheng Weishi Lun determines that delusion has "serving as the basis of all contamination" as its function — from ignorance arise doubt, wrong views, greed and the other afflictions.[^78] If the affliction system is a tree, ignorance is its roots. While the roots remain, pruning branches achieves nothing lasting.
+**Layer one: delusion (ignorance) as the total root.** The Cheng Weishi Lun determines that delusion has "serving as the basis of all contamination" as its function — from ignorance arise doubt, wrong view, greed and the other afflictions.[^78] If the affliction system is a tree, ignorance is its roots. While the roots remain, pruning branches achieves nothing lasting.
 
 **Layer two: greed and hatred as twin wings.** On the foundation of ignorance, the mind generates attachment to "existence" (greed) and hostility toward "suffering" (hatred) — one pulling, one pushing, driving sentient beings through the six destinies. Greed, hatred, and delusion together constitute the "three unwholesome roots" — the core engine of the affliction system.
 
 **Layer three: conceit and doubt as subtle obstacles.** Conceit is "exalting oneself over others; its nature is haughtiness" — it is not as violent as greed or hatred, yet it seeps into all interpersonal comparison and self-evaluation. Khemaka's experience proves that even after right view is established, self-conceit can remain. Doubt is "vacillation regarding the truths; its nature is indecision" — it prevents wholesome qualities from arising and is the first threshold of entering the path. Conceit and doubt are the "glue" of the affective layer and the cognitive layer respectively — keeping one who has already seen the truth from acting.
 
-**Layer four: the five views as systematic cognitive error.** The five views take defiled wisdom as their substance; they are errors committed with the intellect — not impulse but reasoning. Satkāya-dṛṣṭi is "the basis of all views"[^79]: first there is self-grasping, and only then the two extremes of annihilation and permanence (extreme views), the denial of cause and effect (wrong views), taking one's view as true (attachment to views), and taking what is not the path as the path (attachment to precepts and rituals). The five views have a strict order of arising: self-view → extreme views → wrong views → attachment to views / attachment to precepts and rituals.
+**Layer four: the five views as systematic cognitive error.** The five views take defiled wisdom as their substance; they are errors committed with the intellect — not impulse but reasoning. The view of the body is "the basis of all views"[^79]: first there is self-grasping, and only then the two extremes of annihilation and permanence (extreme view), the denial of cause and effect (wrong view), taking one's view as true (clinging to views), and taking what is not the path as the path (clinging to precepts and observances). The five views have a strict order of arising: view of the body → extreme view → wrong view → clinging to views / clinging to precepts and observances.
 
 Extending this series' vehicle metaphor: if omnipresent factors are the engine, object-specific factors the steering wheel, and wholesome factors the fuel for liberation, then root afflictions are the contaminants mixed into the fuel. Ignorance (delusion) is the sediment at the bottom of the tank — every fuel load is polluted by it. Greed and hatred are two types of corrosive agent — greed adheres, hatred burns. Conceit and doubt are microscopic particles clogging the fuel line — tiny yet lethal. The five views are counterfeit fuel labels — making you believe you've loaded the right fuel when the direction is entirely wrong.
 
@@ -525,15 +525,15 @@ In the first five consciousnesses there are only the three innate afflictions of
 
 ### 3.4 The Views: Intellectual-Level Contamination
 
-The five views are special in that they take "defiled wisdom" (kliṣṭa-prajñā) as their substance — not affective impulse but cognitive systematic error. One can be "rationally thinking" while deeply entrenched in wrong views — indeed, the more one thinks, the further one strays.
+The five views are special in that they take "defiled wisdom" (kliṣṭa-prajñā) as their substance — not affective impulse but cognitive systematic error. One can be "rationally thinking" while deeply entrenched in wrong view — indeed, the more one thinks, the further one strays.
 
-Satkāya-dṛṣṭi is the root of all views. The Āgama analysis of twenty identity-views exhaustively maps every location where "self" can hide — form is self, form is other than self, self is in form, form is in self — four variants for each aggregate, twenty in all. Yogācāra develops this into the theory of "pervasive discrimination": upon dependent-nature dharmas, one discriminates a real self and real dharmas.
+The view of the body is the root of all views. The Āgama analysis of twenty views of the body exhaustively maps every location where "self" can hide — form is self, form is other than self, self is in form, form is in self — four variants for each aggregate, twenty in all. Yogācāra develops this into the theory of "pervasive discrimination": upon dependent-nature dharmas, one discriminates a real self and real dharmas.
 
-Antagrāha-dṛṣṭi is the direct extension of satkāya-dṛṣṭi: once there is a "self," the question necessarily follows — "Is the self eternal (eternalism) or will it be destroyed (annihilationism)?" Eternalism and annihilationism are two extremes, and the practice of the middle way is obstructed by both. The Cheng Weishi Lun records the debate over whether extreme views are innate — one position holds that only annihilationism is innate (because an animal meeting danger fears that "I" will be cut off); another holds that eternalism is also innate (because animals store food, implying the presupposition that "I will go on existing").[^85] The debate itself illustrates the "spontaneous" character of innate afflictions: they need no teaching and no reasoning; they simply operate naturally.
+Extreme view is the direct extension of the view of the body: once there is a "self," the question necessarily follows — "Is the self eternal (eternalism) or will it be destroyed (annihilationism)?" Eternalism and annihilationism are two extremes, and the practice of the middle way is obstructed by both. The Cheng Weishi Lun records the debate over whether extreme view is innate — one position holds that only annihilationism is innate (because an animal meeting danger fears that "I" will be cut off); another holds that eternalism is also innate (because animals store food, implying the presupposition that "I will go on existing").[^85] The debate itself illustrates the "spontaneous" character of innate afflictions: they need no teaching and no reasoning; they simply operate naturally.
 
-Wrong views have the broadest scope — "denying cause and effect, function, and real entities, together with all other wrong adherences that are not among the other four views."[^86] Denying cause and effect is the most fundamental wrong view; denying the efficacy of practice (that wholesome karma bears no fruit) is the most dangerous. The Śūraṅgama-sūtra's emptiness-demon — "denying causality, plunging entirely into emptiness" — is precisely wrong view in the mutated form it takes in practice.
+Wrong view has the broadest scope — "denying cause and effect, function, and real entities, together with all other wrong adherences that are not among the other four views."[^86] Denying cause and effect is the most fundamental wrong view; denying the efficacy of practice (that wholesome karma bears no fruit) is the most dangerous. The Śūraṅgama-sūtra's emptiness-demon — "denying causality, plunging entirely into emptiness" — is precisely wrong view in the mutated form it takes in practice.
 
-Attachment to views and attachment to precepts and rituals are "second-order views" — taking one's view as supreme ("my view is the most correct") and taking precepts as the path ("through ascetic practice alone one can be liberated"). "It serves as the basis of all disputes"[^87] — the psychological root of religious wars and sectarian conflict is precisely attachment to views.
+Clinging to views and clinging to precepts and observances are "second-order views" — taking one's view as supreme ("my view is the most correct") and taking precepts as the path ("through ascetic practice alone one can be liberated"). "It serves as the basis of all disputes"[^87] — the psychological root of religious wars and sectarian conflict is precisely clinging to views.
 
 ### 3.5 Conceit and Doubt: The Subtle Obstacles
 
@@ -541,7 +541,7 @@ Conceit and doubt are not as violent as greed and hatred, nor as systematic as t
 
 **Conceit's** seven varieties (conceit, over-conceit, conceit-exceeding-conceit, self-conceit, overestimating conceit, inferiority conceit, wrong conceit) display the many faces of self-exaltation. "Inferiority conceit" deserves special note — "deeming oneself only slightly inferior to the greatly superior" — seemingly humble, yet in fact establishing one's own position through comparison. "I am just a little worse than he is" is still "comparing," still conceit.
 
-Khemaka's experience is conceit's finest clinical case.[^88] He had already seen correctly that the five aggregates are not self — this was not a problem of view. Yet "self-conceit, self-desire, self-tendency" still remained — as a garment washed clean still keeps a lingering odor. From the Yogācāra perspective, he had severed discriminatively-arisen self-view (path of seeing) but had not yet cleared innately-arisen self-conceit (the object to be treated on the path of cultivation).
+Khemaka's experience is conceit's finest clinical case.[^88] He had already seen correctly that the five aggregates are not self — this was not a problem of view. Yet "self-conceit, self-desire, self-tendency" still remained — as a garment washed clean still keeps a lingering odor. From the Yogācāra perspective, he had severed the discriminatively-arisen view of the body (path of seeing) but had not yet cleared innately-arisen self-conceit (the object to be treated on the path of cultivation).
 
 The demon of self-conceit among the ten demons of the feeling-aggregate in the Śūraṅgama-sūtra is more vivid still — the seven conceits "erupt at once; in one's mind one slights even the Tathāgatas of the ten directions."[^89] This is not worldly arrogance but the overestimating conceit of practice — a special experience in meditation is mistaken for realization, and from it boundless self-conceit arises.
 
@@ -549,19 +549,19 @@ The demon of self-conceit among the ten demons of the feeling-aggregate in the �
 
 The Āgamas determine that doubt's antidote is "contemplation of dependent origination"[^91] — not faith, but rational observation. The Ekottarāgama specifies doubt's content: "Is there a self? Is there no self? Is there birth? Is there no birth? … Are there those who attain realization? Are there none who attain realization?"[^92] — these are not casual hesitations but fundamental wavering on the most basic questions of practice.
 
-Doubt comes last among the five hindrances (sensual desire, hatred, sleep, agitation-and-regret, doubt) and last among the three fetters (self-view, attachment to precepts, doubt) — it is the final threshold that must be crossed to enter the path. Once the "doubt" in the stream-enterer's "cutting of three fetters" is severed, there is no more falling back — because he has personally verified the truth of the four noble truths and no longer needs to waver.
+Doubt comes last among the five hindrances (sensual desire, hatred, sleep, agitation-and-regret, doubt) and last among the three fetters (the view of the body, clinging to precepts and observances, doubt) — it is the final threshold that must be crossed to enter the path. Once the "doubt" in the stream-enterer's "cutting of three fetters" is severed, there is no more falling back — because he has personally verified the truth of the four noble truths and no longer needs to waver.
 
 ### 3.6 Discriminative vs. Innate Arising: Path of Seeing and Path of Cultivation
 
 This is the most precise analysis in Yogācāra affliction theory and the distinction with the greatest impact on practical guidance.
 
-**Discriminatively-arisen afflictions** require three conditions: unwholesome companions (associating with unwholesome persons), false teachings (hearing what is not the true Dharma), and one's own deliberate reflection (inferring through attention not in accord with principle).[^93] All three are acquired — no one is born with wrong views; they must be taught, learned, and reasoned into existence.
+**Discriminatively-arisen afflictions** require three conditions: unwholesome companions (associating with unwholesome persons), false teachings (hearing what is not the true Dharma), and one's own deliberate reflection (inferring through attention not in accord with principle).[^93] All three are acquired — no one is born with wrong view; it must be taught, learned, and reasoned into existence.
 
 **Innately-arisen afflictions** are characterized by "spontaneity" (anābhoga) — from beginningless time, without external triggers, they simply operate. An infant does not need to be taught to crave its mother's milk; an animal does not need instruction to fear death — these are all expressions of innate affliction.
 
 The significance of the discriminative/innate distinction for practice:
 
-The discriminatively-arisen are "coarse and easily severed"; at the path of seeing, right view suffices to treat them — this is why "hearing the Dharma" is so important. Correct education in the meaning of the Dharma can directly break wrong views, attachment to precepts and rituals, attachment to views, and the other discriminatively-arisen afflictions. When a person hears the teaching of dependent origination and non-self and reflects on it as it truly is, the moment the right view of the path of seeing arises, discriminatively-arisen self-view, extreme views and the rest are severed at once — as sunlight breaks through darkness.
+The discriminatively-arisen are "coarse and easily severed"; at the path of seeing, right view suffices to treat them — this is why "hearing the Dharma" is so important. Correct education in the meaning of the Dharma can directly break wrong view, clinging to precepts and observances, clinging to views, and the other discriminatively-arisen afflictions. When a person hears the teaching of dependent origination and non-self and reflects on it as it truly is, the moment the right view of the path of seeing arises, the discriminatively-arisen view of the body, extreme view and the rest are severed at once — as sunlight breaks through darkness.
 
 The innately-arisen are "subtle and difficult to sever" and require long cultivation on the path of cultivation.[^94] This is why "meditative practice" is indispensable. Right view can tell you that the five aggregates are not self, but the seeds of self-grasping hidden deep in the ālaya-vijñāna do not vanish because you "know." They require repeated cultivation of calm and insight, observing arising and passing away again and again, before they gradually weaken and are finally cleared — as the bhikṣu Khemaka said: "progressive contemplation, observing arising and passing away."
 
@@ -619,7 +619,7 @@ The "four non-universalities" of the afflictions form an interesting contrast wi
 
 S3-P08's eleven wholesome factors and S3-P09's six root afflictions (plus four indeterminates) form a precise complementary pair:
 
-Non-greed treats greed; non-hatred treats hatred; non-delusion treats delusion — the three wholesome roots directly treat the three unwholesome roots.[^105] Faith treats doubt — faith's three aspects (trusting in reality, trusting in virtue, trusting in capacity) precisely answer doubt's three layers of vacillation (Is causality real? Do the Three Jewels have virtue? Am I capable of practice?). Shame and dread-of-blame treat attachment to views and attachment to precepts and rituals — the inner moral sense and the outer moral sense guard against the conceit of "taking one's view as supreme." Non-harming treats the extreme form of hatred — turning "delighting in causing harm to sentient beings" into "not harming or distressing sentient beings."
+Non-greed treats greed; non-hatred treats hatred; non-delusion treats delusion — the three wholesome roots directly treat the three unwholesome roots.[^105] Faith treats doubt — faith's three aspects (trusting in reality, trusting in virtue, trusting in capacity) precisely answer doubt's three layers of vacillation (Is causality real? Do the Three Jewels have virtue? Am I capable of practice?). Shame and dread-of-blame treat clinging to views and clinging to precepts and observances — the inner moral sense and the outer moral sense guard against the conceit of "taking one's view as supreme." Non-harming treats the extreme form of hatred — turning "delighting in causing harm to sentient beings" into "not harming or distressing sentient beings."
 
 But treatment is not annihilation. The Cheng Weishi Lun's language is "obstructs non-greed" and "obstructs non-hatred" — affliction "obstructs" wholesome qualities; wholesome qualities also "obstruct" affliction. The two are alternative possible directions for the same mental-factor position: facing the same object, one can generate greed (defiled attachment) or non-greed (dispassion or equanimity). This is not destroying one and establishing another but a directional shift in each moment of choice.
 
@@ -764,9 +764,9 @@ Next, we turn to the fifth category of mental factors — the twenty secondary a
 | S3-P04 Manas: The Invisible Ego | P04 treats manas's four afflictions (self-delusion, self-view, self-conceit, self-love) in detail. P09 situates them within the complete affliction system |
 | S3-P05 The Sixth Consciousness: The Only Mirror | P05 identifies the sixth consciousness as the subject of practice. P09 determines it accompanies all ten afflictions — the primary battlefield of affliction is also the primary arena of practice |
 | S3-P06 The First Five: Directness of Perception | P06 discusses the first five consciousnesses' direct perception. P09 determines they accompany only the three innate afflictions of greed, hatred, and delusion, "because they lack discrimination," confirming P06's directness thesis |
-| S3-P07 Universal & Object-Specific Factors | P07 establishes the four-universality framework. P09 responds with the "four non-universalities," forming an omnipresent-factors ↔ afflictions contrast |
+| S3-P07 Omnipresent & Object-Specific Factors | P07 establishes the four-universality framework. P09 responds with the "four non-universalities," forming an omnipresent-factors ↔ afflictions contrast |
 | S3-P08 Wholesome Mental Factors: Fuel for Practice | Complementary pair: P08 wholesome factors (fuel toward liberation) ↔ P09 affliction factors (contaminants toward saṃsāra). The three wholesome roots directly treat the three unwholesome roots, faith treats doubt, and non-harming treats hatred — forming the P08 ↔ P09 complementary loop |
-| S3-P10 Subsidiary Afflictions: Branches of Suffering | P09's six root afflictions are the engine of defilement; P10's twenty secondary afflictions are the exhaust the running engine produces. "Because they can generate latent tendencies" — root afflictions generate secondary afflictions, so that P09 → P10 forms a causal unfolding |
+| S3-P10 Secondary Afflictions: Branches of Suffering | P09's six root afflictions are the engine of defilement; P10's twenty secondary afflictions are the exhaust the running engine produces. "Because they can generate latent tendencies" — root afflictions generate secondary afflictions, so that P09 → P10 forms a causal unfolding |
 | S2-P08 Ignorance as Perceptual Inversion | S2 analyzes ignorance from the prajñā perspective. P09 analyzes delusion (ignorance) as the chief of the six root afflictions from the Yogācāra perspective, supplementing S2-P08 with an analysis from the side of the doctrinal system |
 | S2-P03 Going Deep Inward into the Formations | S2-P03 discusses the formation-aggregate and "going deep." Affliction mental factors belong to the formation-aggregate. "Going deep" means deeply observing the operations of the formation-aggregate including afflictions |
 | S1-P06 Awareness as Turning Point | S1-P06 discusses attention in accord with principle and awareness. The six affliction-causes include "attention not in accord with principle" as trigger. Awareness (attention in accord with principle) is S1-P06's core thesis, here confirmed through affliction theory |
@@ -776,7 +776,7 @@ Next, we turn to the fifth category of mental factors — the twenty secondary a
 
 ## Footnotes
 
-[^1]: *Cheng Weishi Lun* 成唯識論, fasc. 6: 「由無明，起疑、邪見、貪等煩惱、隨煩惱業，能招後生雜染法故」 "From ignorance arise doubt, wrong views, greed and other afflictions … which bring about future contaminated dharmas." *Taishō* Vol. 31, No. 1585.
+[^1]: *Cheng Weishi Lun* 成唯識論, fasc. 6: 「由無明，起疑、邪見、貪等煩惱、隨煩惱業，能招後生雜染法故」 "From ignorance arise doubt, wrong view, greed and other afflictions … which bring about future contaminated dharmas." *Taishō* Vol. 31, No. 1585.
 [^2]: *Saṃyuktāgama* 雜阿含經, fasc. 24 (Sūtra 613): 「純不善積聚者，謂三不善根」 "The purely unwholesome accumulation consists of the three unwholesome roots." *Taishō* Vol. 2, No. 0099.
 [^3]: *Saṃyuktāgama*, fasc. 5 (Sūtra 103): Khemaka's testimony on residual self-conceit. 「於五受陰我慢、我欲、我使，未斷、未知、未離、未吐」 *Taishō* Vol. 2, No. 0099.
 [^4]: Same as [^2].
@@ -784,7 +784,7 @@ Next, we turn to the fifth category of mental factors — the twenty secondary a
 [^6]: *Ekottarāgama* 增一阿含經, fasc. 13: three unwholesome roots and the fall into the three evil destinies; three wholesome roots and birth in good destinies. *Taishō* Vol. 2, No. 0125.
 [^7]: *Saṃyuktāgama*, fasc. 29 (Sūtra 797): the four fruits and their corresponding affliction-eliminations. *Taishō* Vol. 2, No. 0099.
 [^8]: *Saṃyuktāgama*, fasc. 32 (Sūtra 893): knowing the four noble truths as they truly are → cutting the five lower fetters. *Taishō* Vol. 2, No. 0099.
-[^9]: *Saṃyuktāgama*, fasc. 2 (Sūtra 45): twenty identity-views across the five appropriated aggregates. *Taishō* Vol. 2, No. 0099.
+[^9]: *Saṃyuktāgama*, fasc. 2 (Sūtra 45): twenty views of the body across the five appropriated aggregates. *Taishō* Vol. 2, No. 0099.
 [^10]: *Saṃyuktāgama*, fasc. 5 (Sūtra 103): Khemaka on residual self-conceit. *Taishō* Vol. 2, No. 0099.
 [^11]: *Saṃyuktāgama*, fasc. 5 (Sūtra 103): Khemaka on progressive contemplation eliminating self-conceit. *Taishō* Vol. 2, No. 0099.
 [^12]: *Saṃyuktāgama*, fasc. 10 (Sūtra 270): 「無常想者，能建立無我想，聖弟子住無我想，心離我慢，順得涅槃」 *Taishō* Vol. 2, No. 0099.
@@ -817,15 +817,15 @@ Next, we turn to the fifth category of mental factors — the twenty secondary a
 [^39]: *Cheng Weishi Lun*, fasc. 6: definition of conceit and its seven or nine varieties. 「恃己於他，高舉為性」 *Taishō* Vol. 31, No. 1585.
 [^40]: *Cheng Weishi Lun*, fasc. 6: definition of doubt. 「於諸諦理，猶豫為性」 *Taishō* Vol. 31, No. 1585.
 [^41]: *Cheng Weishi Lun*, fasc. 6: definition of bad view. 「顛倒推度，染慧為性」 *Taishō* Vol. 31, No. 1585.
-[^42]: *Cheng Weishi Lun*, fasc. 6: satkāya-dṛṣṭi. 「於五取蘊執我我所，一切見趣所依」 *Taishō* Vol. 31, No. 1585.
-[^43]: *Cheng Weishi Lun*, fasc. 6: antagrāha-dṛṣṭi. 「隨執斷常，障處中行出離」 *Taishō* Vol. 31, No. 1585.
-[^44]: *Cheng Weishi Lun*, fasc. 6: mithyā-dṛṣṭi. 「謗因果作用實事」 *Taishō* Vol. 31, No. 1585.
-[^45]: *Cheng Weishi Lun*, fasc. 6: dṛṣṭi-parāmarśa. 「於諸見及所依蘊執為最勝」 *Taishō* Vol. 31, No. 1585.
-[^46]: *Cheng Weishi Lun*, fasc. 6: śīla-vrata-parāmarśa. 「於隨順諸見戒禁及所依蘊執為最勝」 *Taishō* Vol. 31, No. 1585.
+[^42]: *Cheng Weishi Lun*, fasc. 6: the view of the body (satkāya-dṛṣṭi). 「於五取蘊執我我所，一切見趣所依」 *Taishō* Vol. 31, No. 1585.
+[^43]: *Cheng Weishi Lun*, fasc. 6: extreme view (antagrāha-dṛṣṭi). 「隨執斷常，障處中行出離」 *Taishō* Vol. 31, No. 1585.
+[^44]: *Cheng Weishi Lun*, fasc. 6: wrong view (mithyā-dṛṣṭi). 「謗因果作用實事」 *Taishō* Vol. 31, No. 1585.
+[^45]: *Cheng Weishi Lun*, fasc. 6: clinging to views (dṛṣṭi-parāmarśa). 「於諸見及所依蘊執為最勝」 *Taishō* Vol. 31, No. 1585.
+[^46]: *Cheng Weishi Lun*, fasc. 6: clinging to precepts and observances (śīla-vrata-parāmarśa). 「於隨順諸見戒禁及所依蘊執為最勝」 *Taishō* Vol. 31, No. 1585.
 [^47]: *Cheng Weishi Lun*, fasc. 6: 「五見展轉必不相應，非一心中有多慧故」 *Taishō* Vol. 31, No. 1585.
 [^48]: *Cheng Weishi Lun*, fasc. 6: discriminative vs. innate classification. *Taishō* Vol. 31, No. 1585.
 [^49]: *Cheng Weishi Lun*, fasc. 6: 「分別起者唯見所斷……俱生者唯修所斷」 *Taishō* Vol. 31, No. 1585.
-[^50]: *Cheng Weishi Lun*, fasc. 6: debate on innate antagrāha-dṛṣṭi. *Taishō* Vol. 31, No. 1585.
+[^50]: *Cheng Weishi Lun*, fasc. 6: debate on innate extreme view. *Taishō* Vol. 31, No. 1585.
 [^51]: *Cheng Weishi Lun*, fasc. 6: 「分別慢等純苦趣無」 *Taishō* Vol. 31, No. 1585.
 [^52]: *Cheng Weishi Lun*, fasc. 6: affliction-consciousness correlations. *Taishō* Vol. 31, No. 1585.
 [^53]: *Bāshí Guījǔ Bǔzhù* 八識規矩補註, lower fasc.: the eighth consciousness does not accompany afflictions. 「此言第八識因中……不與煩惱俱故」 *Taishō* Vol. 45, No. 1865.

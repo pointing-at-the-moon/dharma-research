@@ -24,10 +24,10 @@ S1 準備法器，S2 以般若照見空性，S3 以唯識展開有的精密結�
 | 4 | 末那識：看不見的我執 | Manas-vijñāna: The Invisible Ego | [中](../papers/S3-P04_末那識_看不見的我執.md) · [EN](../papers/S3-P04_manas-vijnana-invisible-ego.md) |
 | 5 | 第六意識：唯一能照鏡子的識 | The Sixth Consciousness: The Only Mind That Can Look in the Mirror | [中](../papers/S3-P05_第六意識_唯一能照鏡子的識.md) · [EN](../papers/S3-P05_sixth-consciousness-only-mirror.md) |
 | 6 | 前五識：感官的直接性 | The First Five Consciousnesses: Directness of Perception | [中](../papers/S3-P06_前五識_感官的直接性.md) · [EN](../papers/S3-P06_first-five-directness-of-perception.md) |
-| 7 | 遍行與別境：心理引擎 | Universal and Object-Specific Mental Factors: The Psychological Engine | [中](../papers/S3-P07_遍行與別境_心理引擎.md) · [EN](../papers/S3-P07_universal-object-specific-mental-factors.md) |
+| 7 | 遍行與別境：心理引擎 | Omnipresent and Object-Specific Mental Factors: The Psychological Engine | [中](../papers/S3-P07_遍行與別境_心理引擎.md) · [EN](../papers/S3-P07_universal-object-specific-mental-factors.md) |
 | 8 | 善心所：修行的燃料 | Wholesome Mental Factors: Fuel for Practice | [中](../papers/S3-P08_善心所_修行的燃料.md) · [EN](../papers/S3-P08_wholesome-mental-factors-fuel-for-practice.md) |
-| 9 | 根本煩惱與不定：輪迴的引擎 | Fundamental Afflictions and Indeterminates: The Engine of Saṃsāra | [中](../papers/S3-P09_根本煩惱與不定_輪迴的引擎.md) · [EN](../papers/S3-P09_fundamental-afflictions-indeterminates-engine-of-samsara.md) |
-| 10 | 隨煩惱：煩惱的枝末 | Subsidiary Afflictions: Branches of Suffering | [中](../papers/S3-P10_隨煩惱_煩惱的枝末.md) · [EN](../papers/S3-P10_subsidiary-afflictions-branches-of-suffering.md) |
+| 9 | 根本煩惱與不定：輪迴的引擎 | Root Afflictions and Indeterminates: The Engine of Saṃsāra | [中](../papers/S3-P09_根本煩惱與不定_輪迴的引擎.md) · [EN](../papers/S3-P09_fundamental-afflictions-indeterminates-engine-of-samsara.md) |
+| 10 | 隨煩惱：煩惱的枝末 | Secondary Afflictions: Branches of Suffering | [中](../papers/S3-P10_隨煩惱_煩惱的枝末.md) · [EN](../papers/S3-P10_subsidiary-afflictions-branches-of-suffering.md) |
 | 11 | 色法：識所變現的世界 | Form Dharmas: The World Projected by Mind | [中](../papers/S3-P11_色法_識所變現的世界.md) · [EN](../papers/S3-P11_form-dharmas-world-projected-by-mind.md) |
 | 12 | 不相應行法：概念的假立 | Dissociated Factors: Conceptual Constructs | [中](../papers/S3-P12_不相應行法_概念的假立.md) · [EN](../papers/S3-P12_dissociated-factors-conceptual-constructs.md) |
 | 13 | 無為法：百法的終點 | Unconditioned Dharmas: The Destination of the Hundred Dharmas | [中](../papers/S3-P13_無為法_百法的終點.md) · [EN](../papers/S3-P13_unconditioned-dharmas-destination.md) |
