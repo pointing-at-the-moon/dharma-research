@@ -478,9 +478,9 @@ The precise Yogācāra positioning of S1-P06's "awareness as turning point" is n
 | S3-P03 Ālaya-vijñāna: Hard Drive of Life | The ālaya holds the sixth consciousness's seeds (causal condition); current consciousness perfumes seeds back into the ālaya — a perfumation cycle |
 | S3-P04 Manas: The Invisible Ego | Manas is the sixth consciousness's faculty (dominant condition); manas's purity or defilement directly influences consciousness's basic orientation |
 | S3-P06 The First Five: Directness of Perception | The five take objects and pass them to consciousness for discrimination — this paper covers the "translator"; the next covers the "couriers" |
-| S3-P07 Universals & Object-Specific Factors | This paper surveys consciousness's association with all 51 factors; P07 details the universal five and object-specific five |
+| S3-P07 Omnipresent & Object-Specific Factors | This paper surveys consciousness's association with all 51 factors; P07 details the universal five and object-specific five |
 | S3-P08 Wholesome Mental Factors | How wholesome factors associate with consciousness — detailed in P08 |
-| S3-P09 Fundamental Afflictions | Discrimination-arisen vs. innate afflictions — expanded in P09 |
+| S3-P09 Root Afflictions | Discrimination-arisen vs. innate afflictions — expanded in P09 |
 | S3-P13 Unconditioned Dharmas | Wonderful contemplation wisdom is consciousness's ultimate transformation |
 | S3-P14 Transformation into Wisdom | Consciousness → wonderful contemplation wisdom is one of the four wisdoms; P14 integrates all four |
 | S1-P06 Awareness as Turning Point | "Awareness" precisely positioned as the sixth consciousness's reflexive observation of its own mental-factor activity |

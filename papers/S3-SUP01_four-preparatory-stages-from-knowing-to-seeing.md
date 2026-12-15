@@ -543,7 +543,7 @@ The hundred dharmas are the necessary map — without it, the practitioner would
 |-------|---------------------------|
 | S3-P01 All Dharmas Without Self | P01's "all dharmas are without self" → SUP01 shows how the Four Stages transform the hundred dharmas from academic inventory to instruments of liberation |
 | S3-P02 Three Transformations: Panorama | P02's eight-consciousness structure → SUP01's objects of the four contemplations (apprehender side: mind dharmas and mental factors) |
-| S3-P07 Universal & Object-Specific Factors | P07's five universal factors (contact, attention, etc.) → SUP01 uses "contact" as the exemplary case for the four contemplations |
+| S3-P07 Omnipresent & Object-Specific Factors | P07's five universal factors (contact, attention, etc.) → SUP01 uses "contact" as the exemplary case for the four contemplations |
 | S3-P08 Wholesome Mental Factors: Fuel for Practice | P08's wholesome factors → SUP01's Path of Accumulation foundation (faith, diligence, shame, etc.) |
 | S3-P11 Form Dharmas: World Projected by Mind | P11's form dharmas → SUP01's objects of apprehended-emptiness observation (object side) |
 | S3-P12 Dissociated Formations: Conceptual Constructs | P12's "conventional designation" → SUP01's core objects for contemplation of name (paradigmatic name-designations) |

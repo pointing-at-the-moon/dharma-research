@@ -1,5 +1,5 @@
 ---
-title: "Universal and Object-Specific Mental Factors: The Psychological Engine"
+title: "Omnipresent and Object-Specific Mental Factors: The Psychological Engine"
 author: "釋慧鏡 (Shi Huijing)"
 series: "S3 Practice — Hundred Dharmas & Yogācāra Praxis (S3-P07)"
 series_short: "S3"
@@ -9,7 +9,7 @@ date: "2026-04"
 version: "1.2"
 license: "CC BY-NC-SA 4.0"
 ---
-# Universal and Object-Specific Mental Factors: The Psychological Engine
+# Omnipresent and Object-Specific Mental Factors: The Psychological Engine
 
 **The Minimal Complete Structure of Every Moment of Mind — From Inevitable Ignition to On-Demand Activation**
 

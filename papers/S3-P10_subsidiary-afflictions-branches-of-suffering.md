@@ -1,5 +1,5 @@
 ---
-title: "Subsidiary Afflictions: The Branches of Suffering"
+title: "Secondary Afflictions: The Branches of Suffering"
 author: "Shi Huijing (釋慧鏡)"
 series: "S3 Practice — Śatadharmaprakāśamukha & Yogācāra Praxis (S3-P10)"
 series_short: "S3"
@@ -9,7 +9,7 @@ date: "2026-04"
 version: "1.1"
 license: "CC BY-NC-SA 4.0"
 ---
-# Subsidiary Afflictions: The Branches of Suffering
+# Secondary Afflictions: The Branches of Suffering
 
 **A Systematic Unfolding of Three Classes — From Root to Branch**
 
@@ -782,7 +782,7 @@ Next, we enter the third of the five categories — the eleven form dharmas (S3-
 | S3-P04 Manas: The Invisible Ego | P04 discusses "four afflictions and eight major arising together"; §2.13 and §3.8 of this paper explain why manas associates only with the eight major |
 | S3-P05 The Sixth Consciousness: The Only Mirror | P05 discusses "root, secondary, faith, and the rest — all connected"; §2.13 of this paper explains why the sixth consciousness can have all twenty secondary afflictions |
 | S3-P06 The First Five Consciousnesses: Directness of Perception | P06 discusses the mental-factor configuration of the first five consciousnesses; §2.13 and §3.8 of this paper explain "the ten minor, being coarse and fierce, are absent from the five consciousnesses" |
-| S3-P07 Universal & Object-Specific Factors | P07 discusses the five object-specific factors; §3.6 of this paper argues loss-of-mindfulness, distraction, and improper-knowing are their corrupted forms |
+| S3-P07 Omnipresent & Object-Specific Factors | P07 discusses the five object-specific factors; §3.6 of this paper argues loss-of-mindfulness, distraction, and improper-knowing are their corrupted forms |
 | S3-P08 Wholesome Mental Factors: Fuel for Practice | P08 discusses faith, vigor, shame and dread-of-blame, and non-heedlessness; §3.3 (lack-of-shame and lack-of-dread) and §3.5 (lack-of-faith, indolence, heedlessness) of this paper are their mirror opposites |
 | S3-P09 Root Afflictions & Indeterminates | P09 establishes the six root afflictions as essential-nature sources; §3.9 of this paper argues the practice strategy of "cut the root, not the branches" |
 | S1-P06 Awareness as Turning Point | P10 takes secondary afflictions as the concrete objects of awareness — what practitioners first notice are branch afflictions such as anger, enmity, and distraction |
