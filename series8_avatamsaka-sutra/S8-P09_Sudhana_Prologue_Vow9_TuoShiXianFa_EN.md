@@ -373,7 +373,6 @@ The argument has unfolded in three layers: **textual fact** (the four-step closi
 - **P05 〈Practicing-Buddha, Not Stage-Buddha — A Perfect-Teaching Reading of "Faith-Consummation Is Buddhahood"〉**: §1.3, §3.2, §VI (Meghaśrī as First Abode as the concrete instance of "faith-consummation entering abodehood").
 - **P11 〈Ten Great Vows under Ten Windows〉**: §1.2 (the overall architecture of the Vow 9 × tenth-profound-gate pairing).
 - **P10 〈*Pǔ jiē huí xiàng* × The Gate of the Distinct Formation of the Ten Time-Periods Mutually Permeating〉 (forthcoming)**: §1.4, §VI (Vow 9 and Vow 10 as two phases of one act).
-- **S8.5 Sudhana's Southward Journey sub-series (forthcoming)**: §VI (this paper as the sub-series prologue).
 
 ---
 

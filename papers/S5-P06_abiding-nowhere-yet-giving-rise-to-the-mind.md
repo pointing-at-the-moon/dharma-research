@@ -360,9 +360,9 @@ Third, the corroboration layer: the Vimalakīrti Sūtra's "from non-abiding as r
 | S5-P04 (Dharma Should Still Be Let Go) | The raft analogy is another metaphor for non-abiding—letting go after use (non-abiding), not refusing to use (nihilism). P04's āśraya-parāvṛtti argument directly supports P06 (§3.4) |
 | S5-P05 (Merit Comparisons) | §10's "giving without abiding in marks" is the heart-method of merit comparisons. P05's "not receiving merit" = P06's "non-abiding" in the merit register |
 | S5-P07 (The Diamond Sūtra's Self-Reenactment) | §10 is in the first half (kleśāvaraṇa layer); the second half will subject "non-abiding" itself to jífēi negation. P07 previews this upgrade (§V) |
-| S5-P08 (One Cannot See the Tathāgata Through Marks) (preview) | From "not abiding in marks" to "seeing the Tathāgata"—§14's "if you see that all marks are not marks, then you see the Tathāgata" is P06's next station |
+| S5-P08 (One Cannot See the Tathāgata Through Marks) | From "not abiding in marks" to "seeing the Tathāgata"—§14's "if you see that all marks are not marks, then you see the Tathāgata" is P06's next station |
 | S3 (Hundred Dharmas Series) | Āśraya-parāvṛtti is a core operation in the S3 Yogācāra toolkit; P06 revisits S3's technology from S5's perspective (§3.4) |
-| S6 (Śūraṅgama Series) (preview) | The sevenfold examination is both a scriptural foundation for P06 and the core analytical framework for S6—P06 plants S6's seed (§3.6) |
+| S6 (Śūraṅgama Series) | The sevenfold examination is both a scriptural foundation for P06 and the core analytical framework for S6—P06 plants S6's seed (§3.6) |
 
 ---
 

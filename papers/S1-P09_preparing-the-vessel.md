@@ -378,7 +378,7 @@ See if you can do it.
 | S1-P06 | Awareness as the Turning Point | S1-P06 helps you notice your reactive patterns; S1-P09 helps you assess whether your vessel can hold the Dharma |
 | S1-P07 | Going Deeper into the Chain of Causation | S1-P07 argues the seed mechanism; S1-P09 examines whether you are ready to receive the seed teaching |
 | S1-P08 | Do Not Seek Outside | S1-P08 clarifies direction (stop seeking externally); S1-P09 examines the container (is your vessel ready?) |
-| S1-P10 | The Thirty-Seven Factors of Awakening (preview) | S1-P09 is the prerequisite (vessel prepared); S1-P10 is the method (practice via the thirty-seven factors) |
+| S1-P10 | The 37 Factors of Awakening: A Complete Methodology from 2500 Years Ago | S1-P09 is the prerequisite (vessel prepared); S1-P10 is the method (practice via the thirty-seven factors) |
 
 ---
 

@@ -400,7 +400,7 @@ This paper does not cite modern secondary interpretive works.
 | S6-P13 *Five Delusive Thinkings* | This paper extends S6-P13's "sudden in principle, gradual in phenomena" structural thesis. The "twenty years of removing excrement plus a single moment of recognizing the father" is the narrativized form of "gradual phenomena plus sudden principle." |
 | S7-P02 *One Great Cause and Open–Show–Awaken–Enter* | §3.1's loop verification is the application of S7-P02's "four-verb closed loop" to the Prodigal Son. |
 | S7-P03 *Burning House* | **Core dual and correction.** P03 handles "treating one as three" (cure for the power-seeker); P04 handles "treating three as one" (cure for the seeker of *śrāvaka* liberation). P03 found Madhyamaka–Yogācāra convergence; P04 finds divergence. §3.3 argues that this P03/P04 reversal discloses the issue-sensitivity of the Madhyamaka–Yogācāra relation. |
-| S7-P05 *Medicinal Herbs* (preview) | The Prodigal Son handles "the inner turn of faith and understanding"; Medicinal Herbs will handle "the different effects of one teaching across capacities," pushing the lineage tension to a further level. |
+| S7-P05 The Parable of the Medicinal Herbs: One Rain, Differentiated Reception | The Prodigal Son handles "the inner turn of faith and understanding"; Medicinal Herbs will handle "the different effects of one teaching across capacities," pushing the lineage tension to a further level. |
 
 ---
 

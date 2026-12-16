@@ -377,10 +377,10 @@ AI as the kōan mirror of the digital age — AI holds all knowledge but possess
 | S5-P01 Diamond Prajñā: The Jífēi Tripartite Formula as Trisvabhāva Mapping | Doctrinal foundation → methodological declaration: S5-P01 establishes the "jífēi = trisvabhāva" framework (map); S5-P02 tells you the map is not the road |
 | S5-P03 All Characteristics Are Illusory (preview) | When the jífēi formula unfolds on the object "characteristics," what different practice challenges does the mirror reveal? |
 | S5-P05 The Reward Paradox of Merit Comparisons (preview) | Using a reward mechanism to dismantle reward mechanisms: is the merit comparison itself a large-scale kōan? |
-| S5-P09 All Conditioned Phenomena Are Like Dreams (preview) | The six similes each cut one dimension of attachment; the mirror reveals a different self-portrait in each dimension |
+| S5-P09 All Conditioned Phenomena Are Like Dreams and Illusions | The six similes each cut one dimension of attachment; the mirror reveals a different self-portrait in each dimension |
 | S1–S3 Series | The X (construction) portion of the eight-series macro-scale jífēi structure |
-| S4 Series (preview) | AI as the kōan mirror of the digital age — AI holds all knowledge but no realization, constituting a perfect mirror |
-| S6–S8 Series (preview) | The "is called X" (re-establishment) portion of the eight-series macro-scale jífēi structure |
+| S4 Series | AI as the kōan mirror of the digital age — AI holds all knowledge but no realization, constituting a perfect mirror |
+| S6–S8 Series | The "is called X" (re-establishment) portion of the eight-series macro-scale jífēi structure |
 
 ---
 

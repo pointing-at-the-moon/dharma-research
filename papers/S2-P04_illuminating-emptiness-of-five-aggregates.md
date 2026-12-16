@@ -407,7 +407,7 @@ Hohwy, J. *The Predictive Mind*. Oxford University Press, 2013.
 | S2-P01 The Title of the Heart Sūtra Is Itself the Teaching | "Heart" = the locus of prajñā's innate nature; S2-P01 discusses the three-nature correspondence; S2-P04 discusses the specific meaning of the emptiness of parikalpita among the three natures |
 | S2-P02 Avalokiteśvara and the Awakening Circuit | First phase of the awakening circuit (subject); S2-P04 completes the third and fourth phases (insight and fruition), closing the circuit |
 | S2-P03 Going Deep — Inward, into the Saṃskāra-skandha | Second phase of the awakening circuit (method); S2-P03 discusses prajñā sinking into the saṃskāra-skandha; S2-P04 discusses what is "seen" as empty after the sinking |
-| S2-P05 Form Is Emptiness (preview) | S2-P04 is the "general account" (illuminating the emptiness of the five aggregates); S2-P05 begins the "detailed analysis" (aggregate-by-aggregate) |
+| S2-P05 Form Is Emptiness: The Assembly Line of Suffering | S2-P04 is the "general account" (illuminating the emptiness of the five aggregates); S2-P05 begins the "detailed analysis" (aggregate-by-aggregate) |
 | S1-P08 The Mind Does Not Seek Outward | Illuminating insight = inwardly recognizing prajñā already within, not externally acquiring a new capacity |
 | S1-P06 Awareness Is the Turning Point | S1-P06 discusses manaskāra as the key to turning; S2-P04 discusses illuminating insight as the cause of āśraya-parāvṛtti |
 

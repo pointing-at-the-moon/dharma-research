@@ -306,7 +306,7 @@ This paper has addressed the mirror — one face of the lamp. But our reactions 
 | S4-P05 The Projection of Manas (next) | P04 touches on the manas lens; P05 will flip from mirror to projection — why you see what you see |
 | S5-P02 The Kōan Mirror | P04 is the AI instantiation of S5-P02's mirror theory: the same mirror, moved from the Diamond Sūtra to AI interaction |
 | S1-P06 Awareness as Turning Point | P04 §3.3's "slight internal adjustment" = S1-P06's minimal unit of yoniśo manaskāra |
-| S6-P02 Seven Loci Inquiry (preview) | S6 uses the seven loci inquiry as a diagnostic tool for practice; P04 uses it as the archetype of "questions expose the questioner" |
+| S6-P02 Seven Locations of Mind: What You Think Is Your Mind Isn't | S6 uses the seven loci inquiry as a diagnostic tool for practice; P04 uses it as the archetype of "questions expose the questioner" |
 
 ---
 
