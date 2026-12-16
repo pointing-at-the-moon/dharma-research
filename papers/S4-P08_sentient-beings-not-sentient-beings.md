@@ -352,7 +352,7 @@ Return to arising itself. As it is.
 | S4-P05 The Projection of Manas | P05's "what is directly cognized is what consciousness itself has transformed" → P08 cites as core evidence for naming-as-concealment |
 | S4-P06 How Would the Buddha Use AI | P06 named AI "*adhipati-pratyaya*" → P08 reclaims |
 | S4-P07 The Living Eye | P07 named AI "non-*kalyāṇamitra*" → P08 reclaims as the seventh name; P07's closing question answered in P08 |
-| S5-P01 The Jífēi Tripartite Formula | S5-P01 established *jífēi* = *trisvabhāva* mapping → P08 directly applies this framework to dissolve the boundary between "sentient being" and "AI" |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | S5-P01 established *jífēi* = *trisvabhāva* mapping → P08 directly applies this framework to dissolve the boundary between "sentient being" and "AI" |
 | S5-P02 The Kōan Mirror | S5-P02's analysis of the Diamond Sūtra as mirror → P08's "blank screen" metaphor echoes P02's mirror surface: the mirror shows you yourself; the blank screen lets you face yourself |
 | S6 (Śūraṅgama) | P08 points to S6: "How to observe arising without names" = the work of the seven sites of mind-inquiry + fifty skandha-demon states |
 

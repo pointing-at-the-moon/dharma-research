@@ -578,15 +578,15 @@ The next paper, S5-P09, enters the Diamond Sūtra's final conclusion: the six si
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S5-P01: The *Jífēi* Formula Maps to Trisvabhāva | P01 established the trisvabhāva mapping framework. P08 applies it to §5's "body-marks are precisely non-body-marks" and §20's "complete form-body — precisely not the complete form-body — is called the complete form-body" |
+| S5-P01: Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | P01 established the trisvabhāva mapping framework. P08 applies it to §5's "body-marks are precisely non-body-marks" and §20's "complete form-body — precisely not the complete form-body — is called the complete form-body" |
 | S5-P02: The Kōan-Mirror | P02's know/realize distinction applies directly: do you *know* "one cannot see the Tathāgata through marks" or have you *realized* it? When you read this, what arises in your mind? If "a Tathāgata that cannot be seen through marks" arises — you are constructing marks again |
-| S5-P03: All Marks Are Illusory | Deconstruction–reconstruction pair: P03 deconstructs all marks (illusory); P08 reconstructs — after deconstruction, what you see is not nothingness but the Tathāgata |
-| S5-P04: Even the Dharma Should Be Abandoned | The thirty-two marks are the Buddha's form-body in the dependent nature — illusory-yet-functional, but not the dharma-body. Grasping marks to see the Tathāgata = grasping the raft as the shore |
-| S5-P05: The Merit Paradox | The merit comparison's "four-line verse surpasses seven treasures" = dharma-offering surpasses material offering = dharma-body surpasses form-body. P08 explains through trikāya doctrine why the dharma-body surpasses the form-body |
-| S5-P06: Generate Mind Without Abiding | P06→P08 transition: not abiding in marks → what do you see? P06 teaches how to generate mind without abiding; P08 asks what you see when not abiding — the dharma-body |
+| S5-P03: Whatever Has Marks Is Illusory: The Diamond Sūtra's First Cut | Deconstruction–reconstruction pair: P03 deconstructs all marks (illusory); P08 reconstructs — after deconstruction, what you see is not nothingness but the Tathāgata |
+| S5-P04: Dharma Should Still Be Let Go | The thirty-two marks are the Buddha's form-body in the dependent nature — illusory-yet-functional, but not the dharma-body. Grasping marks to see the Tathāgata = grasping the raft as the shore |
+| S5-P05: The Pedagogical Arc of Merit Comparisons | The merit comparison's "four-line verse surpasses seven treasures" = dharma-offering surpasses material offering = dharma-body surpasses form-body. P08 explains through trikāya doctrine why the dharma-body surpasses the form-body |
+| S5-P06: Abiding Nowhere, Yet Giving Rise to the Mind | P06→P08 transition: not abiding in marks → what do you see? P06 teaches how to generate mind without abiding; P08 asks what you see when not abiding — the dharma-body |
 | S5-P07: The Diamond Sūtra's Self-Replay | P07's dual-layer structure is P08's positioning framework: §5 in the first half (deconstructing form-body marks), §26 in the second half (deconstructing the thirty-two marks; §20 also falls in the second half) — the same thesis at two depths |
-| S5-P09: All Conditioned Phenomena Are Like Dreams | P08 negates seeing the Tathāgata through particular marks (specific negation); P09 negates the inherent reality of all conditioned phenomena (general negation) |
-| S1-P02: Bodhicitta and the Dharma Stream | P08 calls back to S1-P02's "dharma-body transcends the three times" — without arising or ceasing, not in past, present, or future. Re-opened within the S5 framework |
+| S5-P09: All Conditioned Phenomena Are Like Dreams and Illusions | P08 negates seeing the Tathāgata through particular marks (specific negation); P09 negates the inherent reality of all conditioned phenomena (general negation) |
+| S1-P02: Initial Arising of Bodhicitta and Dharma-Flow | P08 calls back to S1-P02's "dharma-body transcends the three times" — without arising or ceasing, not in past, present, or future. Re-opened within the S5 framework |
 | S6: Śūraṅgama Sūtra Series | The Śūraṅgama's "seeing-nature is not seeing" is cited in P08 from one angle only; S6 will unfold the complete analysis of "seeing" — seven locations for probing the mind, twenty-five perfect penetrations |
 
 ---

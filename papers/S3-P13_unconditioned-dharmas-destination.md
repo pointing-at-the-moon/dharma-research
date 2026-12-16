@@ -891,14 +891,14 @@ Lusthaus, Dan. *Buddhist Phenomenology: A Philosophical Investigation of Yogāc�
 | Paper | Relationship to This Paper |
 |-------|--------------------------|
 | S3-P01 All Dharmas Are Without Self | P01 opens with "all dharmas are without self"; P13 concludes with "the real nature of consciousness-only is none other than suchness"—a complete breaking-and-revealing arc |
-| S3-P02 The Three Transformations: Panorama of Eight Consciousnesses | P02 presents the conditioned structure of the eight consciousnesses' three transformations; P13 presents their unconditioned destination—the four wisdoms fully luminous as suchness's awakened manifestation |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | P02 presents the conditioned structure of the eight consciousnesses' three transformations; P13 presents their unconditioned destination—the four wisdoms fully luminous as suchness's awakened manifestation |
 | S3-P03 Ālaya-vijñāna: The Hard Drive of Life | P03 treats the eighth consciousness's seed-holding function; P13 treats the eighth consciousness maintaining the body in the attainment of cessation—the consciousness-science foundation of the cessation of perception and feeling |
 | S3-P09 Root Afflictions & Indeterminates | P09 treats affliction seeds and active manifestation; P13 treats cessation-through-discrimination's permanent destruction of latent afflictions—eliminating affliction seeds reveals the freedom-from-bondage of suchness |
 | S3-P11 Form-Dharmas: The World Projected by Mind | P11 treats the consciousness-transformation of form-dharmas; P13 treats the unconditioned of space as the designation of form's absence—the arc from form as "most substantial" to space as "most insubstantial" |
 | S3-P12 Non-Concurrent Formations: Conceptual Constructs | P12 treats the thinnest layer of conditioned dharmas; P13 treats the unconditioned destination after traversing conditioned dharmas—the final step from designation to suchness |
-| S2-P06 The Empty Mark of All Dharmas | S2-P06 treats the Heart Sūtra's "neither arising nor ceasing" through prajñā contemplation; P13 treats the "neither arising nor ceasing" of suchness through Yogācāra analysis—prajñā and Yogācāra converging at the destination |
+| S2-P06 The True Mark of All Dharmas: This Mind Is Unborn and Unceasing | S2-P06 treats the Heart Sūtra's "neither arising nor ceasing" through prajñā contemplation; P13 treats the "neither arising nor ceasing" of suchness through Yogācāra analysis—prajñā and Yogācāra converging at the destination |
 | S1-P01 The Butterfly Effect of Initial Aspiration | S1-P01 treats the seed meaning of the initial generation of bodhicitta; P13 treats suchness as the object-condition seed for supramundane dharmas—the seed of bodhicitta takes suchness as its destination |
-| S5-P01 Diamond Prajñā: The Jí Fēi Tripartite Formula | S3-P13 constructs the doctrinal map of suchness through Yogācāra; S5-P01 deconstructs this map through the Diamond Sūtra's "jí fēi" negation—S3's construction prepares for S5's cutting |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | S3-P13 constructs the doctrinal map of suchness through Yogācāra; S5-P01 deconstructs this map through the Diamond Sūtra's "jí fēi" negation—S3's construction prepares for S5's cutting |
 
 ---
 

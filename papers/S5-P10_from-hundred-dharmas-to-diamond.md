@@ -575,18 +575,18 @@ S6 (Śūraṅgama Sūtra): The one who uses the hundred-dharma map, who wields t
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| **S5-P01** *Jífēi* Structure and Trisvabhāva | P01 established the micro-level framework (*jífēi* = trisvabhāva mapping); P10 systematically applies this framework to all five categories of the hundred dharmas |
-| **S5-P02** Kōan-Mirror | The knowledge/realization distinction: you "know" the hundred dharmas are paratantra, but do you still treat them as real when using them? P02's mirror reveals this blind spot in P10 |
-| **S5-P03** All Marks Are False | P03 deconstructs marks; P10 extends: the "marks" of hundred-dharma classification are also false — but "false" ≠ "useless" |
-| **S5-P04** Dharma Should Be Let Go | P04's raft analogy expands in P10 into the full-series core metaphor: the hundred-dharma toolkit is the raft |
-| **S5-P05** Merit Comparisons | The "dharma-joy" of studying the hundred dharmas itself needs transformation — from "I have mastered Yogācāra" to "all dharmas are without self" |
-| **S5-P06** Giving Rise to Mind Without Abiding | Contemplating mind through the hundred dharmas without abiding in the contemplation — non-abiding in the hundred dharmas, giving rise to prajñā-mind |
+| **S5-P01** *Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping* Structure and Trisvabhāva | P01 established the micro-level framework (*jífēi* = trisvabhāva mapping); P10 systematically applies this framework to all five categories of the hundred dharmas |
+| **S5-P02** The Kōan Mirror: Pedagogical Architecture of the Diamond Sūtra and the Zhǐyuè Method | The knowledge/realization distinction: you "know" the hundred dharmas are paratantra, but do you still treat them as real when using them? P02's mirror reveals this blind spot in P10 |
+| **S5-P03** Whatever Has Marks Is Illusory: The Diamond Sūtra's First Cut | P03 deconstructs marks; P10 extends: the "marks" of hundred-dharma classification are also false — but "false" ≠ "useless" |
+| **S5-P04** Dharma Should Still Be Let Go | P04's raft analogy expands in P10 into the full-series core metaphor: the hundred-dharma toolkit is the raft |
+| **S5-P05** The Pedagogical Arc of Merit Comparisons | The "dharma-joy" of studying the hundred dharmas itself needs transformation — from "I have mastered Yogācāra" to "all dharmas are without self" |
+| **S5-P06** Abiding Nowhere, Yet Giving Rise to the Mind | Contemplating mind through the hundred dharmas without abiding in the contemplation — non-abiding in the hundred dharmas, giving rise to prajñā-mind |
 | **S5-P07** The Diamond Sūtra's Self-Replay | P07's two-obstruction mapping directly supports P10: S3 = first half (proper use of paratantra), S5 = second half (not even attached to tools) |
-| **S5-P08** The Tathāgata Cannot Be Seen Through Marks | The first four categories of the hundred dharmas are conditioned dharmas such as mind and form; the Dharma-body transcends mind and form. Hundred-dharma contemplation at its limit points to the unconditioned — suchness unconditioned, in the hundred dharmas' fifth category |
-| **S5-P09** Six Similes of Illusion | P09 declares all ninety-four conditioned dharmas illusory; P10 asks: can the illusory hundred dharmas still be used? Answer: yes |
-| **S3-P01** All Dharmas Without Self — General Outline | S3-P01's "all dharmas are without self" is the hundred-dharma governing principle. P10 returns to it: the Diamond Sūtra's "all dharmas are not all dharmas" is the prajñā version of "all dharmas are without self" |
-| **S3-P05** The Sixth Consciousness — The Only Mirror-Capable Consciousness | S3's contemplative subject (the sixth consciousness) transforms in P10 into prajñā wisdom (wondrous observation wisdom) |
-| **S3-P14** Converting Consciousness into Wisdom (preview) | Converting consciousness into wisdom = the dynamics from hundred dharmas to Diamond — from consciousness-analysis to wisdom-contemplation |
+| **S5-P08** One Cannot See the Tathāgata Through Marks | The first four categories of the hundred dharmas are conditioned dharmas such as mind and form; the Dharma-body transcends mind and form. Hundred-dharma contemplation at its limit points to the unconditioned — suchness unconditioned, in the hundred dharmas' fifth category |
+| **S5-P09** All Conditioned Phenomena Are Like Dreams and Illusions | P09 declares all ninety-four conditioned dharmas illusory; P10 asks: can the illusory hundred dharmas still be used? Answer: yes |
+| **S3-P01** All Dharmas Are Without Self: The Framework of the Hundred Dharmas | S3-P01's "all dharmas are without self" is the hundred-dharma governing principle. P10 returns to it: the Diamond Sūtra's "all dharmas are not all dharmas" is the prajñā version of "all dharmas are without self" |
+| **S3-P05** The Sixth Consciousness: The Only Mind That Can Look in the Mirror | S3's contemplative subject (the sixth consciousness) transforms in P10 into prajñā wisdom (wondrous observation wisdom) |
+| **S3-P14** Transformation into Wisdom: Coming Home | Converting consciousness into wisdom = the dynamics from hundred dharmas to Diamond — from consciousness-analysis to wisdom-contemplation |
 | **S3-SUP01** The Four Preparatory Stages: From Knowing to Seeing | The four preparatory stages are the practice mechanism of P10's "dimensional ascent" — warmth, summit, patience, and supreme worldly dharma, through the four investigative contemplations and four wisdoms of actuality, transform the hundred dharmas from an academic inventory into instruments of liberation, from consciousness-only-with-apprehension to consciousness-only-without-apprehension |
 
 ---

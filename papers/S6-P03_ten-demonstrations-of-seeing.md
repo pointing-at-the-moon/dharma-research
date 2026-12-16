@@ -470,12 +470,12 @@ If your answer has changed from before you read this paper — the paper has ser
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S6-P01 Śūraṅgama Introduction | P01 establishes the S6 framework: three concentric circles, the function of "illumination." P03 occupies the second layer of the inner circle |
+| S6-P01 Introduction to the Śūraṅgama Sūtra: The Practitioner's Diagnostic Mirror | P01 establishes the S6 framework: three concentric circles, the function of "illumination." P03 occupies the second layer of the inner circle |
 | S6-P02 Seven Locations of Mind | P02 demolishes the false mind → P03 reveals the seeing-nature. P02 uses the four-aspect model to analyze the false mind's disguises; P03 uses it to approximate the seeing-nature |
 | S6-P04 Four Categories and Seven Elements (next) | P03 reveals the seeing-nature at the "root" level; P04 will expand to all dharmas integrated into tathāgatagarbha |
-| S5-P01 Diamond Prajñā Tripartite Formula | P01 establishes the glass-sphere threefold meaning. §III.1 of this paper identifies the structural resonance between the ten demonstrations and the tripartite formula |
-| S3-P06 First Five Consciousnesses | P06 analyzes eye-consciousness as "true-object, direct-perception, morally neutral." §III.2 of this paper shows the seeing-nature transcends eye-consciousness — not perishing with root-damage, beyond the epistemological categories of pramāṇa |
-| S3-P05 Sixth Consciousness | P05 analyzes the sixth consciousness as "the only consciousness that can look in the mirror." The seeing-nature in this paper transcends the sixth consciousness's capacity for name-form discrimination |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | P01 establishes the glass-sphere threefold meaning. §III.1 of this paper identifies the structural resonance between the ten demonstrations and the tripartite formula |
+| S3-P06 The First Five Consciousnesses: Directness of Perception | P06 analyzes eye-consciousness as "true-object, direct-perception, morally neutral." §III.2 of this paper shows the seeing-nature transcends eye-consciousness — not perishing with root-damage, beyond the epistemological categories of pramāṇa |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | P05 analyzes the sixth consciousness as "the only consciousness that can look in the mirror." The seeing-nature in this paper transcends the sixth consciousness's capacity for name-form discrimination |
 
 ---
 

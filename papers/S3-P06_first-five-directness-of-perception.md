@@ -572,19 +572,19 @@ S3-P05 unfolded the translator — how the sixth consciousness receives signals 
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S3-P01 All Dharmas Without Self | This paper unfolds the five sense-consciousnesses from the mind-dharmas; P01's trisvabhāva methodology pervades the analysis |
-| S3-P02 The Panorama of Eight Consciousnesses | This paper details the five sense-consciousnesses within P02's three-transformation framework |
-| S3-P03 Ālaya-vijñāna: Hard Drive of Life | The ālaya holds the five consciousnesses' seeds (causal condition) and projects the five faculties (image-component); it is the root support of the first five consciousnesses — the waves depend on the torrent |
-| S3-P04 Manas: The Invisible Ego | Manas is the five consciousnesses' defiled/pure support — when manas is defiled, the five consciousnesses' apprehension carries defilement; when manas is purified, their apprehension becomes pure |
-| S3-P05 The Sixth Consciousness: The Only Mirror | P05 unfolded the translator; P06 unfolds the couriers. The five-concomitant consciousness is the interface — the five consciousnesses apprehend and hand off to consciousness for discrimination |
-| S3-P07 Omnipresent & Object-Specific Factors | This paper surveys the five consciousnesses' association with thirty-four factors; P07 details the omnipresent five and object-specific five individually |
+| S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | This paper unfolds the five sense-consciousnesses from the mind-dharmas; P01's trisvabhāva methodology pervades the analysis |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | This paper details the five sense-consciousnesses within P02's three-transformation framework |
+| S3-P03 Ālaya-vijñāna: The Hard Drive of Life | The ālaya holds the five consciousnesses' seeds (causal condition) and projects the five faculties (image-component); it is the root support of the first five consciousnesses — the waves depend on the torrent |
+| S3-P04 Manas-vijñāna: The Invisible Ego | Manas is the five consciousnesses' defiled/pure support — when manas is defiled, the five consciousnesses' apprehension carries defilement; when manas is purified, their apprehension becomes pure |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | P05 unfolded the translator; P06 unfolds the couriers. The five-concomitant consciousness is the interface — the five consciousnesses apprehend and hand off to consciousness for discrimination |
+| S3-P07 Omnipresent and Object-Specific Mental Factors: The Psychological Engine | This paper surveys the five consciousnesses' association with thirty-four factors; P07 details the omnipresent five and object-specific five individually |
 | S3-P09 Root Afflictions & Indeterminates | The five consciousnesses associate only with greed, hatred, and delusion; the exclusion of conceit, doubt, and five views is argued here; P09 expands each affliction individually |
 | S3-P10 Secondary Afflictions | The exclusion of the ten minor secondary afflictions and inclusion of medium and major secondary afflictions for the five consciousnesses is argued here; P10 expands each secondary individually |
 | S3-P11 Form-Dharmas: The World Projected by Mind | The five faculties and five objects are form-dharmas — P11 will detail the subtle-matter faculties and objects as projections of consciousness |
 | S3-P14 Transformation into Wisdom: Coming Home | The five consciousnesses' transformation into the wisdom of accomplished activities is one of the four wisdoms; P14 integrates all four into the complete structure |
 | S1-P06 Awareness as Turning Point | "Awareness" is a function of consciousness, but what it is aware of is often the five consciousnesses' ongoing apprehension — faculty restraint is awareness at the very moment of sense-contact |
-| S2-P04 Illuminating Emptiness of Five Aggregates | Form-aggregate corresponds to the material dimension of the five sense-consciousnesses — illuminating the emptiness of form is seeing that what the five consciousnesses apprehend is empty of self-nature |
-| S2-P07 In Emptiness No Form | P07 unfolds the twelve bases (six faculties, six objects) through emptiness contemplation — precisely the emptiness deconstruction of the five consciousnesses' operating field |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates: An Insight Already Within | Form-aggregate corresponds to the material dimension of the five sense-consciousnesses — illuminating the emptiness of form is seeing that what the five consciousnesses apprehend is empty of self-nature |
+| S2-P07 In Emptiness There Is No Form: Awareness of Sense-Bases, Objects, and Consciousness | P07 unfolds the twelve bases (six faculties, six objects) through emptiness contemplation — precisely the emptiness deconstruction of the five consciousnesses' operating field |
 
 ---
 

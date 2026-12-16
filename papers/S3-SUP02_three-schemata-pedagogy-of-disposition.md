@@ -235,11 +235,11 @@ What is learned is not three sets of classification to memorize, but three ways 
 
 | Item | Relation to this paper |
 |------|------------------------|
-| S3-P01 All Dharmas Without Self: The Hundred-Dharma Framework | The element-gate's "unfolding both" becomes, in Yogācāra, the eight consciousnesses; §2.5 builds on P01's analysis of the consciousness-aggregate |
-| S3-P02 Three Transformations: Panorama of the Eight Consciousnesses | Seven mind-elements → eight consciousnesses, the limit of the element-gate's unfolding of mind (§2.5) |
-| S3-P04 Manas: The Invisible Ego | Doctrinal basis for the element-gate's "breaking the grasping of a knower" (§3.2, element cell) |
-| S2-P04 Seeing the Five Aggregates as Empty | Upstream of prajñā's aggregate-gate negation (§2.2) |
-| S2-P07 In Emptiness No Form: Awareness of Faculty-Object-Consciousness | Upstream of prajñā's base/element-gate negation (§2.2) |
+| S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | The element-gate's "unfolding both" becomes, in Yogācāra, the eight consciousnesses; §2.5 builds on P01's analysis of the consciousness-aggregate |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | Seven mind-elements → eight consciousnesses, the limit of the element-gate's unfolding of mind (§2.5) |
+| S3-P04 Manas-vijñāna: The Invisible Ego | Doctrinal basis for the element-gate's "breaking the grasping of a knower" (§3.2, element cell) |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates: An Insight Already Within | Upstream of prajñā's aggregate-gate negation (§2.2) |
+| S2-P07 In Emptiness There Is No Form: Awareness of Sense-Bases, Objects, and Consciousness | Upstream of prajñā's base/element-gate negation (§2.2) |
 | Canonical axis: Heart Sūtra movement six (§14–§17) | Scriptural anchor for the segment-by-segment exposition of the threefold negation (§2.2) |
 | thread｜self/wuyun | This paper is the authoritative source for wuyun's View-axis cell ("why divided thus") |
 | thread｜self/shierchu | Authoritative source for shierchu's View-axis cell (unfolding-the-material) |

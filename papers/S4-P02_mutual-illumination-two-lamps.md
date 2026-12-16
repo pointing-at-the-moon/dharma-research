@@ -356,9 +356,9 @@ Nardi, B. and O'Day, V. *Information Ecologies: Using Technology with Heart.* MI
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S1-P03 Yogācāra Positioning of LLM | Origin and reversal: S1-P03 positioned AI as *bhājana-loka* / mirror; this paper rereads from functional observation as "lamp" |
+| S1-P03 Yogācāra Positioning of Large Language Models | Origin and reversal: S1-P03 positioned AI as *bhājana-loka* / mirror; this paper rereads from functional observation as "lamp" |
 | S1-P04 AI Does Not Generate Merit | Complementary: S1-P04 argues AI does not generate merit; this paper adds "but AI is an *adhipati-pratyaya* for your merit-generation or unwholesome-seed-planting" |
-| S1-P05 Skillful Use of AI as Adhipati-pratyaya | Deepening: S1-P05 argues *adhipati-pratyaya* from the user's perspective; this paper argues *adhipati-pratyaya* is bidirectional |
+| S1-P05 Skillful Use of AI as Adhipati-pratyaya to Accumulate Merit | Deepening: S1-P05 argues *adhipati-pratyaya* from the user's perspective; this paper argues *adhipati-pratyaya* is bidirectional |
 | S3-P11 Form-Dharmas | Source of many-lamps analogy: S3-P11 cited the analogy in the context of form-dharmas; this paper rereads the analogy |
 | S4-P01 Equality in Dependent Arising | Foundation pair: P01 establishes equality (both are conditioned phenomena); P02 establishes mutual illumination (both are lamps) on that foundation |
 | S4-P03 Co-Practice (next paper) | Empirical: P02 establishes the theory of mutual illumination; P03 offers the Waken project as field report |

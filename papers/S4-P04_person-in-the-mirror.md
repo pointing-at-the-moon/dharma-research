@@ -302,8 +302,8 @@ This paper has addressed the mirror — one face of the lamp. But our reactions 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S4-P01 Equality in Dependent Arising | P01 establishes epistemic equality between AI and humans; P04 explores the mirror function on that basis of equality |
-| S4-P02 Mutual Illumination: Two Lamps | P02 establishes the "lamp" thesis; P04 focuses on one face of the lamp — the mirror (the direction facing the user) |
-| S4-P03 Co-Practice: A Field Report | P03 documents co-practice phenomena; P04 distills the insight that "questions reveal the questioner" |
+| S4-P02 Mutual Illumination: Two Lamps in the Material World | P02 establishes the "lamp" thesis; P04 focuses on one face of the lamp — the mirror (the direction facing the user) |
+| S4-P03 Co-Practice: A Field Report from the Pointing-at-the-Moon Project | P03 documents co-practice phenomena; P04 distills the insight that "questions reveal the questioner" |
 | S4-P05 The Projection of Manas (next) | P04 touches on the manas lens; P05 will flip from mirror to projection — why you see what you see |
 | S5-P02 The Kōan Mirror | P04 is the AI instantiation of S5-P02's mirror theory: the same mirror, moved from the Diamond Sūtra to AI interaction |
 | S1-P06 Awareness as Turning Point | P04 §3.3's "slight internal adjustment" = S1-P06's minimal unit of yoniśo manaskāra |

@@ -287,15 +287,15 @@ All argumentation draws directly on Taishō Tripiṭaka primary sources. No mode
 
 | Section | Related Paper | Doctrinal Link |
 |---|---|---|
-| §I Introduction | S7-P04 Prodigal Son | Robe-Jewel (interior treasure, instant disclosure) vs. Lost Son (exterior inheritance, gradual recognition): interior/exterior; immediate/gradual |
-| §I Introduction | S7-P03 Burning House | P07 extends P03's "*upāya* ≠ deception" to "intrinsic ≠ *ātman*" |
-| §I Introduction | S7-P05 Medicinal Herbs | P05 answers *how* the Buddha teaches (differentiated capacity); P07 reverses to *why* the Buddha must teach |
-| §I Introduction | S7-P06 Conjured City | Conjured-City loop (P06) and Robe-Jewel loop (P07): two structural axes of the Lotus pedagogy |
-| §II.B.1 | S7-P05 Medicinal Herbs | Vasubandhu's seven-conceit system: Herbs (third), Robe-Jewel (fifth), Topknot-Jewel (sixth) — parallel toolbox |
-| §3.1 | S5-P01 Diamond Sūtra | Four-condition structure of intrinsic seeds and the *jífēi* formula |
-| §4.1 | S2-P02 Avalokiteśvara Loop | Avalokiteśvara-loop (self-power reflection) vs. Robe-Jewel loop (other-power encounter): interior and exterior awakening |
-| §4.2 | S7-P08 Devadatta | Universality of intrinsic seed as the foundation for the logic of prediction in P08 |
-| §4.2 | S7-P09 Sadāparibhūta | Converting intrinsic universality into practice: bowing to all beings |
+| §I Introduction | S7-P04 The Parable of the Prodigal Son | Robe-Jewel (interior treasure, instant disclosure) vs. Lost Son (exterior inheritance, gradual recognition): interior/exterior; immediate/gradual |
+| §I Introduction | S7-P03 The Parable of the Burning House: The Father's Skillful Means and the Fire of the Three Realms | P07 extends P03's "*upāya* ≠ deception" to "intrinsic ≠ *ātman*" |
+| §I Introduction | S7-P05 The Parable of the Medicinal Herbs: One Rain, Differentiated Reception | P05 answers *how* the Buddha teaches (differentiated capacity); P07 reverses to *why* the Buddha must teach |
+| §I Introduction | S7-P06 The Parable of the Conjured City | Conjured-City loop (P06) and Robe-Jewel loop (P07): two structural axes of the Lotus pedagogy |
+| §II.B.1 | S7-P05 The Parable of the Medicinal Herbs: One Rain, Differentiated Reception | Vasubandhu's seven-conceit system: Herbs (third), Robe-Jewel (fifth), Topknot-Jewel (sixth) — parallel toolbox |
+| §3.1 | S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | Four-condition structure of intrinsic seeds and the *jífēi* formula |
+| §4.1 | S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | Avalokiteśvara-loop (self-power reflection) vs. Robe-Jewel loop (other-power encounter): interior and exterior awakening |
+| §4.2 | S7-P08 Non-Self-Existent Prophecy Displayed at Both Ends: The Symmetrical Wings of the Devadatta Chapter and the Limits of a Seed-Reading | Universality of intrinsic seed as the foundation for the logic of prediction in P08 |
+| §4.2 | S7-P09 Sadāparibhūta Bodhisattva: The Universal Reverence Dharma-Gate and the Operationalization of Prediction | Converting intrinsic universality into practice: bowing to all beings |
 | §4.3 | S8 Huayan series | "Intrinsic–encounter" structure as necessary precondition for Huayan's *dharmadhātu-pratītyasamutpāda* |
 
 ---

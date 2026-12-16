@@ -575,18 +575,18 @@ The vehicle metaphor continues: P07's omnipresent factors are the engine, the ob
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S3-P01 All Dharmas Are Without Self | P01 establishes the five-position framework of the Hundred Dharmas and the contemplation of the three natures; wholesome factors are the third subcategory of the second of the five positions |
-| S3-P02 The Panorama of Eight Consciousnesses | The differential distribution of wholesome factors across consciousnesses builds directly on P02's panorama |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | The differential distribution of wholesome factors across consciousnesses builds directly on P02's panorama |
 | S3-P03 Ālaya-vijñāna: The Hard Drive of Life | Seeds of wholesome factors are stored in the ālaya-vijñāna, manifesting when conditions ripen — the mechanism by which wholesome dharmas' seeds are held and perfumed |
-| S3-P04 Manas: The Invisible Ego | Before transformation, manas does not associate with wholesome factors (the four afflictions operate constantly); only after transformation is it accompanied by the eleven wholesome |
-| S3-P05 The Sixth Consciousness: The Only Mirror | The sixth consciousness is the most complete carrier of wholesome factors — "root and secondary [afflictions], faith and its kin — all are connected"; the main battlefield where wholesome and unwholesome karma is created |
-| S3-P06 The First Five: Directness of Perception | The association of the first five consciousnesses with the eleven wholesome; the two views on pliancy were already touched on in P06 |
-| S3-P07 Omnipresent & Object-Specific Factors | Vehicle metaphor continues: P07's engine (the omnipresent factors) + steering wheel (the object-specifics) → P08's fuel (the wholesome factors) |
+| S3-P04 Manas-vijñāna: The Invisible Ego | Before transformation, manas does not associate with wholesome factors (the four afflictions operate constantly); only after transformation is it accompanied by the eleven wholesome |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | The sixth consciousness is the most complete carrier of wholesome factors — "root and secondary [afflictions], faith and its kin — all are connected"; the main battlefield where wholesome and unwholesome karma is created |
+| S3-P06 The First Five Consciousnesses: Directness of Perception | The association of the first five consciousnesses with the eleven wholesome; the two views on pliancy were already touched on in P06 |
+| S3-P07 Omnipresent and Object-Specific Mental Factors: The Psychological Engine | Vehicle metaphor continues: P07's engine (the omnipresent factors) + steering wheel (the object-specifics) → P08's fuel (the wholesome factors) |
 | S3-P09 Root Afflictions & Indeterminates | Wholesome vs. afflictive antidotal structure: three roots vs. three poisons, the eleven wholesome vs. the six root afflictions + four indeterminates |
 | S3-P10 Secondary Afflictions: The Branches of Suffering | "Root and secondary [afflictions], faith and its kin — all are connected" — the dynamic waxing and waning of wholesome factors and secondary afflictions within the sixth consciousness |
 | S3-P13 Unconditioned Dharmas: The Destination of the Hundred Dharmas | Wholesome factors are conditioned dharmas — their perfection is not the goal; the non-outflow good after transformation is |
 | S3-P14 Transformation into Wisdom | After transformation, wholesome factors shift from deliberate cultivation to natural flow — the ultimate form of wholesome dharmas in the full illumination of the four wisdoms |
 | S1-P01 The Butterfly Effect of Initial Aspiration | Faith's "belief in capacity" and the butterfly effect of initial aspiration — a single thought of faith is the seed of the whole of practice |
-| S2-P03 Going Deep into the Formations | The "practicing" (行) of "practicing deeply" (行深) is the formation aggregate; the vigor mental factor's "courage and fortitude as its nature" is the motive force of the prajñā of the formation aggregate |
+| S2-P03 Going Deep: Inward, Into the Formations | The "practicing" (行) of "practicing deeply" (行深) is the formation aggregate; the vigor mental factor's "courage and fortitude as its nature" is the motive force of the prajñā of the formation aggregate |
 | S2-P10 Mind Without Obstruction | Non-harming's "compassionate concern" and the ultimate nirvāṇa of a mind without obstruction — the union of great compassion and prajñā |
 
 ---

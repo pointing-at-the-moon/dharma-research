@@ -23,6 +23,7 @@ series*/archive/
 series*/*_draft_ideas.md
 series*/*_draft.md
 series*/*_draft_en.md
+series*/*_draft_v*.md
 
 # Project instructions and roadmap (local only)
 CLAUDE.md

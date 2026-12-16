@@ -659,13 +659,13 @@ Next, we enter the fourth category of the five — the twenty-four non-concurren
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | P01 establishes the five-category framework and three-nature contemplation; P11 unfolds the complete content of the third category |
-| S3-P02 The Three Transformations: Panorama of Eight Consciousnesses | P02 overviews the three transformations and four-part structure; P11 uses the four-part structure to position form as aspect-portion |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | P02 overviews the three transformations and four-part structure; P11 uses the four-part structure to position form as aspect-portion |
 | S3-P03 Ālaya-vijñāna: The Hard Drive of Life | P03 discusses receiving impressions, maintaining seeds, body-faculties-vessel; P11 unfolds the body-faculties-vessel projection mechanism from the form perspective |
-| S3-P06 The First Five: Directness of Perception | P06 discusses the first five consciousnesses depending on the subtle-matter faculty and direct perception of real objects; P11 addresses what the subtle-matter faculty itself is — the aspect-portion of the eighth consciousness |
-| S3-P10 Secondary Afflictions: Branches of Affliction | P10 completes the analysis of all mental factors; P11 transitions from mental factors to form — from "the driver's mindset" to "the road and scenery" |
+| S3-P06 The First Five Consciousnesses: Directness of Perception | P06 discusses the first five consciousnesses depending on the subtle-matter faculty and direct perception of real objects; P11 addresses what the subtle-matter faculty itself is — the aspect-portion of the eighth consciousness |
+| S3-P10 Secondary Afflictions: The Branches of Suffering | P10 completes the analysis of all mental factors; P11 transitions from mental factors to form — from "the driver's mindset" to "the road and scenery" |
 | S2-P05 Form Is Emptiness: The Assembly Line of Suffering | S2-P05 treats the emptiness of the form aggregate from the Prajñā perspective; P11 treats form as consciousness-projected from the Yogācāra perspective — Prajñā contemplates emptiness + Yogācāra contemplates existence, complementary |
-| S5-P01 Diamond Prajñā: The Tripartite Formula Mapped to the Three Natures | S3-P11 constructs the Yogācāra analysis of form; S5 will dissolve it through the tripartite negation — "it is not form-dharmas; it is called form-dharmas" |
-| S1-P03 The Yogācāra Positioning of the LLM | S1-P03 argues that AI lacks sensory faculties; P11 explicates the subtle-matter faculty as the dominant condition for consciousness arising — AI has no subtle-matter faculty, hence no first five consciousnesses |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | S3-P11 constructs the Yogācāra analysis of form; S5 will dissolve it through the tripartite negation — "it is not form-dharmas; it is called form-dharmas" |
+| S1-P03 Yogācāra Positioning of Large Language Models | S1-P03 argues that AI lacks sensory faculties; P11 explicates the subtle-matter faculty as the dominant condition for consciousness arising — AI has no subtle-matter faculty, hence no first five consciousnesses |
 | S1-P06 Awareness as Turning Point | S1-P06 discusses the turning function of attention (*manaskāra*) when faculty meets object; P11 addresses the Yogācāra nature of faculty and object themselves — before awareness, first understand that what is "being aware of" is consciousness-projected |
 
 ---

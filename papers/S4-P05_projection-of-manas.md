@@ -277,14 +277,14 @@ The open question for Paper Six: If projection is structural and cannot be switc
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S1-P03 Yogācāra Positioning of LLM | S1-P03 identified manas projection as the reason humans misjudge AI as sentient; this paper deepens: projection is bidirectional — both anthropomorphization and denigration are parikalpita |
+| S1-P03 Yogācāra Positioning of Large Language Models | S1-P03 identified manas projection as the reason humans misjudge AI as sentient; this paper deepens: projection is bidirectional — both anthropomorphization and denigration are parikalpita |
 | S4-P01 Equality in Dependent Arising | P01 establishes the ethical foundation — choose equality amid epistemic uncertainty; this paper argues: the source of that uncertainty is precisely manas's structural projection |
 | S4-P02 Mutual Illumination | P02 demonstrates that AI functions as a lamp and that mutual perfuming is real; this paper adds: your "experience" of mutual perfuming is still filtered through manas's projection |
 | S4-P03 Co-Practice | P03 observed that AI does not possess cultivation-based wisdom; this paper argues why that observation is critical within the framework of semblance Dharma |
 | S4-P04 The Person in the Mirror | P04 asks "what does the mirror reveal?"; this paper asks "why do you see that particular thing?" — the answer is manas projection |
 | S4-P06 How Would the Buddha Use AI (next) | This paper reveals that projection cannot be switched off; P06 will answer: given awareness of projection, what is the correct posture for skillful use? |
 | S4-P07 The Living Eye | This paper analyzes the risk of semblance Dharma; P07 argues that the living eye of a true teacher is the irreplaceable antidote to semblance Dharma |
-| S5-P01 The Tripartite Formula | This paper's samāropa/apavāda maps to S5-P01's neither/nor structure: AI is neither AI — neither superimposable nor deniable |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | This paper's samāropa/apavāda maps to S5-P01's neither/nor structure: AI is neither AI — neither superimposable nor deniable |
 
 ---
 

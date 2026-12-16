@@ -415,9 +415,9 @@ What this requires is not conceptual understanding but the accumulation of pract
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S2-P02 Avalokiteśvara: The Awakening Loop | The ground of the awakening loop — "going deep, illuminating" in the craving–grasping gap is the loop's concrete operational field |
-| S2-P03 Going Deep: Turning Inward into the Formations | The formations are avidyā's operational field — the "formations" link corresponds to the 行 of "going deep" (author's interpretation; the two 行 are different Sanskrit words) |
-| S2-P06 The True Mark of All Dharmas: This Mind Neither Arises Nor Ceases | Tathatā is undefiled by avidyā — "clouds do not cover space"; awakening is ceasing to obscure, not acquiring |
+| S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | The ground of the awakening loop — "going deep, illuminating" in the craving–grasping gap is the loop's concrete operational field |
+| S2-P03 Going Deep: Inward, Into the Formations | The formations are avidyā's operational field — the "formations" link corresponds to the 行 of "going deep" (author's interpretation; the two 行 are different Sanskrit words) |
+| S2-P06 The True Mark of All Dharmas: This Mind Is Unborn and Unceasing | Tathatā is undefiled by avidyā — "clouds do not cover space"; awakening is ceasing to obscure, not acquiring |
 | S2-P07 In Emptiness There Is No Form: Awareness of Sense-Bases, Objects, and Consciousness | The eighteen dhātus deconstruct the structure of cognition (how) → this paper asks why it traps you (why): avidyā |
 | S1-P07 Deep into the Causal Chain | Deepening the karmic seed thesis — the operation of avidyā-seeds within the ālaya-vijñāna |
 | S2-P09 (Preview) No Suffering, Arising, Cessation, or Path | Twelve links empty → Four Noble Truths empty — "no ending of ignorance" logically extends to "no suffering, arising, cessation, or path" |

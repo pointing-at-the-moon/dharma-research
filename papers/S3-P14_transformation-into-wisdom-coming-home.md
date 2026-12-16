@@ -877,26 +877,26 @@ Then start walking.
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S1-P01 Butterfly Effect of Initial Aspiration | Arc-closure origin: the seed of first aspiration bears fruit in P14's "transformation into wisdom." Avataṃsaka's "first aspiration = perfect awakening" directly links S1 → P14 |
-| S1-P03 Yogācāra Positioning of LLM | S1-P03 judged AI lacks eight consciousnesses → P14's eight-to-four transformation confirms Yogācāra practice as the exclusive path of sentient beings |
-| S1-P05 Skillful Use of AI as Adhipati-pratyaya | S1-P05's skillful use of the dominant condition → P14's seeds of hearing-perfuming; both belong to the work of the stage of accumulation |
-| S2-P04 Illuminating the Emptiness of Five Aggregates | S2-P04's prajñā seeing emptiness → P14's Yogācāra seeing the existent; prajñā + Yogācāra = Middle Way |
+| S1-P01 The Butterfly Effect of Initial Aspiration | Arc-closure origin: the seed of first aspiration bears fruit in P14's "transformation into wisdom." Avataṃsaka's "first aspiration = perfect awakening" directly links S1 → P14 |
+| S1-P03 Yogācāra Positioning of Large Language Models | S1-P03 judged AI lacks eight consciousnesses → P14's eight-to-four transformation confirms Yogācāra practice as the exclusive path of sentient beings |
+| S1-P05 Skillful Use of AI as Adhipati-pratyaya to Accumulate Merit | S1-P05's skillful use of the dominant condition → P14's seeds of hearing-perfuming; both belong to the work of the stage of accumulation |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates: An Insight Already Within | S2-P04's prajñā seeing emptiness → P14's Yogācāra seeing the existent; prajñā + Yogācāra = Middle Way |
 | S2-P10 Mind Without Obstruction | S2-P10's "ultimate nirvāṇa" → P14's four kinds of nirvāṇa fully elaborated |
-| S3-P01 All Dharmas Without Self | Opening–closing arc: P01's thesis → P14's realization of the two selflessnesses |
-| S3-P02 Three Transformations: Panorama | P02's eight-consciousness panorama → P14's four wisdoms: from structural description to transformation completed |
-| S3-P03 Ālaya-vijñāna: Hard Drive of Life | P03's three-storehouse meaning → P14's great mirror wisdom: the ālaya's ultimate transformation |
-| S3-P04 Manas: The Invisible Ego | P04's four afflictions → P14's equality wisdom: self-grasping becomes equality and compassion |
-| S3-P05 Sixth Consciousness: The Only Mirror | P05's "mirror" → P14's wondrous observation wisdom: the mirror's illumination perfected |
-| S3-P06 First Five: Directness of Perception | P06's direct perception → P14's accomplishment wisdom: from passive reception to active benefit |
+| S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | Opening–closing arc: P01's thesis → P14's realization of the two selflessnesses |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | P02's eight-consciousness panorama → P14's four wisdoms: from structural description to transformation completed |
+| S3-P03 Ālaya-vijñāna: The Hard Drive of Life | P03's three-storehouse meaning → P14's great mirror wisdom: the ālaya's ultimate transformation |
+| S3-P04 Manas-vijñāna: The Invisible Ego | P04's four afflictions → P14's equality wisdom: self-grasping becomes equality and compassion |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | P05's "mirror" → P14's wondrous observation wisdom: the mirror's illumination perfected |
+| S3-P06 The First Five Consciousnesses: Directness of Perception | P06's direct perception → P14's accomplishment wisdom: from passive reception to active benefit |
 | S3-P07 Omnipresent and Object-Specific Mental Factors | P07's omnipresent and object-specific factors → P14: each of the four wisdoms is furnished with twenty-two dharmas; mental factors turn into wisdom following their consciousness |
 | S3-P08 Wholesome Mental Factors | P08's fuel for practice → P14's foundation in the stage of accumulation |
 | S3-P09 Root Afflictions and Indeterminates | P09's engine of saṃsāra → P14's severing of the afflictive obstruction |
 | S3-P10 Secondary Afflictions | P10's branches → P14's gradual severing of the two obstructions (severed ground by ground on the Path of Cultivation) |
 | S3-P11 Form-Dharmas | Form as consciousness's projection → P14's accomplishment wisdom manifesting transformation bodies |
 | S3-P12 Non-Concurrent Formations | Conceptual constructs → P14's dharma-nairātmya (non-concurrent formations lack self-nature) |
-| S3-P13 Unconditioned Dharmas: The Destination | Suchness / consummated nature → P14's mahānirvāṇa = suchness freed from obstruction |
-| S3-SUP01 Four Preparatory Stages | Four investigations / four realizations → P14's five stages with preparatory path fully elaborated in SUP01 |
-| S5-P01 Diamond Prajñā Tripartite Formula | P14's construction → S5's dismantling: "what are called hundred dharmas are not hundred dharmas" |
+| S3-P13 Unconditioned Dharmas: The Destination of the Hundred Dharmas | Suchness / consummated nature → P14's mahānirvāṇa = suchness freed from obstruction |
+| S3-SUP01 The Four Preparatory Stages: From Knowing to Seeing | Four investigations / four realizations → P14's five stages with preparatory path fully elaborated in SUP01 |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | P14's construction → S5's dismantling: "what are called hundred dharmas are not hundred dharmas" |
 
 ---
 

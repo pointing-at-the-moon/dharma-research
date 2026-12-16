@@ -549,17 +549,17 @@ The hundred dharmas are the necessary map — without it, the practitioner would
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S3-P01 All Dharmas Without Self | P01's "all dharmas are without self" → SUP01 shows how the Four Stages transform the hundred dharmas from academic inventory to instruments of liberation |
-| S3-P02 Three Transformations: Panorama | P02's eight-consciousness structure → SUP01's objects of the four contemplations (apprehender side: mind-dharmas and mental factors) |
-| S3-P07 Omnipresent & Object-Specific Factors | P07's five omnipresent factors (contact, attention, etc.) → SUP01 uses "contact" as the exemplary case for the four contemplations |
+| S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | P01's "all dharmas are without self" → SUP01 shows how the Four Stages transform the hundred dharmas from academic inventory to instruments of liberation |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | P02's eight-consciousness structure → SUP01's objects of the four contemplations (apprehender side: mind-dharmas and mental factors) |
+| S3-P07 Omnipresent and Object-Specific Mental Factors: The Psychological Engine | P07's five omnipresent factors (contact, attention, etc.) → SUP01 uses "contact" as the exemplary case for the four contemplations |
 | S3-P08 Wholesome Mental Factors: Fuel for Practice | P08's wholesome factors → SUP01's Path of Accumulation foundation (faith, vigor, shame, etc.) |
-| S3-P11 Form-Dharmas: World Projected by Mind | P11's form-dharmas → SUP01's objects of apprehended-emptiness observation (object side) |
+| S3-P11 Form-Dharmas: The World Projected by Mind | P11's form-dharmas → SUP01's objects of apprehended-emptiness observation (object side) |
 | S3-P12 Non-Concurrent Formations: Conceptual Constructs | P12's "conventional designation" → SUP01's core objects for contemplation of name (paradigmatic name-designations) |
-| S3-P13 Unconditioned Dharmas: The Destination | P13's suchness → SUP01's goal of the Path of Seeing (direct realization of the consummated nature) |
+| S3-P13 Unconditioned Dharmas: The Destination of the Hundred Dharmas | P13's suchness → SUP01's goal of the Path of Seeing (direct realization of the consummated nature) |
 | S3-P14 Transformation into Wisdom: Coming Home | P14's five stages → SUP01 fully elaborates the four wholesome roots of the preparatory stage |
 | S1-P09 Preparing the Vessel | S1-P09's vessel preparation → SUP01's three-layer foundation of accumulation (study, discipline, bodhicitta) |
-| S2-P04 Illuminating the Emptiness of Five Aggregates | S2-P04's prajñā emptiness-contemplation → SUP01's Yogācāra emptiness-contemplation; different paths (direct prajñā insight vs. graduated four contemplations) |
-| S5-P01 Diamond Prajñā Tripartite Formula | SUP01's hundred-dharma contemplation → S5's Diamond Sūtra dismantling: "what are called hundred dharmas are not hundred dharmas" |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates: An Insight Already Within | S2-P04's prajñā emptiness-contemplation → SUP01's Yogācāra emptiness-contemplation; different paths (direct prajñā insight vs. graduated four contemplations) |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | SUP01's hundred-dharma contemplation → S5's Diamond Sūtra dismantling: "what are called hundred dharmas are not hundred dharmas" |
 
 ---
 

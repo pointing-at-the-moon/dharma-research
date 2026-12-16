@@ -779,15 +779,15 @@ Next, we enter the third of the five categories — the eleven form-dharmas (S3-
 | Paper | Relationship to This Paper |
 |------|-----------|
 | S3-P01 All Dharmas Are Without Self | P01 establishes the five-category Hundred Dharmas framework and the three-natures method of contemplation; within this framework this paper unfolds the fifth category of mental factors, the twenty secondary afflictions |
-| S3-P04 Manas: The Invisible Ego | P04 discusses "four afflictions and eight major arising together"; §2.13 and §3.8 of this paper explain why manas associates only with the eight major |
-| S3-P05 The Sixth Consciousness: The Only Mirror | P05 discusses "root, secondary, faith, and the rest — all connected"; §2.13 of this paper explains why the sixth consciousness can have all twenty secondary afflictions |
+| S3-P04 Manas-vijñāna: The Invisible Ego | P04 discusses "four afflictions and eight major arising together"; §2.13 and §3.8 of this paper explain why manas associates only with the eight major |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | P05 discusses "root, secondary, faith, and the rest — all connected"; §2.13 of this paper explains why the sixth consciousness can have all twenty secondary afflictions |
 | S3-P06 The First Five Consciousnesses: Directness of Perception | P06 discusses the mental-factor configuration of the first five consciousnesses; §2.13 and §3.8 of this paper explain "the ten minor, being coarse and fierce, are absent from the five consciousnesses" |
-| S3-P07 Omnipresent & Object-Specific Factors | P07 discusses the five object-specific factors; §3.6 of this paper argues loss-of-mindfulness, distraction, and improper-knowing are their corrupted forms |
+| S3-P07 Omnipresent and Object-Specific Mental Factors: The Psychological Engine | P07 discusses the five object-specific factors; §3.6 of this paper argues loss-of-mindfulness, distraction, and improper-knowing are their corrupted forms |
 | S3-P08 Wholesome Mental Factors: Fuel for Practice | P08 discusses faith, vigor, shame and dread-of-blame, and non-heedlessness; §3.3 (lack-of-shame and lack-of-dread) and §3.5 (lack-of-faith, indolence, heedlessness) of this paper are their mirror opposites |
 | S3-P09 Root Afflictions & Indeterminates | P09 establishes the six root afflictions as essential-nature sources; §3.9 of this paper argues the practice strategy of "cut the root, not the branches" |
 | S1-P06 Awareness as Turning Point | P10 takes secondary afflictions as the concrete objects of awareness — what practitioners first notice are branch afflictions such as anger, enmity, and distraction |
-| S2-P03 Going Deep into the Formations | Major secondary afflictions such as agitation and torpor belong to the formation-aggregate, the target of "going deep" |
-| S5-P01 Diamond Prajñā: The Tripartite Formula | S5 will deconstruct S3's Hundred Dharmas constructions: "secondary afflictions are not secondary afflictions — they are called secondary afflictions" |
+| S2-P03 Going Deep: Inward, Into the Formations | Major secondary afflictions such as agitation and torpor belong to the formation-aggregate, the target of "going deep" |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | S5 will deconstruct S3's Hundred Dharmas constructions: "secondary afflictions are not secondary afflictions — they are called secondary afflictions" |
 
 ---
 

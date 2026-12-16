@@ -419,14 +419,14 @@ This is the entry point for S6-P02.
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| **S2-P01** Heart Sūtra: The Title Is the Teaching | Method of title-as-teaching analysis: S6-P01 §2.1 inherits this method for the Śūraṅgama's title |
+| **S2-P01** Prajñā · Heart · Sūtra — The Title IS the Teaching | Method of title-as-teaching analysis: S6-P01 §2.1 inherits this method for the Śūraṅgama's title |
 | **S2-P04** Illuminating the Emptiness of the Five Aggregates | "Illuminating and seeing" = fruit-stage description; S6's "illumination" = causal-stage practice deployment. The two are complementary |
 | **S3 Hundred-Dharma Series** | S3 established the Yogācāra toolkit → S6 turns the mirror on the toolkit's user: who is the one using the tools? |
-| **S5-P01** The Jífēi Structure and Trisvabhāva | The three layers of vajra (emptiness/illumination/indestructibility)—"illumination" = crystal ball, foreshadowing S6's scriptural basis |
+| **S5-P01** Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | The three layers of vajra (emptiness/illumination/indestructibility)—"illumination" = crystal ball, foreshadowing S6's scriptural basis |
 | **S5-P02** The Kōan Mirror | Knowing vs. realization distinction → methodological basis for S6's Ānanda episode: broad learning ≠ meditative power |
-| **S5-P10** From Hundred Dharmas to Vajra | S5-P10's closing question "Who is the one wielding the vajra blade?" = entry point for S6 |
+| **S5-P10** From the Hundred Dharmas to the Diamond: Construction and Dimensional Ascent | S5-P10's closing question "Who is the one wielding the vajra blade?" = entry point for S6 |
 | **S6-P02** Seven Locations of Mind | This paper establishes the full-sūtra framework → P02 enters the detailed analysis of each location |
-| **S6-P05** Twenty-Five Penetrations | This paper previews the middle circle → P05 unfolds the twenty-five paths of entry |
+| **S6-P05** Twenty-Five Perfect Penetrations: The Door That Fits You | This paper previews the middle circle → P05 unfolds the twenty-five paths of entry |
 | **S6-P08–P12** Fifty Skandha-Māra | This paper previews the outer circle → P08–P12 analyze each skandha across five papers |
 | **S6-P13** The Five Delusive Thinkings and the Path to Cessation | This paper establishes the dharma-ending context → P13 concludes the series |
 

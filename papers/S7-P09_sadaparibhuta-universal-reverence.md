@@ -340,7 +340,7 @@ This paper does not rely on modern scholarship; all arguments are grounded direc
 | §IV.2 Danger #8 | S1 Āgama series, S6 Śūraṅgama | Āgamic "inward forbearance, outward withdrawal" two-track + Zhiyi's three-rules reading (the Tathāgata's robe as the robe of gentle forbearance) together break the "stand still and be beaten" misreading |
 | §IV.3 Danger #2 | entire S5 Diamond Sūtra series | The Diamond Sūtra's four-marks-erased structure as the structural constraint on universal reverence; S5's "cut" and S7's "gather" converge here |
 | §V Cross-series callbacks | S5, S7-P08, S7-P10 | Sadāparibhūta (inner-stance universal gate) → Avalokiteśvara (outward-manifestation universal gate) → Tathāgata's lifespan (dharmakāya ever-abiding): the three-chapter progression |
-| §VI Conclusion | S7-P10 Avalokiteśvara | Once the inner stance of universal reverence is established, it lays the groundwork for the outward-manifestation universal gate of Avalokiteśvara |
+| §VI Conclusion | S7-P10 The Universal Gate of Avalokiteśvara: The Structure of Compassionate Response and an Etymological Inquiry into the Name | Once the inner stance of universal reverence is established, it lays the groundwork for the outward-manifestation universal gate of Avalokiteśvara |
 
 ---
 

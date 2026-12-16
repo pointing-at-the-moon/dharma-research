@@ -685,11 +685,11 @@ P13 is the formal construction of this bridge. From the close of this section on
 | Cited Paper | Citation Locations | Citation Content |
 |---|---|---|
 | S1-P01 *The Butterfly Effect of Initial Aspiration* | §6.3 | The planting of *anāsrava-bīja* (uncontaminated seeds) and their multi-life karmic continuity, as the doctrinal basis for "having read through the map, the seed has already been planted." |
-| S6-P08 *Form Aggregate Ten Phenomena: The Consecration of the Demon-Revealing Mirror* | §3.4, §6.1 | Form-aggregate "do-not-grasp-light-marks" remedial principle. |
+| S6-P08 *The General Framework of the Fifty Skandha-Māras and the Ten States of the Form Aggregate* | §3.4, §6.1 | Form-aggregate "do-not-grasp-light-marks" remedial principle. |
 | S6-P09 *The Ten Demons of the Vedanā Skandha: The Refinement of the Second Arrow* | §3.4, §6.1 | Feeling-aggregate "do-not-grasp-attachments" remedial principle. |
-| S6-P10 *Perception Aggregate Ten Phenomena: Seeking the Great Teacher* | §3.4, §6.1 | Perception-aggregate "seek-the-great-teacher" remedial principle. |
-| S6-P11 *Formations Aggregate Ten Māras: The Mirror-Student* | §3.4, §6.1 | Formations-aggregate "do-not-form-a-holy-interpretation" remedial principle. |
-| S6-P12 *Consciousness Aggregate Ten Māras: The Last Grasping Between the Two Pillars* | §3.4, §3.7, §6.1, §6.2 | Consciousness-aggregate "do-not-establish-supreme-understanding-and-turn-the-mind" remedial principle; the verdict on "fixed-nature two vehicles"; citation of "all clear and bright dharma-body remains short of the ultimate." |
+| S6-P10 *The Ten Māras of the Perception Aggregate — Craving's Mirror-Other* | §3.4, §6.1 | Perception-aggregate "seek-the-great-teacher" remedial principle. |
+| S6-P11 The Ten Māras of the Formations Aggregate — The Mirror-Student and the Net of the *Brahmajāla* | §3.4, §6.1 | Formations-aggregate "do-not-form-a-holy-interpretation" remedial principle. |
+| S6-P12 *The Ten Snares of the Consciousness Aggregate* | §3.4, §3.7, §6.1, §6.2 | Consciousness-aggregate "do-not-establish-supreme-understanding-and-turn-the-mind" remedial principle; the verdict on "fixed-nature two vehicles"; citation of "all clear and bright dharma-body remains short of the ultimate." |
 | S7-P01 *The True Mark of All Dharmas: The Ten Suchnesses* | §3.7, §6.4 | The *Lotus*'s "opening the provisional, revealing the real" and the "conjured city / treasure-place" parable as the formal correspondent of the S6→S7 bridge. |
 
 ---

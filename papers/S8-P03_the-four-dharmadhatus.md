@@ -391,15 +391,15 @@ May this small contemplation become the one step from the *Heart Sūtra* to the 
 | Paper | Relation to this paper |
 |---|---|
 | **S2-P05 *Form Is Emptiness — The Assembly Line of Suffering*** | The structure of the *Heart Sūtra*'s "form is emptiness," cross-referenced repeatedly in §III.3 and §IV |
-| **S2-P06 *These Dharmas Are Marked by Emptiness — This Mind Is Neither Born Nor Extinguished*** | The unobstructed-principle-and-phenomena layer of the emptiness of the five aggregates, implicitly correlated in §III.2 and §III.3 |
-| **S2-P10 *Mind Without Obstruction — Crossing Fear into Ultimate Nirvāṇa*** | The highest layer of the *Heart Sūtra*'s structure (the limit of unobstructed principle-and-phenomena), explicitly cited in §III.3 and §IV |
-| **S8-P01 *Introductory Treatise on the King of Sūtras*** | The reception-bandwidth thesis of the Avataṃsaka, inherited by the irreducibility statement in §IV |
-| **S8-P02 *The Taxonomy of Five Teachings: The Container of the Avataṃsaka*** | The succession from consummate to perfect teaching, the container thesis behind §IV and §V.4 (*acintya*) |
-| **S8-P11 *The Ten Vows Beneath the Ten Windows*** | The system of ten-gate terminology and the initial treatment of the gate of mutual identity, used as the foundation for §III.4 and §VI |
-| **S8-P04 *Nature-Arising and Dependent Origination*** | The vertical structure within the dharmadhātu, complementary to the horizontal structure of this paper |
-| **S8-P05 *Faith Fulfilled Becomes Buddha and the Mutual Containment of Levels*** | The unfolding of unobstructed phenomena-and-phenomena along the dimension of stages of practice |
-| **S8-P10 *Samantabhadra's Vows*** | The historical-textual analysis of the gate-vow correspondence |
-| **S1-P01 *The Butterfly Effect of First Arousing the Mind*** | The seed-level account of "the round-fusion operation of 'one,'" implicitly correlated in §VI |
+| **S2-P06 *The True Mark of All Dharmas: This Mind Is Unborn and Unceasing*** | The unobstructed-principle-and-phenomena layer of the emptiness of the five aggregates, implicitly correlated in §III.2 and §III.3 |
+| **S2-P10 *Mind Without Obstruction: Traversing Terror to Ultimate Nirvāṇa*** | The highest layer of the *Heart Sūtra*'s structure (the limit of unobstructed principle-and-phenomena), explicitly cited in §III.3 and §IV |
+| **S8-P01 *Ocean-Seal Samādhi and the Speaking of the Unspeakable*** | The reception-bandwidth thesis of the Avataṃsaka, inherited by the irreducibility statement in §IV |
+| **S8-P02 *The Position of Yogācāra in the Five-Teaching Classification*** | The succession from consummate to perfect teaching, the container thesis behind §IV and §V.4 (*acintya*) |
+| **S8-P11 *Ten Vows under Ten Windows*** | The system of ten-gate terminology and the initial treatment of the gate of mutual identity, used as the foundation for §III.4 and §VI |
+| **S8-P04 *From Concealment to Nature-Arising: Repenting of Karmic Obstructions as the Gate of Practice into the Huayan Perfect Teaching*** | The vertical structure within the dharmadhātu, complementary to the horizontal structure of this paper |
+| **S8-P05 Rejoicing in Merit and Virtue and the Gate of Perfect-Luminous Host-Companion Completion: The Dharmadhātu Structure of *Tongōng* through *Cetanā*** | The unfolding of unobstructed phenomena-and-phenomena along the dimension of stages of practice |
+| **S8-P10 The Final Fascicle of the *Samantabhadra-caryā-praṇidhāna* and Dedicating All Universally: Eighty-Four Years Between Socket and Plug** | The historical-textual analysis of the gate-vow correspondence |
+| **S1-P01 *The Butterfly Effect of Initial Aspiration*** | The seed-level account of "the round-fusion operation of 'one,'" implicitly correlated in §VI |
 
 ---
 

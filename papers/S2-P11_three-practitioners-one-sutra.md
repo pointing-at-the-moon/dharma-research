@@ -472,11 +472,11 @@ Vygotsky, Lev S. *Mind in Society: The Development of Higher Psychological Proce
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S1-P01 The Butterfly Effect of Initial Aspiration | The common starting point for all three practitioners: generating bodhicitta. P01's "initial aspiration → Dharma-stream reception" becomes P11's deeper rationale for "recitation plants seeds" |
-| S1-P02 Bodhicitta and the Dharma-Stream | The dharmakāya's trans-temporal blessing → dharma-realm outflow → hearing-perfuming; the Dharma-stream receives the beginner |
-| S2-P01 Prajñā-Hṛdaya-Sūtra: The Title as Teaching | Opening of S2 series; P11 is the textual finale. P01's five meanings of prajñā receive their final harvest in P11 |
-| S2-P02 Avalokiteśvara: The Awakening Loop | Causal ground (longing for freedom) → P10 (fruition of freedom) → P11 (each of the three practitioners' position in the Avalokiteśvara arc) |
+| S1-P02 Initial Arising of Bodhicitta and Dharma-Flow | The dharmakāya's trans-temporal blessing → dharma-realm outflow → hearing-perfuming; the Dharma-stream receives the beginner |
+| S2-P01 Prajñā · Heart · Sūtra — The Title IS the Teaching | Opening of S2 series; P11 is the textual finale. P01's five meanings of prajñā receive their final harvest in P11 |
+| S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | Causal ground (longing for freedom) → P10 (fruition of freedom) → P11 (each of the three practitioners' position in the Avalokiteśvara arc) |
 | S2-P08 Ignorance as Perceptual Inversion | The great illumination mantra's "dispelling darkness and removing delusion" = P08's illumination of ignorance. The "great illumination" directly echoes P08 |
-| S2-P09 Without Suffering, Path, Wisdom, or Attainment | "Because there is nothing to attain" → P10's terror → P11's buddha-fruit. P09's radical release is the prerequisite for P11's bodhi |
+| S2-P09 No Suffering, No Path, No Wisdom, No Attainment: Even the Practice Must Be Released | "Because there is nothing to attain" → P10's terror → P11's buddha-fruit. P09's radical release is the prerequisite for P11's bodhi |
 | S2-P10 Mind Without Obstruction: Traversing Terror to Ultimate Nirvāṇa | P10 completes the bodhisattva-fruit (nirvāṇa); P11 elevates to the buddha-fruit (bodhi). Causal reliance → fruition reliance on the same path of prajñā |
 | Prospective: S5-P01 Diamond Prajñā: The Tripartite Formula | The dharma-eye metaphor's scriptural foundation. P11 draws extensively on the Diamond Sūtra's merit comparisons; S5 will fully unfold the Diamond Sūtra's "is called / is not / is named" structure |
 

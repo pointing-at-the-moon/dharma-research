@@ -249,7 +249,7 @@ The Tathāgata has nowhere from which he comes and nowhere to which he goes. You
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S1-P01 — The Butterfly Effect of Initial Aspiration | S1-P01 examines the seed-effect of initial aspiration; S2-P01 examines inherent prajñā and the structure of *āśraya-parāvṛtti*—two perspectives from planting the causal seed to recognizing original awakening |
-| S1-P06 — Awareness Is the Turning Point | S1-P06 argues that *manaskāra* is the key to turning; S2-P01 argues that *āśraya-parāvṛtti* is the deep structure encoded in the Heart Sutra's title—different levels of "turning" |
+| S1-P06 — Awareness as Turning Point | S1-P06 argues that *manaskāra* is the key to turning; S2-P01 argues that *āśraya-parāvṛtti* is the deep structure encoded in the Heart Sutra's title—different levels of "turning" |
 | S1-P08 — Do Not Seek Outside | S1-P08 diagnoses the root affliction of seeking satisfaction externally; S2-P01 provides the scriptural foundation for inherent prajñā that need not be sought outside—the same thesis, grounded in canonical evidence |
 | S2-P02 — Avalokiteśvara: The Four Links of the Awakening Loop | S2-P01 opens the question (the title as three-nature *āśraya-parāvṛtti*); S2-P02 develops the first theme's four sentences (subject → method → insight → fruit) — S2-P01's "neither coming nor going" receives its full structural argument in S2-P02's closed-loop demonstration |
 

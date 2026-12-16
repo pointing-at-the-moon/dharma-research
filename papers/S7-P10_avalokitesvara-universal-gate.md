@@ -270,12 +270,12 @@ This paper does not rely on modern scholarship; all arguments are grounded direc
 | §II.1 Prose + verse-repetition structure | S7-P02 "one great cause" | "Open / show / awaken / enter" as the descent counterpart of Universal Gate's "suffering / invocation / perceiving sound / liberation" |
 | §II.2 Three translations (philological history) | S5 *Vajracchedikā* series | Continues the S5 methodology "translation-name as structural naming" (*svara* / *īśvara* / *āloka* three readings) |
 | §II.3 Birth-story origins (*Karuṇāpuṇḍarīka*, *Prediction-Sūtra*) | S7-P07 Robe-Jewel / Topknot-Jewel; S7-P08 Non-Self-Existent Prophecy | Avalokiteśvara's birth-story (Prince Animiṣa's prediction) extends the S7 prophecy chain into the bodhisattva's persona |
-| §II.4 Five-observation passage | S2-P02 Four Links of Guanzizai | The "true / pure / vast-wise / compassionate / loving-kindness" fivefold observation as "non-dual wisdom-compassion" observing structure |
+| §II.4 Five-observation passage | S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | The "true / pure / vast-wise / compassionate / loving-kindness" fivefold observation as "non-dual wisdom-compassion" observing structure |
 | §III.1 Vasubandhu's *Lotus Commentary* | S3 Hundred-Dharma Gates series | "Five gates of cultivation-power" as Yogācāra cultivation framework; Dharma-body equality = suchness as Dharma-body |
 | §III.2 Zhiyi's *Wenju* + Jizang's *Yishu* | S6 Śūraṅgama series | The pairings of ten pairs / dharma-response and three-name-three-karma resonate with the S6 tathāgatagarbha / ālaya dual gloss |
 | §III.3 Kuiji's *Fahua xuanzan* | S3 Hundred Dharmas; S7-P08 / P09 | Three supernormal powers × three karmas × three wheels; "self-karma as proximate cause, sagely response as dominant condition" extends the P08 / P09 dual-track confluence into the four-condition structure |
-| §IV.1 First Mirror (*Heart Sūtra* Guanzizai) | S2-P02 Four Links of Guanzizai | Structural identity between the inward-illumination circuit and the outward-responsive circuit |
-| §IV.2 Second Mirror (*Śūraṅgama* ear-faculty) | S6-P08 Ear-Faculty Perfect Penetration | Reverse flow (inward) and outward response (outward) as two directions of the same hearing-nature |
+| §IV.1 First Mirror (*Heart Sūtra* Guanzizai) | S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | Structural identity between the inward-illumination circuit and the outward-responsive circuit |
+| §IV.2 Second Mirror (*Śūraṅgama* ear-faculty) | S6-P05 Twenty-Five Perfect Penetrations: The Door That Fits You | Reverse flow (inward) and outward response (outward) as two directions of the same hearing-nature |
 | §IV.3 Three scriptures of one structure | S2, S6, S7 | The three gates (wisdom / concentration / compassion) severally brought to fulfillment in a single bodhisattva across three scriptures |
 | §V Conclusion (One Vehicle on the being's side) | S7-P01 – P09; S7-P11 | Trace-gate outward response completed; the next paper opens the origin-gate (本門) with the *Lifespan* chapter |
 
