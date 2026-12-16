@@ -66,7 +66,7 @@ Yet this does not mean secondary afflictions are unimportant. Quite the opposite
 
 This paper covers the fifth category of mental factors in the Hundred Dharmas — the twenty secondary afflictions (ten minor, two medium, eight major) — and analyzes their three-tier structure, consciousness-specific configurations, real-versus-nominal ontological status, and śamatha-vipaśyanā remedial relationships.
 
-§2 establishes scriptural foundations in two tiers: sūtras (Āgama, *Saṃdhinirmocana*, *Śūraṅgama*, *Avataṃsaka*, *Mahāprajñāpāramitā-śāstra*) and treatises (*Cheng weishi lun*, *Yogācārabhūmi*, *Bashi guiju buzhu*, *Pañcaskandhaka*). §3 unfolds the core argument in ten layers. §4 offers cross-disciplinary analogies. §5 provides Middle Way corrections. §6 concludes and previews S3-P11 (form dharmas).
+§2 establishes scriptural foundations in two tiers: sūtras (Āgama, *Saṃdhinirmocana*, *Śūraṅgama*, *Avataṃsaka*, *Mahāprajñāpāramitā-śāstra*) and treatises (*Cheng weishi lun*, *Yogācārabhūmi*, *Bashi guiju buzhu*, *Pañcaskandhaka*). §3 unfolds the core argument in ten layers. §4 offers cross-disciplinary analogies. §5 provides Middle Way corrections. §6 concludes and previews S3-P11 (form-dharmas).
 
 ---
 
@@ -724,11 +724,11 @@ This paper has systematically unfolded the doctrinal structure of the fifth cate
 
 P10 is the fourth paper in the S3 mental-factor series — P07 (omnipresent and object-specific factors) supplied the neutral parts of the mental engine, P08 (wholesome mental factors) supplied the positive fuel, P09 (root afflictions and indeterminates) revealed the core contaminants and the gearbox, and P10 (secondary afflictions) completes the map of exhaust and derivative problems. Together the four papers constitute the complete analysis of the fifty-one mental factors (omnipresent 5 + object-specific 5 + wholesome 11 + afflictions 6 + secondary afflictions 20 + indeterminate 4 = 51).
 
-With this, the first category of the Hundred Dharmas, "mind dharmas" (P02–P06, the eight consciousnesses), and the second, "mental factors" (P07–P10, the fifty-one mental factors), have been fully unfolded. The next three papers — P11 (form dharmas), P12 (factors dissociated from mind), P13 (unconditioned dharmas) — will unfold the last three categories of the Hundred Dharmas: the material world transformed and manifested by consciousness, the concepts nominally established on the activity of consciousness, and the true nature of suchness beyond all conditioned dharmas.
+With this, the first category of the Hundred Dharmas, "mind-dharmas" (P02–P06, the eight consciousnesses), and the second, "mental factors" (P07–P10, the fifty-one mental factors), have been fully unfolded. The next three papers — P11 (form-dharmas), P12 (non-concurrent formations), P13 (unconditioned dharmas) — will unfold the last three categories of the Hundred Dharmas: the material world transformed and manifested by consciousness, the concepts nominally established on the activity of consciousness, and the true nature of suchness beyond all conditioned dharmas.
 
 ### 6.3 Next Step
 
-Next, we enter the third of the five categories — the eleven form dharmas (S3-P11), exploring the world transformed and manifested by consciousness: the five sense faculties (eye, ear, nose, tongue, body), the five sense objects (form, sound, smell, taste, touch), and form subsumed under the dharma-object domain. If the mind dharmas and mental-factor dharmas have unfolded "who is driving the vehicle and with what mental attitudes," the form dharmas will unfold "the road the vehicle travels and the scenery along the way" — but Yogācāra will tell you: the road and the scenery are also projected by consciousness.
+Next, we enter the third of the five categories — the eleven form-dharmas (S3-P11), exploring the world transformed and manifested by consciousness: the five sense faculties (eye, ear, nose, tongue, body), the five sense objects (form, sound, smell, taste, touch), and form included in the dharma-base. If the mind-dharmas and mental factors have unfolded "who is driving the vehicle and with what mental attitudes," the form-dharmas will unfold "the road the vehicle travels and the scenery along the way" — but Yogācāra will tell you: the road and the scenery are also projected by consciousness.
 
 ---
 

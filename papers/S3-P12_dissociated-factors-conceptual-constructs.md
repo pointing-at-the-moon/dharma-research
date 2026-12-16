@@ -255,7 +255,7 @@ On number, the Asaṃkhyeya Chapter presents Buddhism's most systematic numerica
 
 No matter how large, numbers remain finite (conditioned dharmas), while the Buddha's merit is infinite — "number" as a provisionally designated conceptual tool can never exhaust reality.
 
-On direction (space), the Bodhisattva Dwelling-Places Chapter arranges the abodes of the great bodhisattvas across the space of the ten directions[^27], but the *Avataṃsaka*'s view of space reaches its extreme in the teaching that "a hair-pore contains the Buddha-lands of the ten directions":
+On direction (space), the Bodhisattva Dwelling-Places Chapter arranges the abodes of the great bodhisattvas across the eight directions and places in the sea[^27], but the *Avataṃsaka*'s view of space reaches its extreme in the teaching that "a hair-pore contains the Buddha-lands of the ten directions":
 
 > 「於一微細毛孔中，不可說剎次第入，毛孔能受彼諸剎，諸剎不能遍毛孔。」
 >
@@ -971,7 +971,7 @@ The next step takes us into the fifth and final category — unconditioned dharm
 [^24]: *Avataṃsaka Sūtra* (80-fasc.) 《華嚴經》 fasc. 79, Maitreya's Tower in the Gaṇḍavyūha, "於少時間謂無量劫" (In a short time, perceiving immeasurable kalpas), subjective temporal dilation, *Taishō* vol. 10, No. 279.
 [^25]: *Avataṃsaka Sūtra* (80-fasc.) 《華嚴經》 fasc. 45, Asaṃkhyeya Chapter, "一百洛叉為一俱胝，俱胝俱胝為一阿庾多" (one hundred lakṣas make one koṭi; koṭi times koṭi make one ayuta), 123 named levels from koṭi to "ineffable-ineffable-turn," each the square of the previous, *Taishō* vol. 10, No. 279.
 [^26]: *Avataṃsaka Sūtra* (80-fasc.) 《華嚴經》 fasc. 45, Asaṃkhyeya Chapter verses, "不可說劫猶可盡歎佛功德無能盡" (Ineffable kalpas can still be exhausted, praising the Buddha's merit can never be exhausted), *Taishō* vol. 10, No. 279.
-[^27]: *Avataṃsaka Sūtra* (80-fasc.) 《華嚴經》 fasc. 45, Bodhisattva Dwelling-Places Chapter, the eight directional sacred mountains with their resident bodhisattvas — the spatial framework of the ten directions, *Taishō* vol. 10, No. 279.
+[^27]: *Avataṃsaka Sūtra* (80-fasc.) 《華嚴經》 fasc. 45, Bodhisattva Dwelling-Places Chapter, the eight directional sacred mountains with their resident bodhisattvas, *Taishō* vol. 10, No. 279.
 [^28]: *Avataṃsaka Sūtra* (80-fasc.) 《華嚴經》 fasc. 45, "於一微細毛孔中不可說剎次第入" (Within one fine hair-pore, ineffable lands enter in sequence), mutual containment of great and small, *Taishō* vol. 10, No. 279.
 [^29]: *Avataṃsaka Sūtra* (80-fasc.) 《華嚴經》 fasc. 62, "知三世海流轉次第無所障礙" (Knowing the sequence of the flow of the ocean of three times without obstruction), *Taishō* vol. 10, No. 279.
 [^30]: *Mahāprajñāpāramitā-śāstra* 《大智度論》 fasc. 89, "此名強作假施設……一切和合法皆是假名" (These names are forcefully provisionally imposed … all composite dharmas are nominal designations), *Taishō* vol. 25, No. 1509.

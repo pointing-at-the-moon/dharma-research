@@ -447,7 +447,7 @@ When the first five consciousnesses apprehend the five objects, they operate in 
 
 ### 3.5 Form Included in the Dharma-Base: Five Types of Form Independently Constructed by the Mental Consciousness
 
-Form included in the dharma-base is the only form-dharma among the eleven not apprehended through direct perception by the first five consciousnesses; it is instead an independent construction of the sixth consciousness. Its existence reveals an important expansion of the concept of form: not only the objects of the first five consciousnesses count as form, but certain experiences independently constructed by mental consciousness also possess form's characteristic of "offering resistance."
+Form included in the dharma-base is not apprehended through direct perception by the first five consciousnesses; it is instead an independent construction of the sixth consciousness. Its existence reveals an important expansion of the concept of form: not only the objects of the first five consciousnesses count as form, but certain experiences independently constructed by mental consciousness also possess form's characteristic of "offering resistance."
 
 Each of the five types carries practice implications:
 
@@ -724,7 +724,7 @@ Next, we enter the fourth category of the five — the twenty-four non-concurren
 
 [^26]: *Śūraṅgama Sūtra* vol. 4: "Entering deeply through one gate, entering the one without falsity, the six knowing-faculties are simultaneously purified." The teaching on selecting a gate of perfect penetration. *Taishō* vol. 19, No. 0945.
 
-[^27]: *Śūraṅgama Sūtra* vol. 5. Visible form penetration (Upaniṣad), fragrance penetration (the youth Xiangyan 香嚴童子), taste penetration (the Medicine Kings), touch penetration (Bhadrapāla) — each sense-object domain as a gateway to the path. *Taishō* vol. 19, No. 0945.
+[^27]: *Śūraṅgama Sūtra* vol. 5. Sound penetration (Kauṇḍinya), visible form penetration (Upaniṣad), fragrance penetration (the youth Xiangyan 香嚴童子), taste penetration (the Medicine Kings), touch penetration (Bhadrapāla) — each sense-object domain as a gateway to the path. *Taishō* vol. 19, No. 0945.
 
 [^28]: *Śūraṅgama Sūtra* vol. 6, Mañjuśrī's selection verse. The limitations of each sense-object penetration — "form binds through conceptual image," "fragrance requires contact, vanishes when separated," "the nature of taste is not intrinsic," "touch is made evident by what is touched, and without it there is no evident touch; in union and separation its nature is not fixed" — culminating in the selection of the ear-faculty penetration. *Taishō* vol. 19, No. 0945.
 
@@ -812,7 +812,7 @@ Next, we enter the fourth category of the five — the twenty-four non-concurren
 
 [^70]: See nn. 2, 34. The dream analogy is the *Cheng Weishi Lun*'s core method for demonstrating "consciousness transforms into the semblance of externality."
 
-[^71]: *Cheng Weishi Lun* vol. 2: "Both are appropriated by consciousness, subsumed into its own substance, sharing its fortune and misfortune." Seeds and body-with-faculties "share fortune and misfortune" with the eighth consciousness. See n. 37.
+[^71]: *Cheng Weishi Lun* vol. 2: "Both are appropriated by consciousness, subsumed into its own substance, sharing its fortune and misfortune." Seeds and body-with-faculties "share fortune and misfortune" with the eighth consciousness: the body-with-faculties lives while the eighth consciousness appropriates it and dies when the eighth consciousness relinquishes it. See n. 37.
 
 [^72]: See nn. 38, 39.
 

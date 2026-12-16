@@ -8,41 +8,41 @@ The engine—the five omnipresent factors—fires by itself. The steering wheel�
 
 First we have to clear up a common misreading.
 
-The *Triṃśikā* (Thirty Verses) lists eleven wholesome factors: trust, shame, dread-of-blame, non-greed, non-hatred, non-delusion, vigor, pliancy, non-heedlessness, equanimity-of-formations, non-harming. A beginner who sees this list easily takes it for "a collection of eleven virtues"—like eleven brands on a supermarket shelf, where you pick whichever ones suit you.
+The *Triṃśikā* (Thirty Verses) lists eleven wholesome factors: faith, shame, dread-of-blame, non-greed, non-hatred, non-delusion, vigor, pliancy, non-heedlessness, equanimity-of-formations, non-harming. A beginner who sees this list easily takes it for "a collection of eleven virtues"—like eleven brands on a supermarket shelf, where you pick whichever ones suit you.
 
 It is not like that.
 
 These eleven are an **organic structure**, and the order in which they are arranged carries meaning of its own:
 
-- **Trust** comes first—the gateway to the path. Without trust, nothing after it can stand.
-- **Shame and dread-of-blame** come second and third—once trust has arisen, it needs two lines of defense to keep it from regressing.
+- **Faith** comes first—the gateway to the path. Without faith, nothing after it can stand.
+- **Shame and dread-of-blame** come second and third—once faith has arisen, it needs two lines of defense to keep it from regressing.
 - **Non-greed, non-hatred, non-delusion** sit in the middle—the three wholesome roots, the core driving power of wholesome mind.
 - **Vigor** follows—the core drive needs something to keep pushing it forward.
 - **Pliancy** comes after—once vigor reaches a certain depth, body and mind grow naturally supple.
 - **Non-heedlessness and equanimity-of-formations** come later still—it takes the stability of meditative concentration to make such fine psychological adjustments.
 - **Non-harming** comes last—the ultimate orientation of the whole set of wholesome factors is to benefit others.
 
-Read through the car metaphor from 3.8: trust is the spark that ignites, shame and dread-of-blame are the seal that prevents leaks, the three wholesome roots are the core fuel, vigor is the injection pressure, pliancy is the efficiency of combustion, non-heedlessness and equanimity-of-formations are the voltage regulators, and non-harming is the destination the car is meant to reach. Eleven parts, assembled into a single engine that can run all the way to liberation. Once you understand the structure, the eleven no longer scatter into a pile of fragments in your mind.
+Read through the car metaphor from 3.8: faith is the spark that ignites, shame and dread-of-blame are the seal that prevents leaks, the three wholesome roots are the core fuel, vigor is the injection pressure, pliancy is the efficiency of combustion, non-heedlessness and equanimity-of-formations are the voltage regulators, and non-harming is the destination the car is meant to reach. Eleven parts, assembled into a single engine that can run all the way to liberation. Once you understand the structure, the eleven no longer scatter into a pile of fragments in your mind.
 
-### Trust: The First Step onto the Path
+### Faith: The First Step onto the Path
 
-Trust heads the eleven. That line from the *Avataṃsaka Sūtra* has already said it down to the bone: **"Trust is the origin of the path, the mother of all merit; it nourishes all wholesome dharmas."** Without trust, no wholesome dharma can grow.
+Faith heads the eleven. That line from the *Avataṃsaka Sūtra* has already said it down to the bone: **"Faith is the origin of the path, the mother of all merit; it nourishes all wholesome dharmas."** Without faith, no wholesome dharma can grow.
 
-But the word "trust" is easily misread. Trust is not blind belief (that is superstition), nor an emotional preference (that is mere fondness). The definition the *Cheng Weishi Lun* gives is precise to the point: **the essence of trust is "mental purity."** Trust is not an emotion; it is a state of the mind. And that state is composed of three aspects:
+But the word "faith" is easily misread. Faith is not blind belief (that is superstition), nor an emotional preference (that is mere fondness). The definition the *Cheng Weishi Lun* gives is precise to the point: **the essence of faith is "mental purity."** Faith is not an emotion; it is a state of the mind. And that state is composed of three aspects:
 
-- **Trust in what is real**: believing that cause and effect are real, that the facts and principles of dharmas are not fictions, not something people made up.
-- **Trust in merit**: believing that the Three Jewels genuinely possess pure merit. The Buddha has walked this road, the Dharma is a real road, and the Saṅgha is walking it now.
-- **Trust in capacity**: believing that you yourself have the power to walk this road and to arrive.
+- **Faith in what is real**: believing that cause and effect are real, that the facts and principles of dharmas are not fictions, not something people made up.
+- **Faith in merit**: believing that the Three Jewels genuinely possess pure merit. The Buddha has walked this road, the Dharma is a real road, and the Saṅgha is walking it now.
+- **Faith in capacity**: believing that you yourself have the power to walk this road and to arrive.
 
-None of the three can be missing. To have trust in what is real without trust in merit is like believing the map is true but not believing the destination exists. To have trust in merit without trust in capacity is like believing the destination is wonderful but not believing you can get there—it turns into pure gazing upward, with no way to land. To have trust in capacity without trust in what is real is like believing you can run without knowing where the track is.
+None of the three can be missing. To have faith in what is real without faith in merit is like believing the map is true but not believing the destination exists. To have faith in merit without faith in capacity is like believing the destination is wonderful but not believing you can get there—it turns into pure gazing upward, with no way to land. To have faith in capacity without faith in what is real is like believing you can run without knowing where the track is.
 
-The *Cheng Weishi Lun* also offers a marvelous image: the **water-clarifying jewel**. Drop a water-clarifying jewel into a basin of murky water, and the whole basin clears of itself—not because some impurity has been filtered out, but because the water itself becomes clear. Trust is that jewel: it does not work by scrubbing away some defilement in the mind; it makes the entire state of the mind clean. The reverse is also true. The absence of trust "is itself turbid, and goes on to make the rest of the mind and mental factors turbid"—lack of trust does not merely cloud itself, it pollutes every other wholesome dharma as well.
+The *Cheng Weishi Lun* also offers a marvelous image: the **water-clarifying jewel**. Drop a water-clarifying jewel into a basin of murky water, and the whole basin clears of itself—not because some impurity has been filtered out, but because the water itself becomes clear. Faith is that jewel: it does not work by scrubbing away some defilement in the mind; it makes the entire state of the mind clean. The reverse is also true. The absence of faith "is itself turbid, and goes on to make the rest of the mind and mental factors turbid"—lack of faith does not merely cloud itself, it pollutes every other wholesome dharma as well.
 
-This is why trust ranks first. If you do not drop the water-clarifying jewel in first, the whole basin stays murky, and no other wholesome dharma can enter.
+This is why faith ranks first. If you do not drop the water-clarifying jewel in first, the whole basin stays murky, and no other wholesome dharma can enter.
 
 ### Shame and Dread-of-Blame: Two Lines of Defense, Inner and Outer
 
-Trust has arisen; next it needs the strength to hold its ground, so that it is not worn away in the daily friction of life. This is shame and dread-of-blame.
+Faith has arisen; next it needs the strength to hold its ground, so that it is not worn away in the daily friction of life. This is shame and dread-of-blame.
 
 Shame and dread-of-blame are often used together, but their driving force differs:
 
@@ -53,7 +53,7 @@ The *Cheng Weishi Lun* sums up the difference in a single phrase: **regarding se
 
 Shame without dread-of-blame easily makes a practitioner aloof and proud—recognizing only one's own standard, looking down on the basic norms of the world. Dread-of-blame without shame easily makes a practitioner dependent—growing negligent the moment no one is watching, slackening as soon as outer pressure eases. Shame and dread-of-blame must actualize together to form the complete moat.
 
-The Āgamas list shame and dread-of-blame alongside trust, vigor, mindfulness, concentration, and wisdom as the "seven powers." Shame and dread-of-blame are not soft emotions; they are forces of practice on the same rank as concentration and wisdom. The world calls shame and dread-of-blame the "two bright dharmas"—without these two, every wholesome dharma loses its foundation.
+The Āgamas list shame and dread-of-blame alongside faith, vigor, mindfulness, concentration, and wisdom as the "seven powers." Shame and dread-of-blame are not soft emotions; they are forces of practice on the same rank as concentration and wisdom. The world calls shame and dread-of-blame the "two bright dharmas"—without these two, every wholesome dharma loses its foundation.
 
 ### The Three Wholesome Roots: The Ground-Color of Wholesome Mind
 
@@ -124,7 +124,7 @@ The *Mahāprajñāpāramitā-śāstra* gives non-harming the highest position: *
 
 Having walked through the eleven once, there are two misreadings that need correcting.
 
-⚠️ **Wholesome dharmas are not a virtue checklist.** Many people understand the wholesome factors as "eleven good qualities"—picking a few to cultivate as if choosing courses. This breaks an organic structure into fragments. The eleven are one formula: trust is the spark, shame and dread-of-blame are the seal, the three wholesome roots are the core fuel, vigor is the pressure, pliancy is the efficiency, non-heedlessness and equanimity-of-formations are the regulators, and non-harming is the destination. Take away one, and the whole engine cannot run. Practice is not cultivating a few of them; it is letting the whole set run together.
+⚠️ **Wholesome dharmas are not a virtue checklist.** Many people understand the wholesome factors as "eleven good qualities"—picking a few to cultivate as if choosing courses. This breaks an organic structure into fragments. The eleven are one formula: faith is the spark, shame and dread-of-blame are the seal, the three wholesome roots are the core fuel, vigor is the pressure, pliancy is the efficiency, non-heedlessness and equanimity-of-formations are the regulators, and non-harming is the destination. Take away one, and the whole engine cannot run. Practice is not cultivating a few of them; it is letting the whole set run together.
 
 ⚠️ **Wholesome dharmas do not appear automatically; they must be actively cultivated.** Chapter 3.8 said the omnipresent factors are "necessarily present"—those mental factors are there whether you cultivate them or not. But among the four kinds of universality, the wholesome factors possess only universality across grounds; they lack universality across times and universality across simultaneous arising—they do not automatically actualize in every moment, nor in every consciousness. This means: **every single arising of wholesome mind is the result of practice.** Without cultivation, no wholesome factor is present. This is why the Āgamas stress that non-heedlessness is the root of all wholesome dharmas—a wholesome dharma left unattended will regress, and practice is precisely not letting it regress.
 
