@@ -399,9 +399,9 @@ Fourth, the word "vajra" itself contains three progressive layers of meaning —
 
 ### 6.2 Open Questions
 
-The trisvabhāva mapping framework established in this paper provides the doctrinal foundation for subsequent S5 papers, but the following questions remain to be developed:
+The trisvabhāva mapping framework established in this paper provides the doctrinal foundation for subsequent S5 papers; the following questions are taken up in the subsequent papers:
 
-The specific unfolding of the jífēi formula across different sūtra objects — from "All characteristics are illusory" (S5-P03) to "All conditioned phenomena are like dreams" (S5-P09): what is distinctive about the trisvabhāva mapping for each object?
+The specific unfolding of the jífēi formula across different sūtra objects — from "All characteristics are illusory" (S5-P03) to "All conditioned phenomena are like dreams" (S5-P09): what is distinctive about the trisvabhāva mapping for each object? See S5-P03 through S5-P09.
 
 A complete analysis of the kōan structure and mirror effect — the jífēi formula is not merely an analyzable doctrinal formula; it is a mirror: the way you read it exposes your depth of understanding of emptiness. This pedagogical dimension is detailed in S5-P02.
 
