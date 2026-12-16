@@ -17,7 +17,7 @@ license: "CC BY-NC-SA 4.0"
 
 ## Abstract 摘要
 
-Vasubandhu's *Śatadharmaprakāśamukha-śāstra* (大乘百法明門論) opens with "all dharmas are without self" and deconstructs mental activity into a precise architecture of one hundred dharmas in five categories. As the overture to the "Practice" series (S3), this paper argues that the Hundred Dharmas are not a glossary for memorization but a map for practice: the five-category sequence itself traces a contemplative path from consciousness to *tathatā*; the three transformations (*pariṇāma*) reveal the eight consciousnesses as a dynamic organic system; and the three-nature (*trisvabhāva*) teaching of the *Saṃdhinirmocana Sūtra* provides the methodological lens through which every dharma is examined. The treatise begins with "all dharmas are without self" and concludes with the twofold selflessness of persons and dharmas—542 characters that cover the complete cognitive map from ordinary being to Buddhahood.
+Vasubandhu's *Śatadharmaprakāśamukha-śāstra* (大乘百法明門論) opens with "all dharmas are without self" and deconstructs mental activity into a precise architecture of one hundred dharmas in five categories. As the overture to the "Practice" series (S3), this paper argues that the Hundred Dharmas are not a glossary for memorization but a map for practice: the five-category sequence (mind-dharmas → mental factors → form-dharmas → non-concurrent formations → unconditioned dharmas) itself traces a contemplative path from consciousness to *tathatā*; the three transformations (*pariṇāma*: retribution, deliberation, and discernment of objects) reveal the eight consciousnesses as a dynamic organic system; and the three-nature (*trisvabhāva*: the imagined, the dependent, and the perfected) teaching of the *Saṃdhinirmocana Sūtra* provides the methodological lens through which every dharma is examined. The treatise begins with "all dharmas are without self" and concludes with the twofold selflessness of persons and dharmas—542 characters that cover the complete cognitive map from ordinary being to Buddhahood.
 
 天親菩薩的《大乘百法明門論》以「一切法無我」開宗，將心識活動解構為五位百法的精密架構。本文作為「行」系列（S3）的總綱，論證百法不是名相記誦的清單，而是一幅修行地圖：五位排列本身就是「從識到真如」的修行路徑；三能變揭示八識作為有機整體的動態結構；而解深密經所教示的三性觀法則提供觀照百法的方法論透鏡。百法從「一切法無我」起，以「補特伽羅無我、法無我」終——542字的短論，完整覆蓋了從凡夫到佛果的認知地圖。
 
@@ -27,19 +27,19 @@ Vasubandhu's *Śatadharmaprakāśamukha-śāstra* (大乘百法明門論) opens 
 
 ## I. The Problem: How Many Parts Does Your Mind Have?
 
-In the previous series (S2, the Heart Sūtra), we followed Avalokiteśvara's illumination: "the five aggregates are all empty." The five aggregates—form, sensation, perception, volition, consciousness—are the Buddha's most basic classification of lived experience. Five boxes to contain everything.
+In the previous series (S2, the Heart Sūtra), we followed Avalokiteśvara's illumination: "the five aggregates are all empty." The five aggregates—form, feeling, perception, formations, consciousness—are the Buddha's most basic classification of lived experience. Five boxes to contain everything.
 
 But if you actually attempt practice, you quickly discover that five aggregates are not enough.
 
-You sit down to observe your "volition aggregate" (*saṃskāra-skandha*). Fine—what is it? "All volitional formations." But what you actually observe is a tangle: sometimes diligence, sometimes laziness; sometimes faith, sometimes doubt; sometimes you cannot even tell whether you are being "diligent" or merely "restless." The resolution of the five aggregates is too low—like trying to find your local breakfast shop on a world map.
+You sit down to observe your "formations aggregate" (*saṃskāra-skandha*). Fine—what is it? "All volitional formations." But what you actually observe is a tangle: sometimes vigor, sometimes indolence; sometimes faith, sometimes doubt; sometimes you cannot even tell whether this is "vigor" or merely "agitation." The resolution of the five aggregates is too low—like trying to find your local breakfast shop on a world map.
 
 Around the fourth or fifth century CE, a treatise-master named Vasubandhu solved this problem.[^1]
 
-His method was direct: disassemble the aggregates into finer components. Split "consciousness" into eight types (the eight consciousnesses). Split "feeling," "perception," and "volition" into fifty-one mental factors (*caitasika*) plus twenty-four conceptual constructs (factors dissociated from mind). Split "form" into eleven types. Add six unconditioned dharmas as the ultimate destination of practice.
+His method was direct: disassemble the aggregates into finer components. Split "consciousness" into eight types (the eight consciousnesses). Split "feeling," "perception," and "formations" into fifty-one mental factors (*caitasika*) plus twenty-four conceptual constructs (non-concurrent formations). Split "form" into eleven types (form-dharmas). Add six unconditioned dharmas as the ultimate destination of practice.
 
 One hundred dharmas in total.
 
-This is the *Śatadharmaprakāśamukha-śāstra*—the Treatise on the Doors Illuminated by a Hundred Dharmas—a text whose main body runs to only 542 Chinese characters, yet the entry key to the entire Yogācāra system. Its full title reveals its provenance: "A Summary Enumeration from the Section on Essential Topics"—it is an abridgement of the 660 dharmas found in the *Yogācārabhūmi-śāstra* (spoken by Maitreya).[^2] Six hundred and sixty was too many; one hundred is just right: precise enough to guide practice, compact enough to fit on a single page.
+This is the *Śatadharmaprakāśamukha-śāstra*—the Treatise on the Doors Illuminated by a Hundred Dharmas—a text whose main body runs to only 542 Chinese characters, yet the entry key to the entire Yogācāra system. Its full title reveals its provenance: "A Summary Enumeration from the Section on Essential Topics"—it is an abridgement of the 660 dharmas found in the Basic Section (*Maulī Bhūmi*) of the *Yogācārabhūmi-śāstra* (spoken by Maitreya).[^2] Six hundred and sixty was too many; one hundred is just right: precise enough to guide practice, compact enough to fit on a single page.
 
 But this paper argues for more than "what the Hundred Dharmas are." Any Buddhist textbook can list a hundred terms. The argument here is threefold: **the sequence of the five categories is itself a path of practice; the three-nature teaching provides the methodological lens for examining every dharma; and "all dharmas are without self" is not a negative declaration but the starting point for the transformation of consciousness into wisdom.**
 
@@ -57,7 +57,7 @@ The treatise is extraordinarily short. Its architecture deserves to be presented
 
 > 如世尊言「一切法無我」。何等一切法？云何為無我？一切法者略有五種：一者心法、二者心所有法、三者色法、四者心不相應行法、五者無為法。一切最勝故，與此相應故，二所現影故，三分位差別故，四所顯示故。如是次第。
 >
-> As the World-Honored One said: "All dharmas are without self." What are all dharmas? What is meant by "without self"? All dharmas may be summarized in five categories: (1) mind dharmas, (2) mental factors, (3) form dharmas, (4) factors dissociated from mind, (5) unconditioned dharmas. Because [mind] is supreme among all; because [mental factors] are associated with it; because [form dharmas] are the shadows projected by the first two; because [dissociated factors] are positional distinctions of the first three; because [unconditioned dharmas] are what the first four reveal. Such is the sequence.[^3]
+> As the World-Honored One said: "All dharmas are without self." What are all dharmas? What is meant by "without self"? All dharmas may be summarized in five categories: (1) mind-dharmas, (2) mental factors, (3) form-dharmas, (4) non-concurrent formations, (5) unconditioned dharmas. Because [mind] is supreme among all; because [mental factors] are associated with it; because [form-dharmas] are the shadows projected by the first two; because [non-concurrent formations] are positional distinctions of the first three; because [unconditioned dharmas] are what the first four reveal. Such is the sequence.[^3]
 
 The treatise opens with two questions—"What are all dharmas? What is meant by without self?"—which form the warp and weft of the entire text. The first question unfolds into the five-category classification (the body of the treatise). The second is answered at the close:
 
@@ -83,7 +83,7 @@ The *Saṃyuktāgama*'s Channada Sūtra likewise records the complete sequence o
 
 > 色無常，受、想、行、識無常，一切行無常，一切法無我，涅槃寂滅。
 >
-> "Form is impermanent; sensation, perception, volition, and consciousness are impermanent. All formations are impermanent. **All dharmas are without self.** Nirvāṇa is cessation and peace."[^5]
+> "Form is impermanent; feeling, perception, formations, and consciousness are impermanent. All formations are impermanent. **All dharmas are without self.** Nirvāṇa is cessation and peace."[^5]
 
 And the *Dīrghāgama* connects "all dharmas are without self" directly to the Buddha's wisdom, in verse:
 
@@ -101,9 +101,9 @@ Yet the Āgamas simultaneously record the Buddha's Middle Way stance when faced 
 
 The Hundred Dharmas Treatise inherits this Middle Way spirit. It does not declare "there is no self" (that would be the annihilationist view). Rather, it displays the operating mechanism of what we call "self"—when you see clearly how a hundred components arise and interact through conditions, the notion of a fixed, unchanging self dissolves naturally, while the functioning of conditioned cooperation continues uninterrupted.
 
-### 2.3 The *Avataṃsaka Sūtra*: "All Is Mind-Made" and the Scriptural Authority for the Hundred Dharmas
+### 2.3 The *Avataṃsaka Sūtra*: "The Three Realms Are Mind-Only" and the Scriptural Authority for the Hundred Dharmas
 
-The Hundred Dharmas Treatise places "mind dharmas" first among the five categories, "because [mind] is supreme among all." This core proposition finds its most direct scriptural authority in the *Avataṃsaka Sūtra* (華嚴經).
+The Hundred Dharmas Treatise places "mind-dharmas" first among the five categories, "because [mind] is supreme among all." This core proposition finds its most direct scriptural authority in the *Avataṃsaka Sūtra* (華嚴經).
 
 The *Avataṃsaka* (eighty-fascicle edition), in the Sixth Ground of the Ten Stages chapter:
 
@@ -117,7 +117,7 @@ The sixty-fascicle edition expresses the same teaching more concisely:
 >
 > "The three realms are unreal—they are merely made by mind."[^8]
 
-"The three realms are only mind" provides fundamental scriptural authority for the five-category arrangement of the Hundred Dharmas: since all phenomena in the three realms "are only one mind," the Hundred Dharmas' placement of mind dharmas first—as the root basis of all dharmas—is precisely the systematic unfolding of this proclamation.
+"The three realms are only mind" provides fundamental scriptural authority for the five-category arrangement of the Hundred Dharmas: since all phenomena in the three realms "are only one mind," the Hundred Dharmas' placement of mind-dharmas first—as the root basis of all dharmas—is precisely the systematic unfolding of this proclamation.
 
 The Bodhisattva Juelin's verse in the Yama Heaven chapter further develops the layers of "mind-only" through the analogy of a master painter:
 
@@ -145,9 +145,9 @@ The five dharmas are: name (*nāma*), appearance (*nimitta*), discrimination (*v
 
 > **相者**，若處所形相，色像等現，是名為相。若彼有如是相，名為瓶等，即此非餘，是說為**名**。施設眾名，顯示諸相，瓶等心心法，是名**妄想**。彼名彼相，畢竟不可得，始終無覺，於諸法無展轉，離不實妄想，是名**如如**。真實決定究竟自性不可得，彼是如相⋯⋯是名**正智**。
 >
-> "**Appearance**: wherever forms, shapes, and images manifest—this is called appearance. When such appearances are designated 'vase' and so on, distinguished as 'this and not that'—this is called **name**. The establishment of names to display appearances, with mind and mental factors directed toward 'vase' and so on—this is called **discrimination**. When those names and appearances are ultimately unobtainable, from beginning to end without [deluded] awareness, transcending all dharmas, free from unreal discrimination—this is called **suchness**. The true, definitive, ultimate own-nature being unobtainable, that is the mark of suchness. ... This is called **right knowledge**."[^11]
+> "**Appearance**: wherever forms, shapes, and images manifest—this is called appearance. When such appearances are designated 'vase' and so on, distinguished as 'this and not that'—this is called **name**. The establishment of names to display appearances, with mind and mental factors directed toward 'vase' and so on—this is called **discrimination**. When those names and appearances are ultimately unobtainable, from beginning to end without [deluded] awareness, with no mutual turning among dharmas, free from unreal discrimination—this is called **suchness**. The true, definitive, ultimate own-nature being unobtainable, that is the mark of suchness. ... This is called **right knowledge**."[^11]
 
-The *Laṅkāvatāra*'s five dharmas represent the highest-level compression of all dharmas: name and appearance constitute the world of the imagined nature, discrimination constitutes the cognitive activity of the dependent nature, and right knowledge and suchness constitute the awakened domain of the perfected nature. The hundred dharmas of the Hundred Dharmas Treatise may be seen as the detailed expansion of these five—name and appearance corresponding to the realms of form dharmas and dissociated factors, discrimination corresponding to the activity of mind dharmas and mental factors, and right knowledge and suchness corresponding to the revelation of unconditioned dharmas.[^12]
+The *Laṅkāvatāra*'s five dharmas represent the highest-level compression of all dharmas: name and appearance constitute the world of the imagined nature, discrimination constitutes the cognitive activity of the dependent nature, and right knowledge and suchness constitute the awakened domain of the perfected nature. The hundred dharmas of the Hundred Dharmas Treatise may be seen as the detailed expansion of these five—name and appearance corresponding to the realms of form-dharmas and non-concurrent formations, discrimination corresponding to the activity of mind-dharmas and mental factors, and right knowledge and suchness corresponding to the revelation of unconditioned dharmas.[^12]
 
 From the *Laṅkāvatāra*'s "five dharmas encompass the Great Vehicle" to the Hundred Dharmas' "one hundred dharmas encompass the five categories" is a transition from macroscopic framework to precision instrument. The *Laṅkāvatāra* tells you what dimensions the Great Vehicle has; the Hundred Dharmas tell you what components each dimension contains.
 
@@ -170,7 +170,7 @@ The perfected nature (*pariniṣpanna-svabhāva*):
 >
 > "It refers to the equal *tathatā* of all dharmas. This *tathatā* can be penetrated by bodhisattvas through vigorous effort as a condition, and through attending wisely and thinking without inversion as a condition."[^13]
 
-The sūtra further illustrates the relationship through the crystal analogy: a crystal appears blue, red, green, or gold when placed near colored dyes (the imagined nature), the crystal itself manifests conditionally (the dependent nature), and the apparent colors never truly existed in the crystal (the perfected nature is revealed).[^13]
+The sūtra further illustrates the relationship through the crystal analogy: a crystal appears blue, red, green, or gold when placed near colored dyes (the imagined nature), the crystal itself manifests conditionally (the dependent nature), and the apparent colors never truly existed in the crystal (the perfected nature).[^13]
 
 For the practitioner of the Hundred Dharmas, the three natures constitute three levels of examination:
 
@@ -188,7 +188,7 @@ The Hundred Dharmas Treatise provides the skeleton; the *Cheng Weishi Lun* (*Vij
 >
 > We compose this treatise so that those confused about the twofold emptiness may generate right understanding. Generating understanding is for severing the twofold obstruction; through clinging to self and to dharmas, the two obstructions arise together. If the twofold emptiness is realized, those obstructions are accordingly eliminated. Severing obstructions is for attaining the twofold fruit: by severing the afflictive obstruction (*kleśāvaraṇa*), one realizes true liberation; by severing the cognitive obstruction (*jñeyāvaraṇa*), one attains great awakening.[^14]
 
-This passage establishes the entire causal chain of Yogācāra practice: **confusion → understanding → severance → attainment.** Confused about what? The twofold emptiness. Understanding what? Consciousness-only. Severing what? The twofold obstruction. Attaining what? The twofold fruit (liberation and awakening). The classificatory work of the Hundred Dharmas serves the very first step of this chain—eliminating confusion about how "self" and "dharmas" actually operate.
+This passage establishes the entire causal chain of Yogācāra practice: **confusion → understanding → severance → attainment.** Confused about what? The twofold emptiness. Understanding what? Consciousness-only. Severing what? The twofold obstruction (the afflictive obstruction and the cognitive obstruction). Attaining what? The twofold fruit (liberation and awakening). The classificatory work of the Hundred Dharmas serves the very first step of this chain—eliminating confusion about how "self" and "dharmas" actually operate.
 
 Immediately following, the *Cheng Weishi Lun* cites the first verse and the first half of the second verse of the *Triṃśikā* (Thirty Verses):
 
@@ -216,7 +216,7 @@ The *Vastusaṃgrahaṇī* (Compendium Section) of the same text classifies all 
 
 > 一切事以要言之，總有五事。一者、心事，二者、心所有法事，三者、色事，四者、心不相應行事，五者、無為事。
 >
-> "All entities, stated concisely, are of **five kinds**: (1) mind-entities, (2) mental-factor entities, (3) form-entities, (4) entities dissociated from mind, (5) unconditioned entities."[^17]
+> "All entities, stated concisely, are of **five kinds**: (1) mind-entities, (2) mental-factor entities, (3) form-entities, (4) non-concurrent-formation entities, (5) unconditioned entities."[^17]
 
 Vasubandhu's contribution was to distill the *Yogācārabhūmi*'s 660 dharmas into 100, preserving the five-category framework while compressing the enumeration to a scale that could be memorized and applied in daily awareness. This was not reduction but refinement—extracting pure gold from an entire mine.
 
@@ -230,17 +230,17 @@ After listing the five categories, the Hundred Dharmas Treatise explains the rat
 
 > 一切最勝故，與此相應故，二所現影故，三分位差別故，四所顯示故。如是次第。
 >
-> Because [mind] is supreme among all; because [mental factors] are associated with it; because [form dharmas] are the shadows projected by the first two; because [dissociated factors] are positional distinctions of the first three; because [unconditioned dharmas] are what the first four reveal. Such is the sequence.[^3]
+> Because [mind] is supreme among all; because [mental factors] are associated with it; because [form-dharmas] are the shadows projected by the first two; because [non-concurrent formations] are positional distinctions of the first three; because [unconditioned dharmas] are what the first four reveal. Such is the sequence.[^3]
 
 On the surface, this is merely a classificatory note. But examined more closely, this "sequence" is itself a contemplative path from consciousness to *tathatā*:
 
-**First category: Mind dharmas ("supreme among all").** Consciousness is the root of all experience. Practice begins with knowing your own mind—how your eight consciousnesses operate: which ones you can directly observe (the first six), and which run automatically in the background (manas and ālaya). The *Avataṃsaka Sūtra* declares "the three realms are only mind" and "all is made by mind alone"[^8][^9]; the Hundred Dharmas' placement of mind dharmas in first position is precisely the systematic unfolding of this principle.
+**First category: Mind-dharmas ("supreme among all").** Consciousness is the root of all experience. Practice begins with knowing your own mind—how your eight consciousnesses operate: which ones you can directly observe (the first six), and which run automatically in the background (manas and ālaya). The *Avataṃsaka Sūtra* declares "the three realms are only mind" and "all is made by mind alone"[^8][^9]; the Hundred Dharmas' placement of mind-dharmas in first position is precisely the systematic unfolding of this principle.
 
-**Second category: Mental factors ("associated with mind").** Mental factors are the "content" of mind—what it is thinking, feeling, driven by. Fifty-one mental factors constitute fifty-one types of psychological quality, ranging from neutral (universal and object-specific factors) to wholesome to afflictive. To know the mental factors is to know your reactive patterns.
+**Second category: Mental factors ("associated with mind").** Mental factors are the "content" of mind—what it is thinking, feeling, driven by. Fifty-one mental factors constitute fifty-one types of psychological quality, ranging from neutral (omnipresent and object-specific factors) to wholesome (the wholesome mental factors) to defiled (the afflictions and secondary afflictions). To know the mental factors is to know your reactive patterns.
 
-**Third category: Form dharmas ("shadows projected by the first two").** Form dharmas are the "projected images" of mind and mental factors—the world you perceive is not an independently existing objective reality but the manifest aspect (*nimitta-bhāga*) of seeds in the ālaya-consciousness. This step dismantles the dualism of "mind inside, world outside."
+**Third category: Form-dharmas ("shadows projected by the first two").** Form-dharmas are the "projected images" of mind and mental factors—the world you perceive is not an independently existing objective reality but the manifest aspect (*nimitta-bhāga*) of the seeds of consciousness. This step dismantles the dualism of "mind inside, world outside."
 
-**Fourth category: Factors dissociated from mind ("positional distinctions of the first three").** These are "positional distinctions" of the preceding three categories—time, space, quantity, gain, arising and ceasing. These concepts that you take to be objectively existing are in fact provisional designations (*prajñapti*) of mental activity. This step dismantles the sense that concepts are real entities.
+**Fourth category: Non-concurrent formations ("positional distinctions of the first three").** These are "positional distinctions" of the preceding three categories—time, space, quantity, gain and loss, arising and ceasing... These concepts that you take to be objectively existing are in fact provisional designations (*prajñapti*) of mental activity. This step dismantles the sense that concepts are real entities.
 
 **Fifth category: Unconditioned dharmas ("what the first four reveal").** The first four categories are all conditioned—produced through causes and conditions. The fifth category is unconditioned—not produced. What the first four "reveal" is precisely this fifth: the unconditioned *tathatā*. After traversing all conditioned dharmas analytically, the practitioner arrives at the destination: *tathatā* has been here all along, merely obscured by the imagined nature.
 
@@ -248,7 +248,7 @@ This is why the five-category sequence is not arbitrary—it is a path. Beginnin
 
 ### 3.2 The Three Transformations: The Dynamic Structure of Eight Consciousnesses
 
-The first of the five categories—mind dharmas—comprises the eight consciousnesses. But these eight are not independent containers. They form an organic whole, operating through the dynamic structure of "three transformations" (*tri-pariṇāma*).
+The first of the five categories—mind-dharmas—comprises the eight consciousnesses. But these eight are not independent containers. They form an organic whole, operating through the dynamic structure of "three transformations" (*tri-pariṇāma*).
 
 The *Cheng Weishi Lun* cites the *Triṃśikā*:
 
@@ -264,7 +264,7 @@ The three transformations reveal the hierarchical relationship of the eight cons
 
 **Third transformation (discernment of objects, *vijñapti*) = the first six consciousnesses.** The six cognitive functions you can directly observe—seeing, hearing, smelling, tasting, touching, thinking. They are the windows through which you contact the world, and the primary site of karmic action.
 
-The three transformations are not a static hierarchy but a dynamic interaction: the ālaya holds seeds; seeds manifest as the activity of the seven active consciousnesses when they encounter conditions; the activity of the seven consciousnesses perfumes the ālaya, depositing new seeds—this cycle of "seed → manifestation → perfuming → seed" is the basic operating mechanism of life.
+The three transformations are not a static hierarchy but a dynamic interaction: the ālaya holds seeds; seeds manifest as the activity of the first seven consciousnesses when they encounter conditions; the activity of the first seven consciousnesses perfumes the ālaya, depositing new seeds—this cycle of "seed → manifestation → perfuming → seed" is the basic operating mechanism of life.
 
 The *Cheng Weishi Lun*, Fascicle Seven, concludes the entire doctrine of three transformations with one verse:
 
@@ -282,7 +282,7 @@ The *Cheng Weishi Lun*, Fascicle Nine, defines this with precision:
 
 > 「依」謂所依，即依他起，與染、淨法為所依故。染謂虛妄遍計所執；淨謂真實圓成實性。轉謂二分，轉捨、轉得。由數修習無分別智，斷本識中二障麁重，故能轉捨依他起上遍計所執，及能轉得依他起中圓成實性。
 >
-> "Basis" means that which is depended upon, namely the dependent nature (*paratantra*), which serves as the basis for both defiled and pure dharmas. "Defiled" refers to the unreal imagined nature (*parikalpita*); "pure" refers to the real perfected nature (*pariniṣpanna*). "Transformation" has two aspects: turning away and turning toward. Through repeated cultivation of non-discriminating wisdom, one severs the coarse obstructions (*dauṣṭhulya*) of the two hindrances within the foundational consciousness, thereby turning away from the imagined nature superimposed upon the dependent nature, and turning toward the perfected nature within the dependent nature.[^20]
+> "Basis" means that which is depended upon, namely the dependent nature (*paratantra*), which serves as the basis for both defiled and pure dharmas. "Defiled" refers to the unreal imagined nature (*parikalpita*); "pure" refers to the real perfected nature (*pariniṣpanna*). "Transformation" has two aspects: turning away and turning toward. Through repeated cultivation of non-discriminating wisdom, one severs the coarse obstructions (*dauṣṭhulya*) of the two obstructions within the foundational consciousness, thereby turning away from the imagined nature superimposed upon the dependent nature, and turning toward the perfected nature within the dependent nature.[^20]
 
 The logic of transformation is breathtakingly clear:
 
@@ -316,7 +316,7 @@ This is the endpoint of the Hundred Dharmas journey—and also the starting poin
 
 A core finding of modern cognitive science is the modularity of mind—the mind is not a unified whole but is composed of multiple relatively independent functional modules. Fodor's (1983) modularity thesis proposes that perceptual systems (such as vision and hearing) are "encapsulated" modules, each processing specific types of information.[^23]
 
-The five-category classification of the Hundred Dharmas has a striking structural parallel: mind dharmas (eight consciousnesses) correspond to cognitive science's "processing systems"; mental factors correspond to "psychological states and dispositions"; form dharmas correspond to "the physical substrate of perception." However, a fundamental difference separates the two: cognitive science presupposes a physical brain generating psychological phenomena (bottom-up), whereas Yogācāra argues that all material phenomena are inseparable from the participation of consciousness (a position of dependent origination, not top-down idealism).
+The five-category classification of the Hundred Dharmas has a striking structural parallel: mind-dharmas (eight consciousnesses) correspond to cognitive science's "processing systems"; mental factors correspond to "psychological states and dispositions"; form-dharmas correspond to "the physical substrate of perception." However, a fundamental difference separates the two: cognitive science presupposes a physical brain generating psychological phenomena (bottom-up), whereas Yogācāra argues that all material phenomena are inseparable from the participation of consciousness (a position of dependent origination, not top-down idealism).
 
 Structural correspondence is not theoretical equivalence. Cognitive science's "modules" are functional hypotheses; the Hundred Dharmas' "dharmas" are objects of contemplative examination. One aims to explain; the other, to transform.
 
@@ -336,7 +336,7 @@ But Yogācāra's "selflessness" goes further than systems theory: systems theory
 
 The most common misunderstanding: memorizing a hundred terms equals "having learned Yogācāra."
 
-The Hundred Dharmas are tools, not knowledge. The names of a hundred dharmas are only the entry point—just as a medical student who has memorized every muscle in the anatomy textbook does not thereby know how to diagnose patients. The value of the Hundred Dharmas lies in **awareness**: when in daily life you recognize "ah, this is restlessness (*auddhatya*)," "this is conceit (*māna*) operating," "behind this thought is the manas's self-grasping"—only then do the Hundred Dharmas begin to function.
+The Hundred Dharmas are tools, not knowledge. The names of a hundred dharmas are only the entry point—just as a medical student who has memorized every muscle in the anatomy textbook does not thereby know how to diagnose patients. The value of the Hundred Dharmas lies in **awareness**: when in daily life you recognize "ah, this is agitation (*auddhatya*)," "this is conceit (*māna*) operating," "behind this thought is the manas's self-grasping"—only then do the Hundred Dharmas begin to function.
 
 Terms are the finger; awareness is the moon.
 
@@ -358,7 +358,7 @@ Consciousness-only dismantles the attachment to "an independent reality existing
 
 ### 5.4 Āgama Selflessness ≠ Yogācāra Selflessness (But They Do Not Conflict) ⚠️
 
-The Āgamas' "all dharmas are without self" operates primarily within the framework of the five aggregates—examining form, sensation, perception, volition, and consciousness as each impermanent, suffering, and not-self. Yogācāra's "all dharmas are without self" operates within the framework of the Hundred Dharmas—examining not only the five aggregates but also fifty-one mental factors, eleven form dharmas, twenty-four dissociated factors, and six unconditioned dharmas, all as selfless.
+The Āgamas' "all dharmas are without self" operates primarily within the framework of the five aggregates—examining form, feeling, perception, formations, and consciousness as each impermanent, suffering, and not-self. Yogācāra's "all dharmas are without self" operates within the framework of the Hundred Dharmas—examining not only the five aggregates but also fifty-one mental factors, eleven form-dharmas, twenty-four non-concurrent formations, and six unconditioned dharmas, all as selfless.
 
 The two do not conflict. Yogācāra is an extension and refinement of the Āgamas—from five aggregates to one hundred dharmas, a twenty-fold increase in resolution, but the core proposition is identical: **there is no fixed, unchanging "self" behind these dharmas, controlling everything.**
 
@@ -372,10 +372,10 @@ This map disassembles your mind into a hundred components—eight consciousnesse
 
 But the map is not the road. Taking the list of the Hundred Dharmas and using it to observe yourself—that is where practice begins.
 
-The next step is to open the first region of the map—the eight consciousnesses. From the ālaya-vijñāna (life's fundamental storehouse) to the manas (the invisible ego-engine) to the sixth consciousness (the only mind that can look in the mirror) to the first five (the directness of sensory perception), you will see how these eight "residents" operate inside you twenty-four hours a day without pause.
+The next step is to open the first region of the map—the eight consciousnesses. From the ālaya-vijñāna (life's fundamental storehouse) to the manas (the invisible ego-engine) to mental consciousness (the only mind that can look in the mirror) to the first five (the directness of sensory perception), you will see how these eight "residents" operate inside you twenty-four hours a day without pause.
 
 S1 asked you: "Who is driving?"
-S3's answer: **There are eight passengers in the car, but none of them is the driver.**
+S3's answer: **There are eight residents in the car, but none of them is the driver.**
 
 ---
 
@@ -394,7 +394,7 @@ S3's answer: **There are eight passengers in the car, but none of them is the dr
 - *Śatadharmaprakāśamukha-śāstra* (*Dasheng baifa mingmen lun* 大乘百法明門論), composed by Vasubandhu, trans. Xuanzang, Taishō vol. 31, no. 1614.
 - *Vijñaptimātratāsiddhi* (*Cheng Weishi Lun* 成唯識論), composed by Dharmapāla et al., trans. Xuanzang, Taishō vol. 31, no. 1585.
 - *Yogācārabhūmi-śāstra* (*Yuqie shidi lun* 瑜伽師地論), spoken by Maitreya, trans. Xuanzang, Taishō vol. 30, no. 1579.
-- *Vasupandhu-dharma-ācārya-caritra* (*Posoupandou fashi zhuan* 婆藪盤豆法師傳), trans. Paramārtha, Taishō vol. 50, no. 2049.
+- *Vasubandhu-dharma-ācārya-caritra* (*Posoupandou fashi zhuan* 婆藪盤豆法師傳), trans. Paramārtha, Taishō vol. 50, no. 2049.
 
 ### II. Modern Scholarship 現代學術著作
 
@@ -415,7 +415,7 @@ S3's answer: **There are eight passengers in the car, but none of them is the dr
 | 9 | 大乘百法明門論 *Śatadharmaprakāśamukha* | T31 | 1614 | Complete text |
 | 10 | 成唯識論 *Cheng Weishi Lun* | T31 | 1585 | Fasc. 1, 2, 7, 9, 10 |
 | 11 | 瑜伽師地論 *Yogācārabhūmi* | T30 | 1579 | Fasc. 3, 100 |
-| 12 | 婆藪盤豆法師傳 *Vasupandhu-caritra* | T50 | 2049 | — |
+| 12 | 婆藪盤豆法師傳 *Vasubandhu-caritra* | T50 | 2049 | — |
 
 ---
 
@@ -426,8 +426,8 @@ S3's answer: **There are eight passengers in the car, but none of them is the dr
 | S1-P01 The Butterfly Effect of Initial Aspiration | S1-P01 asks "who is driving?"; S3-P01 begins to answer—the car has 100 parts, but no driver |
 | S1-P09 Preparing the Vessel | S1-P09 prepares the vessel; S3-P01 provides the toolkit—the Hundred Dharmas are the parts manual that follows the vessel |
 | S1-P10 The Thirty-Seven Factors of Awakening | S1-P10's thirty-seven factors are the methodology; S3's Hundred Dharmas are the object of that methodology—using the thirty-seven factors' awareness to examine the Hundred Dharmas |
-| S2-P03 Going Deep Inward into the Formations | S2-P03 illuminates the emptiness of the formations aggregate; S3-P01 disassembles it into 49 mental factors + 24 dissociated factors—from 1 aggregate to 73 dharmas |
-| S2-P04 Illuminating the Emptiness of the Five Aggregates | S2-P04 prajñā-observes emptiness + S3-P01 Yogācāra-observes dependent arising = complementary. Prajñā illuminates the five aggregates as empty; Yogācāra unfolds the conditioned structure of the Hundred Dharmas |
+| S2-P03 Going Deep Inward into the Formations | S2-P03 illuminates the emptiness of the formations aggregate; S3-P01 disassembles it into 49 mental factors + 24 non-concurrent formations—from 1 aggregate to 73 dharmas |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates | S2-P04 prajñā-observes emptiness + S3-P01 Yogācāra-observes existence = complementary. Prajñā illuminates the five aggregates as empty; Yogācāra unfolds the conditioned structure of the Hundred Dharmas |
 | S3-P02–P08 | This paper serves as the map for the entire series; subsequent papers explore each region in depth |
 | S5-P10 From Hundred Dharmas to Diamond (preview) | S3 constructs the toolkit → S5 tells you the toolkit is entirely dependent nature. The Hundred Dharmas are elevated from "real tools" to "illusory designations" |
 
@@ -435,7 +435,7 @@ S3's answer: **There are eight passengers in the car, but none of them is the dr
 
 ## Footnotes
 
-[^1]: Vasubandhu (天親/世親), approximately 4th–5th century CE Indian Yogācāra treatise-master. Initially ordained in the Sarvāstivāda school, later converted to Mahāyāna through the influence of his brother Asaṅga; composed numerous Mahāyāna treatises and earned the title "Master of a Thousand Treatises." See *Vasupandhu-dharma-ācārya-caritra*, trans. Paramārtha, Taishō vol. 50, No. 2049.
+[^1]: Vasubandhu (天親/世親), approximately 4th–5th century CE Indian Yogācāra treatise-master. Initially ordained in the Sarvāstivāda school, later converted to Mahāyāna through the influence of his brother Asaṅga; composed numerous Mahāyāna treatises and earned the title "Master of a Thousand Treatises." See *Vasubandhu-dharma-ācārya-caritra*, trans. Paramārtha, Taishō vol. 50, No. 2049.
 
 [^2]: *Yogācārabhūmi-śāstra*, Fascicle 3: 「如是若內若外六處所攝法，差別分別有六百六十」"Thus the dharmas comprised within the six internal and external bases, differentiated and distinguished, number six hundred and sixty." Taishō vol. 30, No. 1579. The full title of the Hundred Dharmas Treatise, "A Summary Enumeration from the Section on Essential Topics," indicates it is an abridgement of the *Yogācārabhūmi*'s Fundamental Section.
 
@@ -443,21 +443,21 @@ S3's answer: **There are eight passengers in the car, but none of them is the dr
 
 [^4]: *Ekottarāgama* (《增壹阿含經》), Fascicle 23: 「一切行無常，是謂初法本，當念修行。一切行苦，是謂第二法本，當共思惟。一切法無我，此第三法本，當共思惟。滅盡為涅槃，是謂第四法本，當共思惟」"All formations are impermanent, this is the first dharma foundation; one should keep it in mind and practice it. All formations are suffering, this is the second; one should contemplate it together. All dharmas are without self, this is the third; one should contemplate it together. Cessation is nirvāṇa, this is the fourth; one should contemplate it together." The four dharma foundations (four dharma seals). Taishō vol. 2, No. 0125.
 
-[^5]: *Saṃyuktāgama* (《雜阿含經》), Fascicle 10, Sūtra 262 (Channada Sūtra): 「色無常，受、想、行、識無常，一切行無常，一切法無我，涅槃寂滅」"Form is impermanent; sensation, perception, volition, and consciousness are impermanent. All formations are impermanent. All dharmas are without self. Nirvāṇa is cessation and peace." Taishō vol. 2, No. 0099.
+[^5]: *Saṃyuktāgama* (《雜阿含經》), Fascicle 10, Sūtra 262 (Channada Sūtra): 「色無常，受、想、行、識無常，一切行無常，一切法無我，涅槃寂滅」"Form is impermanent; feeling, perception, formations, and consciousness are impermanent. All formations are impermanent. All dharmas are without self. Nirvāṇa is cessation and peace." Taishō vol. 2, No. 0099.
 
 [^6]: *Dīrghāgama* (《長阿含經》), Fascicle 1: 「若學決定法，知諸法無我；此為法中上，智慧轉法輪」"If one studies the decisive Dharma and knows that all dharmas are without self—this is the supreme among teachings, the turning of the Dharma wheel by wisdom." Taishō vol. 1, No. 0001.
 
 [^7]: *Saṃyuktāgama* (《雜阿含經》), Fascicle 34, Sūtra 961: 「我若答言有我，則增彼先來邪見；若答言無我，彼先癡惑豈不更增癡惑？⋯⋯如來離於二邊，處中說法」The Buddha remains silent when a wanderer asks "is there a self?" and "is there no self?", later explaining his Middle Way rationale to Ānanda. Taishō vol. 2, No. 0099.
 
-[^8]: *Avataṃsaka Sūtra* (《大方廣佛華嚴經》), 80-fascicle edition, Fascicle 37, Ten Stages chapter, Sixth Ground: 「三界所有，唯是一心。如來於此分別演說十二有支，皆依一心，如是而立」"All that exists in the three realms is only one mind. The Tathāgata analytically teaches the twelve links—all are established in dependence on one mind." Taishō vol. 10, No. 0279. 60-fascicle edition, Fascicle 25, Ten Stages chapter: 「三界虛妄但是心作」"The three realms are unreal—merely made by mind." Taishō vol. 9, No. 0278.
+[^8]: *Avataṃsaka Sūtra* (《大方廣佛華嚴經》), 80-fascicle edition, Fascicle 37, Ten Stages chapter, Sixth Ground: 「三界所有，唯是一心。如來於此分別演說十二有支，皆依一心，如是而立」"All that exists in the three realms is only one mind. The Tathāgata analytically teaches the twelve links—all are established in dependence on one mind." Trans. Śikṣānanda (Tang). Taishō vol. 10, No. 0279. 60-fascicle edition, Fascicle 25, Ten Stages chapter: 「三界虛妄但是心作」"The three realms are unreal—merely made by mind." Trans. Buddhabhadra (Eastern Jin). Taishō vol. 9, No. 0278.
 
 [^9]: *Avataṃsaka Sūtra* (《大方廣佛華嚴經》), 80-fascicle edition, Fascicle 19, Verses in Yama Heaven chapter, Bodhisattva Juelin's verse: 「心如工畫師，能畫諸世間，五蘊悉從生，無法而不造」"Mind is like a master painter, painting the entire world; the five aggregates all arise from it, there is nothing it does not create." And: 「若人欲了知，三世一切佛，應觀法界性，一切唯心造」"If one wishes to know all Buddhas of the three times, one should contemplate the nature of the dharma-realm: all is made by mind alone." Taishō vol. 10, No. 0279. 60-fascicle edition, Fascicle 10, chapter on the Bodhisattvas' Verses in the Yāma Heaven Palace, verse of Bodhisattva Rulailin (如來林): 「心如工畫師，畫種種五陰，一切世界中，無法而不造。如心佛亦爾，如佛眾生然，心佛及眾生，是三無差別」Taishō vol. 9, No. 0278.
 
-[^10]: The relationship between the *Avataṃsaka*'s "all is made by mind alone" (一切唯心造) and Yogācāra's "all dharmas are consciousness-only" (萬法唯識): the former is a sūtra-level proclamation; the latter is its systematic elaboration at the treatise level. The Hundred Dharmas Treatise's placement of "mind dharmas, because [mind] is supreme among all" (心法一切最勝故) in first position is precisely the implementation of the *Avataṃsaka*'s "mind-only" thesis as the first principle of classification. The two are fully consistent on the point that "consciousness is the fundamental basis of all dharmas," but the Hundred Dharmas proceed to ask: what is the internal structure of this "mind"?
+[^10]: The relationship between the *Avataṃsaka*'s "all is made by mind alone" (一切唯心造) and Yogācāra's "all dharmas are consciousness-only" (萬法唯識): the former is a sūtra-level proclamation; the latter is its systematic elaboration at the treatise level. The Hundred Dharmas Treatise's placement of "mind-dharmas, because [mind] is supreme among all" (心法一切最勝故) in first position is precisely the implementation of the *Avataṃsaka*'s "mind-only" thesis as the first principle of classification. The two are fully consistent on the point that "consciousness is the fundamental basis of all dharmas," but the Hundred Dharmas proceed to ask: what is the internal structure of this "mind"?
 
-[^11]: *Laṅkāvatāra Sūtra* (《楞伽阿跋多羅寶經》), Fascicle 4: 「五法、自性、識、二無我⋯⋯三種自性及八識、二種無我，悉入五法」"Five dharmas, own-natures, consciousnesses, twofold selflessness ... the three own-natures, eight consciousnesses, and twofold selflessness all enter the five dharmas." And verse: 「五法三自性，及與八種識，二種無有我，悉攝摩訶衍」"Five dharmas, three self-natures, and the eight consciousnesses; twofold selflessness—these encompass the Great Vehicle." Taishō vol. 16, No. 0670. *Mahāyāna-laṅkāvatāra Sūtra* (《大乘入楞伽經》), Fascicle 5: 「三性、八識及二無我，悉入五法」And verse: 「五法三自性，及與八種識；二種無我法，普攝於大乘」Taishō vol. 16, No. 0672.
+[^11]: *Laṅkāvatāra Sūtra* (《楞伽阿跋多羅寶經》), Fascicle 4: 「五法、自性、識、二無我⋯⋯三種自性及八識、二種無我，悉入五法」"Five dharmas, own-natures, consciousnesses, twofold selflessness ... the three own-natures, eight consciousnesses, and twofold selflessness all enter the five dharmas." And verse: 「五法三自性，及與八種識，二種無有我，悉攝摩訶衍」"Five dharmas, three self-natures, and the eight consciousnesses; twofold selflessness—these encompass the Great Vehicle." Trans. Guṇabhadra (Liu Song). Taishō vol. 16, No. 0670. *Mahāyāna-laṅkāvatāra Sūtra* (《大乘入楞伽經》), Fascicle 5: 「三性、八識及二無我，悉入五法」And verse: 「五法三自性，及與八種識；二種無我法，普攝於大乘」Trans. Śikṣānanda (Tang). Taishō vol. 16, No. 0672.
 
-[^12]: The correspondence between the *Laṅkāvatāra*'s five dharmas and the Hundred Dharmas' five categories is systemic rather than one-to-one. Name and appearance primarily cover the domains of form dharmas and dissociated factors (phenomena and conceptual labels of the external world); discrimination (false imagination) covers the cognitive activity of mind dharmas and mental factors; right knowledge and suchness correspond to the fifth category of unconditioned dharmas (the ultimate revelation of practice). This correspondence is a methodological convergence at the systems level, not a strict taxonomic equation.
+[^12]: The correspondence between the *Laṅkāvatāra*'s five dharmas and the Hundred Dharmas' five categories is systemic rather than one-to-one. Name and appearance primarily cover the domains of form-dharmas and non-concurrent formations (phenomena and conceptual labels of the external world); discrimination (false imagination) covers the cognitive activity of mind-dharmas and mental factors; right knowledge and suchness correspond to the fifth category of unconditioned dharmas (the ultimate revelation of practice). This correspondence is a methodological convergence at the systems level, not a strict taxonomic equation.
 
 [^13]: *Saṃdhinirmocana Sūtra* (《解深密經》), Fascicle 2, Chapter on the Characteristics of All Dharmas (一切法相品), definitions of the three natures and the crystal analogy. Trans. Xuanzang, Taishō vol. 16, No. 676.
 
@@ -467,7 +467,7 @@ S3's answer: **There are eight passengers in the car, but none of them is the dr
 
 [^16]: *Yogācārabhūmi-śāstra* (《瑜伽師地論》), Fascicle 3, Fundamental Section (*Maulī-bhūmi*), the Stage of Mind (意地, the second stage), part 3: 「如是若內若外六處所攝法，差別分別有六百六十」"Thus the dharmas comprised within the six internal and external bases, differentiated and distinguished, number six hundred and sixty." Taishō vol. 30, No. 1579.
 
-[^17]: *Yogācārabhūmi-śāstra* (《瑜伽師地論》), Fascicle 100, *Vastusaṃgrahaṇī*: 「一切事以要言之，總有五事。一者、心事，二者、心所有法事，三者、色事，四者、心不相應行事，五者、無為事」"All entities, stated concisely, are of five kinds: (1) mind-entities, (2) mental-factor entities, (3) form-entities, (4) entities dissociated from mind, (5) unconditioned entities." Taishō vol. 30, No. 1579.
+[^17]: *Yogācārabhūmi-śāstra* (《瑜伽師地論》), Fascicle 100, *Vastusaṃgrahaṇī*: 「一切事以要言之，總有五事。一者、心事，二者、心所有法事，三者、色事，四者、心不相應行事，五者、無為事」"All entities, stated concisely, are of five kinds: (1) mind-entities, (2) mental-factor entities, (3) form-entities, (4) non-concurrent-formation entities, (5) unconditioned entities." Taishō vol. 30, No. 1579.
 
 [^18]: *Cheng Weishi Lun* (《成唯識論》), Fascicle 2, from *Triṃśikā* Verse 4: 「恒轉如瀑流」"turns ceaselessly like a torrent." Taishō vol. 31, No. 1585. The image also appears in *Mahāyānasaṃgraha* (《攝大乘論》), Fascicle 1: 「一切種子如瀑流」"all seeds like a torrent."
 

@@ -606,7 +606,7 @@ P08 (wholesome mental factors) → P09 (root afflictions + indeterminates) → P
 | Three wholesome roots (non-greed, non-hatred, non-delusion) | Three unwholesome roots (greed, hatred, delusion) | The ten minor (positional variants of the three unwholesome roots) |
 | Faith | Doubt | Lack-of-faith |
 | Vigor | — | Indolence |
-| Shame and dread-of-blame | Attachment to views, attachment to precepts and rituals | Lack-of-shame and lack-of-dread |
+| Shame and dread-of-blame | Clinging to views, clinging to precepts and observances | Lack-of-shame and lack-of-dread |
 | Non-harming | Hatred | Harming |
 | Equanimity-of-formations | — | Agitation (obstructs equanimity-of-formations) |
 | Pliancy | — | Torpor (obstructs pliancy) |

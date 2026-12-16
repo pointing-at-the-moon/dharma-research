@@ -17,7 +17,7 @@ license: "CC BY-NC-SA 4.0"
 
 ## Abstract
 
-The Yogācāra tradition categorizes all mental activity into eight consciousnesses (*vijñāna*), yet these are not eight independent "soul fragments" but an organic totality constituted through the Three Transformations (*tri-pariṇāma*): the maturation transformation (ālaya-vijñāna, the eighth consciousness), the deliberative transformation (manas, the seventh consciousness), and the object-discerning transformation (the first six consciousnesses). Drawing on the core framework of the *Cheng Weishi Lun* (Vijñaptimātratāsiddhi) and the distilled formulas of the *Bashi Guiju Song* (Verses on the Patterns and Features of the Eight Consciousnesses), this paper presents a panoramic survey of the eight consciousnesses — their respective natures, functional distinctions, and internal interconnections. The Four Aspects theory (*catuḥ-prativibhāga*: the image aspect, the perceiving aspect, the self-witnessing aspect, and the witnessing-of-self-witnessing aspect) is introduced as the micro-structure operating within each consciousness. The *Laṅkāvatāra Sūtra*'s "ocean of store-consciousness" metaphor and Yongming Yanshou's vision in the *Zongjing Lu* — "consciousness and wisdom self-differentiate; the substance does not turn, only the name turns" — frame the transformative horizon. Cross-disciplinary dialogue engages the sensory cortex–association cortex architecture in modern cognitive neuroscience as a heuristic analogy. Middle Way corrections guard against two persistent dangers: reifying the eight consciousnesses into independent entities, and the fallacy of instant awakening through intellectual understanding alone.
+The Yogācāra tradition categorizes all mental activity into eight consciousnesses (*vijñāna*), yet these are not eight independent "soul fragments" but an organic totality constituted through the Three Transformations (*tri-pariṇāma*): the maturation transformation (ālaya-vijñāna, the eighth consciousness), the deliberative transformation (manas, the seventh consciousness), and the object-discerning transformation (the first six consciousnesses). Drawing on the core framework of the *Cheng Weishi Lun* (Vijñaptimātratāsiddhi) and the distilled formulas of the *Bashi Guiju Song* (Verses on the Patterns and Features of the Eight Consciousnesses), this paper presents a panoramic survey of the eight consciousnesses — their respective natures, functional distinctions, and internal interconnections. The Four Aspects theory (*catuḥ-prativibhāga*: the image aspect, the perceiving aspect, the self-witnessing aspect, and the witnessing-of-self-witnessing aspect) is introduced as the micro-structure operating within each consciousness. The *Laṅkāvatāra Sūtra*'s "ocean of store-consciousness" metaphor and Yongming Yanshou's vision in the *Zongjing Lu* — "consciousness and wisdom self-differentiate; the substance does not turn, only the name turns" — frame the transformative horizon. Cross-disciplinary dialogue engages the sensory cortex–association cortex architecture in modern cognitive neuroscience as a heuristic analogy. Middle Way corrections guard against two persistent dangers: reifying the eight consciousnesses into independent entities, and the fallacy of instant awakening through intellectual understanding alone. This paper is the bird's-eye view of the S3 series, setting up the panoramic coordinates for the topical studies that go on to examine each consciousness in depth.
 
 本文以《成唯識論》三能變架構為核心，配合《八識規矩頌》四組體性頌，全景式呈現八識的體性、功能差異與內在關聯。引入四分說作為每一識的微觀結構，並以楞伽經「藏識海」比喻與宗鏡錄「識智自分」的圓融視角展示轉化可能。中道校正警示「八識實體化」與「轉識成智速成論」兩大陷阱。
 
@@ -27,7 +27,7 @@ The Yogācāra tradition categorizes all mental activity into eight consciousnes
 
 ## I. The Problem: Eight Consciousnesses Are Not Eight Rooms
 
-S3-P01 laid out the master map of the Hundred Dharmas and established "all dharmas are without self" as the Yogācāra methodology. In the five-category ordering of the Hundred Dharmas, mind dharmas (*citta*) occupy the first position — because all conditioned phenomena are either activities of consciousness or projections by it. The *Treatise on the Gate of the Hundred Dharmas* opens with: "The first category, mind dharmas, consists in brief of eight."[^1] All mental activity is thereby reduced to eight consciousnesses.
+S3-P01 laid out the master map of the Hundred Dharmas and established "all dharmas are without self" as the Yogācāra methodology. In the five-category ordering of the Hundred Dharmas, mind-dharmas (*citta*) occupy the first position — because all conditioned phenomena are either activities of consciousness or projections by it. The *Treatise on the Gate of the Hundred Dharmas* opens with: "The first category, mind-dharmas, consists in brief of eight."[^1] All mental activity is thereby reduced to eight consciousnesses.
 
 But "eight consciousnesses" is easily misunderstood as eight parallel, independent "rooms of awareness" — as if each consciousness operates on its own, occasionally passing information to the others. This understanding is fundamentally wrong. The relationship among the eight consciousnesses is not parallel juxtaposition but layered dependence and dynamic transformation — an organic totality. The *Cheng Weishi Lun* describes this totality with a precise framework: the Three Transformations (*tri-pariṇāma*).
 
@@ -45,7 +45,7 @@ The eight-consciousness theory reaches its most precise systematization in the *
 
 #### 2.1 The Āgamas — The Original Teaching of the Six Consciousness-Bodies
 
-The eight-consciousness system was not constructed from nothing. The Āgamas' six-consciousness model — eye-consciousness through mind-consciousness — is Yogācāra's starting point. The *Saṃyuktāgama*'s "Sūtra on the Six Sixes" organizes all cognitive activity under twelve bases and six consciousness-bodies: "What are the six internal bases? The eye-base, ear-base, nose-base, tongue-base, body-base, and mind-base"; and Sūtra 213 in fascicle 8 further says: "Conditioned by eye and form, eye-consciousness arises; the three meet, and conditioned by contact, feeling arises."[^41]
+The eight-consciousness system was not constructed from nothing. The Āgamas' six-consciousness model — eye-consciousness through mental consciousness — is Yogācāra's starting point. The *Saṃyuktāgama*'s "Sūtra on the Six Sixes" organizes all cognitive activity under twelve bases and six consciousness-bodies: "What are the six internal bases? The eye-base, ear-base, nose-base, tongue-base, body-base, and mind-base"; and Sūtra 213 in fascicle 8 further says: "Conditioned by eye and form, eye-consciousness arises; the three meet, and conditioned by contact, feeling arises."[^41]
 
 The six-consciousness model precisely describes the basic structure of sensory cognition, but encounters difficulties in explaining certain phenomena: when a practitioner enters the attainment of cessation and all six consciousnesses cease, how does the sentient being differ from a corpse? How do karmic seeds maintain their continuity during the gap between conscious moments? Why do beings persistently grasp at self, even when the sixth consciousness's self-view has been temporarily suppressed? These difficulties provided the doctrinal impetus for Yogācāra's establishment of the seventh and eighth consciousnesses. The Āgamas' six-consciousness model was not rejected by Yogācāra but expanded: the six-consciousness observations are entirely valid; Yogācāra simply asks what lies behind them.[^42]
 
@@ -63,9 +63,9 @@ The *Saṃdhinirmocana Sūtra* provides canonical authority for the eight-consci
 
 The *Laṅkāvatāra Sūtra* provides the most classic image of the eight consciousnesses as an organic totality through its ocean-and-wave metaphor:
 
-> "The ocean of store-consciousness abides constantly; stirred by the wind of object-realms, various consciousness-waves surge forth and arise."[^45]
+> "Like the waves of a vast ocean, raised by a fierce wind — great billows drum upon the dark abyss, never ceasing for a moment. The ocean of store-consciousness abides constantly; stirred by the wind of object-realms, various consciousness-waves surge forth and arise."[^45]
 
-The ocean (store-consciousness) is the foundational support; the wind (object-realms) is the triggering condition; the waves (seven active consciousnesses) are the specific mental activities. Ocean does not separate from waves, waves do not separate from ocean — the eight consciousnesses are not eight separate things but different facets of a single mind-ocean. The verses continue: "The seven consciousnesses beginning with manas — know that they are likewise: like ocean and waves together, mind arises in union."[^46] And the final distillation: "The eight consciousnesses have no distinct characteristics; there is no characteristic-bearer and no characteristic-borne."[^47]
+The ocean (store-consciousness) is the foundational support; the wind (object-realms) is the triggering condition; the waves (seven active consciousnesses) are the specific mental activities. Ocean does not separate from waves, waves do not separate from ocean — the eight consciousnesses are not eight separate things but different facets of a single mind-ocean. The verses continue: "The seven consciousnesses beginning with manas — know that they are likewise: like ocean and waves together, mind arises in union"[^46] — the seven active consciousnesses arise in union with the store-consciousness, neither one with it nor different from it. And the final distillation: "The eight consciousnesses have no distinct characteristics; there is no characteristic-bearer and no characteristic-borne"[^47] — at the ultimate level the eight consciousnesses have no independent characteristics of their own.
 
 The *Laṅkāvatāra* further subsumes all Yogācāra doctrine under a single formula — "five dharmas, three self-natures, eight consciousnesses, two no-selfs":
 
@@ -109,7 +109,7 @@ After completing the individual analysis of the Three Transformations, the *Chen
 
 > "These consciousnesses transform; what discriminates and what is discriminated — by this, those [self and dharmas] are all non-existent. Therefore, all is consciousness-only."[^2]
 
-The treatise immediately explains: "These consciousnesses" refers to the three transforming consciousnesses and their associated mental factors, all of which can manifest apparent perceiving and image aspects. The manifested perceiving aspect is called "discrimination" because it apprehends images; the manifested image aspect is called "what is discriminated" because it is apprehended by the perceiving aspect. By this correct reasoning, any real self or real dharmas apart from what consciousness transforms are definitively non-existent.[^3]
+The treatise immediately explains: "These consciousnesses" refers to the three transforming consciousnesses and their associated mental factors, all of which can manifest apparent perceiving and image aspects, whence the name "transformation" is established. The manifested perceiving aspect is called "discrimination" because it apprehends images; the manifested image aspect is called "what is discriminated" because it is apprehended by the perceiving aspect. By this correct reasoning, any real self or real dharmas apart from what consciousness transforms are definitively non-existent.[^3]
 
 This passage reveals the core import of the Three Transformations: all mental activity is the self-transformation of the consciousness-body, projecting the perceiving and image aspects. What we take to be "self" and "dharmas" are merely the products of these transformations; apart from consciousness's transformations, no independent entities can be found. The *Avataṃsaka Sūtra*'s "all is created by mind alone" is here precision-rendered by the *Cheng Weishi Lun* as "therefore, all is consciousness-only" — the mechanism of "mind painting the world" is precisely the Three Transformations.[^55]
 
@@ -117,31 +117,31 @@ This passage reveals the core import of the Three Transformations: all mental ac
 
 The *Cheng Weishi Lun*, fascicle 2, defines the threefold meaning of the first transformation:
 
-> "The first transforming consciousness, named ālaya in both Mahāyāna and Hīnayāna teachings, possesses the meanings of actively storing, being stored in, and being grasped as [self]."[^4]
+> "The first transforming consciousness, named ālaya in both Mahāyāna and Hīnayāna teachings, possesses the meanings of actively storing, being stored in, and being grasped as [self]. That is, because it and the defiled are conditions for each other, and because sentient beings grasp it as their own inner self."[^4]
 
-These three meanings correspond to three aspects: as causal aspect, it is the "holder of all seeds"; as resultant aspect, it is "maturation" (*vipāka*); as intrinsic aspect, it is "ālaya."[^5] The *Saṃdhinirmocana Sūtra*'s "the ādāna-vijñāna is extremely deep and subtle; all seeds flow like a torrent" is the canonical proclamation of the first transformation's "all-seeds" meaning.[^56]
+These three meanings correspond to three aspects: as causal aspect, it is the "holder of all seeds" — because it holds the seeds of all dharmas so that they are not lost; as resultant aspect, it is "maturation" (*vipāka*) — because it draws forth the retributive fruit of wholesome and unwholesome karma in the realms, destinies, and modes of birth; as intrinsic aspect, it is "ālaya" — because it stores all dharmas of the defiled category so that they are not lost, and because self-view, self-love, and the rest grasp and store it as their own inner self.[^5] The *Saṃdhinirmocana Sūtra*'s "the ādāna-vijñāna is extremely deep and subtle; all seeds flow like a torrent" is the canonical proclamation of the first transformation's "all-seeds" meaning.[^56]
 
 The *Verses* summarize the eighth consciousness's nature:
 
-> "Its nature is solely unobscured [non-defiled neutral]; its associated mental factors are only the five universals."[^6]
+> "Its nature is solely unobscured [non-defiled neutral]; [its associated mental factors are] the five omnipresent. Its realm and ground follow where the power of another's karma gives it birth. The Two Vehicles do not understand it, being confused and attached; from this the masters of the treatises raise their disputes."[^6]
 
-The commentary explains: this consciousness is exclusively of unobscured-indeterminate nature — because it does not accompany afflictions, because it is impartially without resistance, and because it qualifies as the receptor of perfuming.[^7]
+The commentary explains: this consciousness is exclusively of unobscured-neutral nature — because it does not accompany afflictions, because it is impartially without resistance, and because it qualifies as the receptor of perfuming.[^7] When it cognizes objects, its associated mental factors are only the five omnipresent.
 
 #### 2.8 The Second Transformation — Deliberation: Manas
 
 The *Cheng Weishi Lun*, fascicle 4, introduces manas:
 
-> "Next, the second transformation: this consciousness is named manas. It turns dependent on that [the eighth] and takes that as its object. Deliberation is both its nature and its activity. Four afflictions constantly accompany it: self-delusion, self-view, self-conceit, and self-love."[^8]
+> "Next, the second transformation: this consciousness is named manas. It turns dependent on that [the eighth] and takes that as its object. Deliberation is both its nature and its activity. Four afflictions constantly accompany it: self-delusion, self-view, self-conceit, and self-love — together with the others, contact and the rest."[^8]
 
-"Deliberation as both nature and activity" reveals a double function.[^9] Dunlun's *Yuqie lunji* (瑜伽論記) further clarifies: "Deliberation is called 'manas'; among the consciousnesses, manas excels — it surpasses the others in constant and continuous deliberation."[^40]
+"Deliberation as both nature and activity" shows at once this consciousness's nature and its mode of activity — mentation takes deliberation as its nature, and uses that same deliberation as its mode of activity. Before the transformation of the basis, it constantly and examiningly deliberates on the self-appearance it grasps; after the transformation of the basis, it likewise examiningly deliberates on the appearance of no-self.[^9] Dunlun's *Yuqie lunji* (瑜伽論記) further clarifies: "Deliberation is called 'manas'; among the consciousnesses, manas excels — it surpasses the others in constant and examining deliberation"[^40] — all eight consciousnesses deliberate, but manas alone excels in constant examination, and so it alone receives the name "mentation."
 
 The fourfold distinction of "constant" and "deliberating":
 
 > "Constant but not deliberating: the eighth consciousness, because it does not grasp a self and is without interruption. Deliberating but not constant: the sixth consciousness, because it grasps a self but is interrupted. Both constant and deliberating: the seventh consciousness, because it grasps a self without interruption. Neither constant nor deliberating: the first five consciousnesses, because they do not grasp a self."[^10]
 
-In everyday language: the first five are like windows; the sixth is like a commentator who takes breaks; the seventh is like a security guard who never rests; the eighth is like a warehouse that never closes.
+In everyday language: the first five consciousnesses are like windows — only when opened do they show what is outside; they do not themselves judge "this is mine." The sixth, mental consciousness, is like a commentator who can analyze in depth "this is mine, that is not mine," but who dozes off — in deep dreamless sleep, in unconsciousness, in the attainment of cessation, the commentator pauses. The seventh, manas, is like a security guard who never rests, standing watch twenty-four hours a day, staring at the perceiving aspect of the eighth consciousness and firmly holding "that is me." The eighth consciousness is like a warehouse that never closes: it runs continuously, but it only stores and delivers faithfully, never judging what is "mine" and what is not.
 
-Dharmapāla's couplet: "The five and the eighth neither grasp dharma-self nor person-self; the sixth and seventh are perfectly matched in both."[^11]
+Bodhisattva Dharmapāla distills this structure into a single verse-line: "The five and the eighth have neither dharma nor person; the sixth and seventh, the two consciousnesses, are evenly matched."[^11] The first five consciousnesses and the eighth grasp neither a self of dharmas nor a self of persons (neither dharma nor person); the sixth and seventh are equally strong in grasping at dharmas and grasping at persons (evenly matched).
 
 #### 2.9 The Third Transformation — Object-Discernment: The First Six
 
@@ -149,19 +149,33 @@ The *Cheng Weishi Lun*, fascicle 5, on the three natures of the six active consc
 
 > "Under which natures are these six active consciousnesses subsumed? Under wholesome, unwholesome, and neutral natures."[^12]
 
-The three natures can operate simultaneously.[^13] The *Verses* contrast the first five and the sixth: the first five cognize "real objects only, direct perception, pervading the three natures"[^14]; the sixth pervades "three natures, three modes of knowing, three object-types."[^15] The sixth consciousness can engage with all fifty-one mental factors.[^16]
+When the six active consciousnesses are associated with the eleven wholesome mental factors, faith and the rest, they are of wholesome nature; when associated with the ten unwholesome dharmas, lack-of-shame and the rest, they are of unwholesome nature; when associated with neither, they are of neutral nature. Further, the three natures of the six consciousnesses may occur together — at the moments of the sudden [mind] and of the homogeneous flow, the first five consciousnesses may, more or fewer of them, arise at the same time; if the three natures operate together among the five consciousnesses, mental consciousness shares the nature of the one on which it is intent, and when it is intent on none it is of neutral nature.[^13]
+
+The *Verses* draw a precise contrast between the nature of the first five consciousnesses and that of the sixth:
+
+The first five consciousnesses: "real objects, direct perception, pervading the three natures"[^14] — they cognize only real objects, are only direct perception, and pervade all three natures, wholesome, unwholesome, and neutral.
+
+The sixth, mental consciousness: "three natures, three modes of knowing, pervading the three object-types; as it turns through the three realms it is easily known"[^15] — the three natures (wholesome, unwholesome, neutral), the three modes of knowing (direct perception, inference, non-veridical cognition), and the three object-types (real objects, objects bearing the substance, shadow-only objects): there is none it does not reach; its functional range far exceeds that of the other seven consciousnesses.
+
+As for associated mental factors: the first five consciousnesses are associated with thirty-four in all (the five omnipresent, the five object-specific, the eleven wholesome, the two medium secondary afflictions, the eight major secondary afflictions, and greed, hatred, and delusion among the root afflictions), while the sixth, mental consciousness, can be associated with all fifty-one — "its associated mental factors are fifty-one; wholesome and unwholesome are assigned according to the moment."[^16]
 
 #### 2.10 From Six to Eight: Why the Seventh and Eighth Are Necessary
 
-The *Cheng Weishi Lun*, fascicle 4, presents the core argument: in cessation-attainment, all six consciousnesses have ceased, yet "lifespan does not cease, bodily warmth does not depart." Without a subtle consciousness, the practitioner "would be like tile or gravel."[^17][^18]
+The *Cheng Weishi Lun*, fascicle 4, presents the core argument: for one abiding in the attainment of cessation, the six consciousnesses, eye and the rest, have all ceased, yet "lifespan does not cease, warmth does not depart, the faculties do not deteriorate, and consciousness does not leave the body." If there were no subtle, constantly continuing consciousness present, how would one who has entered the attainment of cessation differ from a corpse?[^17]
+
+The treatise presses further: if in the attainment of cessation there were no consciousness at all, one "would be like tile or gravel, not counted among sentient beings" — what difference would there be from stones and tiles? If the retribution consciousness were absent in this state, what could hold the faculties, lifespan, and warmth? Without anything to hold them they would all perish, as in a corpse.[^18]
 
 This argument demonstrates why ālaya-vijñāna is indispensable: it maintains life-continuity when all coarse mental activity has ceased. The Āgamas' six-consciousness model already observed that the six consciousnesses are intermittent; Yogācāra's contribution is asking what sustains life during these interruptions — the answer is the eighth consciousness.[^57] The seventh manas explains why beings persistently cling to self through a mechanism independent of the sixth consciousness's intermittent operations.
 
 #### 2.11 The Four Aspects — The Micro-Structure Within Each Consciousness
 
-Each consciousness possesses an internal differentiated structure. The *Cheng Weishi Lun*, fascicle 1: "Transformation means the consciousness-body turns to manifest apparent two aspects."[^19] Fascicle 2 unfolds this into four aspects: image, perceiving, self-witnessing, and witnessing-of-self-witnessing.[^20][^21]
+Each consciousness possesses an internal differentiated structure. The *Cheng Weishi Lun*, fascicle 1: "Transformation means the consciousness-body turns to manifest apparent two aspects, since image and perceiving both arise in dependence on self-witnessing."[^19]
 
-The structural relations: the first two are external, the latter two internal. The third and fourth mutually verify each other, forming a self-enclosed loop without infinite regress.[^22] The four can be condensed to three, two, or one — "since their substance is not distinct."[^23]
+Fascicle 2 unfolds this step by step into four aspects: the appearance resembling what is cognized is called the "image aspect"; the appearance resembling what cognizes is called the "perceiving aspect"; the substance on which image and perceiving depend is called the "self-witnessing aspect" — without it, one could not oneself recollect mind and mental factors.[^20] There is further a fourth, the "witnessing-of-self-witnessing aspect" — without it, what would witness the third? For the perceiving aspect does not witness the third, since what witnesses the substance itself must be direct perception.[^21]
+
+The structural relations among the four aspects are extremely fine: the first two (image and perceiving) are outer; the latter two (self-witnessing and witnessing-of-self-witnessing) are inner. The second cognizes only the first; the third can cognize the second and the fourth; the fourth cognizes only the third, since [cognizing the second] would serve no purpose. The third and fourth are both direct perception.[^22]
+
+These four aspects can be understood through an everyday comparison: you see a flower (the image aspect is the image of the flower; the perceiving aspect is your activity of looking at the flower); then you know that you are looking at the flower (the self-witnessing aspect); and you are able to confirm that "I know I am looking at the flower" is true (the witnessing-of-self-witnessing aspect). But note — the *Cheng Weishi Lun* states explicitly that the four aspects can be gathered into three (the fourth included in the third), into two (the latter three all included in the perceiving aspect), and even into one ("since their substance is not distinct").[^23] The four aspects are not four entities but different levels of the function of a single consciousness.
 
 #### 2.12 Consciousness and Wisdom Self-Differentiate — The Zongjing Lu's Integrative View
 
@@ -184,13 +198,13 @@ The conclusion is pivotal:
 
 The Three Transformations are not three parallel systems but a hierarchy from deep to shallow, from foundational to surface:
 
-**Layer one (First Transformation · Maturation):** Ālaya-vijñāna is the "operating system" of the entire structure. It makes no active judgments or discriminations; it faithfully receives perfuming, stores seeds, and manifests the body-faculties and material environment. Unobscured and morally neutral, it associates only with the five universals. Its "unobscured" nature is precisely what qualifies it as the receptor of perfuming — were it obscured by defilement, it could not impartially receive the perfuming of both wholesome and unwholesome seeds.
+**Layer one (First Transformation · Maturation):** Ālaya-vijñāna is the "operating system" of the entire structure. It makes no active judgments or discriminations; it faithfully receives perfuming, stores seeds, and manifests the body-faculties and material environment. Unobscured and morally neutral, it associates only with the five omnipresent factors. Its "unobscured" nature is precisely what qualifies it as the receptor of perfuming — were it obscured by defilement, it could not impartially receive the perfuming of both wholesome and unwholesome seeds.
 
-**Layer two (Second Transformation · Deliberation):** Manas turns dependent on the eighth consciousness, grasping its perceiving aspect as "self." The four afflictions (self-delusion, self-view, self-conceit, self-love) accompany it at all times — this is the root of the deep-level self-grasping that has persisted since beginningless time. The "obscured-indeterminate" nature of manas means that although it is defiled (obscured), it does not directly create wholesome or unwholesome karma (indeterminate). Its function is to continuously overlay a "this is mine" filter onto the entire cognitive system.
+**Layer two (Second Transformation · Deliberation):** Manas turns dependent on the eighth consciousness, grasping its perceiving aspect as "self." The four afflictions (self-delusion, self-view, self-conceit, self-love) accompany it at all times — this is the root of the deep-level self-grasping that has persisted since beginningless time. The "obscured-neutral" nature of manas means that although it is defiled (obscured), it does not directly create wholesome or unwholesome karma (neutral). Its function is to continuously overlay a "this is mine" filter onto the entire cognitive system.
 
 **Layer three (Third Transformation · Object-Discernment):** The first six consciousnesses, on the basis of the first two layers, engage in discriminating external objects (the five sense-consciousnesses) and dharma-objects (the sixth consciousness). This is the most obvious level of mental activity in our daily experience — seeing, hearing, thinking, judging. But these seemingly "first-hand" experiences have already passed through the eighth consciousness's seed-manifestation and the seventh consciousness's self-grasping filter.
 
-A concrete illustration: you walk into a coffee shop. You smell the aroma of coffee (the nose-consciousness discerns the scent-object). You see the price board (the eye-consciousness discerns the form-object). The sixth consciousness immediately activates — "This place is more expensive than yesterday's" (inferential discrimination), "Should I order an Americano or a latte?" (deliberative discrimination). But throughout the entire process, the seventh manas is operating behind the scenes — "I want coffee," "I want the best deal," "I don't want to wait in line too long" — every judgment orbits around a center that is never questioned: "I." And the eighth consciousness? At a deeper level still, it silently stores this coffee experience as new seeds while providing the old seeds that allow you to identify the coffee aroma in the first place — the reason you find coffee "fragrant" rather than "foul" is because ālaya-vijñāna already holds the relevant seeds.
+A concrete illustration: you walk into a coffee shop. You smell the aroma of coffee (the nose-consciousness discerns the scent-object). You see the price board (the eye-consciousness discerns the visible form). The sixth consciousness immediately activates — "This place is more expensive than yesterday's" (inferential discrimination), "Should I order an Americano or a latte?" (deliberative discrimination). But throughout the entire process, the seventh manas is operating behind the scenes — "I want coffee," "I want the best deal," "I don't want to wait in line too long" — every judgment orbits around a center that is never questioned: "I." And the eighth consciousness? At a deeper level still, it silently stores this coffee experience as new seeds while providing the old seeds that allow you to identify the coffee aroma in the first place — the reason you find coffee "fragrant" rather than "foul" is because ālaya-vijñāna already holds the relevant seeds.
 
 ### 3.2 The Four Aspects as the Universal Micro-Structure of Consciousness
 
@@ -209,13 +223,13 @@ The first verse (the "nature verse") of each group in the *Verses on the Eight C
 
 | Parameter | First Five | Sixth | Seventh | Eighth |
 |-----------|-----------|-------|---------|--------|
-| **Object-type** | Real objects only | All three types | Hybrid objects | Real objects |
-| **Mode of knowing** | Direct perception only | All three modes | Non-valid cognition | Direct perception |
-| **Moral nature** | All three | All three | Obscured-indeterminate | Unobscured-indeterminate |
-| **Mental factors** | 34 | 51 (all) | 18 | 5 (universals only) |
+| **Object-type** | Real objects only | All three types | Objects bearing the substance | Real objects |
+| **Mode of knowing** | Direct perception only | All three modes | Non-veridical cognition | Direct perception |
+| **Moral nature** | All three | All three | Obscured-neutral | Unobscured-neutral |
+| **Mental factors** | 34 (omnipresent 5 + object-specific 5 + wholesome 11 + medium 2 + major 8 + greed, hatred, delusion) | 51 (all) | 18 (omnipresent 5 + the object-specific wisdom 1 + the four afflictions 4 + major 8) | 5 (the five omnipresent) |
 | **Character** | Direct, passive, root-dependent | Widest range, active | Constant deliberative self-grasping | Constant but non-deliberating, unobscured |
 
-This table reveals the functional gradient across the eight consciousnesses: from the most minimal eighth consciousness (only five universals) to the most comprehensive sixth (all fifty-one mental factors), functional richness increases layer by layer. But richer functionality does not mean more fundamental — on the contrary, it is the most minimal eighth consciousness that serves as the foundational support of the entire system.
+This table reveals the functional gradient across the eight consciousnesses: from the most minimal eighth consciousness (only five omnipresent factors) to the most comprehensive sixth (all fifty-one mental factors), functional richness increases layer by layer. But richer functionality does not mean more fundamental — on the contrary, it is the most minimal eighth consciousness that serves as the foundational support of the entire system.
 
 ### 3.4 Nine Conditions for Consciousness to Arise
 
@@ -272,7 +286,7 @@ But the boundary must again be marked: systems theory describes the organization
 
 ### 5.1 ❌ Reifying the Eight Consciousnesses: They Are Not Eight Independent "Mini-Souls"
 
-The most common misunderstanding is imagining the eight consciousnesses as eight independently existing entities — as if eight different subjects of awareness inhabit the body. The *Verses* divide them into four groups as an analytical convenience, not as an ontological assertion. The *Laṅkāvatāra Sūtra* states plainly: "The eight consciousnesses have no distinct characteristics."[^38] The word "transformation" (*pariṇāma*) in the Three Transformations itself implies dynamism, fluidity, non-fixity. Each consciousness is a functional presentation arising from the conjunction of conditions, not an independent entity waiting to be discovered.
+The most common misunderstanding is imagining the eight consciousnesses as eight independently existing entities — as if eight different subjects of awareness inhabit the body. The *Verses* divide them into four groups as an analytical convenience, not as an ontological assertion. The *Laṅkāvatāra Sūtra* states plainly: "The eight consciousnesses have no distinct characteristics" — ultimately the eight consciousnesses have no independent characteristics of their own.[^38] The *Śūraṅgama Sūtra*'s seven-fold search for the mind dispels at the root the spatial illusion that "the mind is in some place" — the mind is neither inside the body nor outside it; how much less are there eight independent spatial locations?[^54] The word "transformation" (*pariṇāma*) in the Three Transformations itself implies dynamism, fluidity, non-fixity. Each consciousness is a functional presentation arising from the conjunction of conditions, not an independent entity waiting to be discovered.
 
 The antidote: when observing your own mental activity in daily life, do not try to identify "this is the sixth consciousness operating" or "that's the seventh consciousness acting" — doing so merely converts an analytical framework into a new object of attachment. The eight consciousnesses are tools, not ends.
 
@@ -339,7 +353,7 @@ This paper is the bird's-eye view of the S3 series. From the next paper onward, 
 | 2 | 成唯識論 | T31 | No. 1585 | Fasc. 1, 2, 4, 5, 7, 10 |
 | 3 | 八識規矩補註 | T45 | No. 1865 | Upper, Lower |
 | 4 | 大乘入楞伽經 | T16 | No. 0672 | Fasc. 2 |
-| 5 | 楞伽阿跋多羅寶經 | T16 | No. 0670 | Fasc. 1 |
+| 5 | 楞伽阿跋多羅寶經 | T16 | No. 0670 | Fasc. 1, 4 |
 | 6 | 入楞伽經 | T16 | No. 0671 | Fasc. 2 |
 | 7 | 宗鏡錄 | T48 | No. 2016 | Fasc. 88 |
 | 8 | 瑜伽論記 | T42 | No. 1828 | Fasc. 1 (part 1) |
@@ -355,20 +369,20 @@ This paper is the bird's-eye view of the S3 series. From the next paper onward, 
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S3-P01 All Dharmas Are Without Self | P01 establishes the five-category Hundred Dharmas framework and Three Transformations overview; this paper expands the eight-consciousness panorama on that foundation |
+| S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | P01 establishes the five-category Hundred Dharmas framework and Three Transformations overview; this paper expands the eight-consciousness panorama on that foundation |
 | S3-P03 Ālaya-vijñāna | This paper surveys the first transformation; P03 will explore ālaya's three meanings, six characteristics of seeds, and the process of perfuming and maintaining |
 | S3-P04 Manas | This paper surveys the second transformation; P04 will examine the four afflictions, constant deliberation, and the Equality Wisdom |
-| S3-P05 The Sixth Consciousness | This paper surveys the sixth in the context of the third transformation; P05 will explore its three natures, three modes, three object-types, and five operational modes |
+| S3-P05 The Sixth Consciousness | This paper surveys the sixth in the context of the third transformation; P05 will explore its three natures, three modes, three object-types, and the five kinds of mental consciousness |
 | S3-P06 The First Five | This paper surveys the five sense-consciousnesses; P06 will explore the nine conditions, and the practice space between direct perception and deliberation |
 | S3-P14 Transformation into Wisdom | This paper previews the four wisdoms; P14 will fully develop the five-stage cultivation path and the consummation of four wisdoms |
 | S1-P01 The Butterfly Effect of Initial Aspiration | S1-P01 asked "Who is driving?" — this paper formally answers: within the Three Transformations hierarchy, each of the eight consciousnesses has its assigned role |
-| S2-P03 Going Deep Inward into the Formations | S2's prajñā-emptiness observation and this paper's Yogācāra-existence analysis are complementary — S2 illuminates that the five aggregates are empty; S3 disassembles those aggregates into a hundred dharmas |
+| S2-P03 Going Deep: Inward, Into the Formations | S2's prajñā-emptiness observation and this paper's Yogācāra-existence analysis are complementary — S2 illuminates that the five aggregates are empty; S3 disassembles those aggregates into a hundred dharmas |
 
 ---
 
 ## Footnotes
 
-[^1]: *Baifalun*, "The first category, mind dharmas, consists in brief of eight: (1) eye-consciousness, (2) ear-consciousness, (3) nose-consciousness, (4) tongue-consciousness, (5) body-consciousness, (6) mental consciousness, (7) manas, (8) ālaya-vijñāna." *Taishō* vol. 31, No. 1614.
+[^1]: *Baifalun*, "The first category, mind-dharmas, consists in brief of eight: (1) eye-consciousness, (2) ear-consciousness, (3) nose-consciousness, (4) tongue-consciousness, (5) body-consciousness, (6) mental consciousness, (7) manas, (8) ālaya-vijñāna." *Taishō* vol. 31, No. 1614.
 
 [^2]: *Cheng Weishi Lun*, fasc. 7, summary verse of the Three Transformations, *Taishō* vol. 31, No. 1585.
 
@@ -400,7 +414,7 @@ This paper is the bird's-eye view of the S3 series. From the next paper onward, 
 
 [^16]: *Bashi Guiju Buzhu*, upper fascicle, *Taishō* vol. 45, No. 1865.
 
-[^17]: *Cheng Weishi Lun*, fasc. 4, argument from cessation-attainment for the eighth consciousness, *Taishō* vol. 31, No. 1585.
+[^17]: *Cheng Weishi Lun*, fasc. 4, argument from the attainment of cessation for the eighth consciousness, *Taishō* vol. 31, No. 1585.
 
 [^18]: *Cheng Weishi Lun*, fasc. 4, "If in this state there were absolutely no consciousness, one would be like tile or gravel, not counted among sentient beings... like a corpse, lacking lifespan and the rest." *Taishō* vol. 31, No. 1585.
 
@@ -440,7 +454,7 @@ This paper is the bird's-eye view of the S3 series. From the next paper onward, 
 
 [^39]: *Cheng Weishi Lun*, fasc. 2, *Taishō* vol. 31, No. 1585.
 
-[^40]: *Yuqie lunji* (瑜伽論記, compiled by Dunlun), fasc. 1 (part 1): 「思量名意，末那中勝，恒審思量勝餘識故。」("Deliberation is called 'manas'; among the consciousnesses, manas excels — it surpasses the others in constant and continuous deliberation.") *Taishō* vol. 42, No. 1828.
+[^40]: *Yuqie lunji* (瑜伽論記, compiled by Dunlun), fasc. 1 (part 1): 「思量名意，末那中勝，恒審思量勝餘識故。」("Deliberation is called 'manas'; among the consciousnesses, manas excels — it surpasses the others in constant and examining deliberation.") *Taishō* vol. 42, No. 1828.
 
 [^41]: *Saṃyuktāgama*, fasc. 13, Sūtra on the Six Sixes (Sūtra 304): 「何等為六內入處？謂眼入處、耳入處、鼻入處、舌入處、身入處、意入處。」("What are the six internal bases?...") *Taishō* vol. 2, No. 0099. Also fasc. 8, Sūtra 213: 「緣眼、色，眼識生，三事和合，緣觸觸生受。」("Conditioned by eye and form, eye-consciousness arises; the three meet, and conditioned by contact, feeling arises.")
 
@@ -450,7 +464,7 @@ This paper is the bird's-eye view of the S3 series. From the next paper onward, 
 
 [^44]: *Saṃdhinirmocana Sūtra*, fasc. 1: 「阿陀那識甚深細，一切種子如瀑流。我於凡愚不開演，恐彼分別執為我。」("The ādāna-vijñāna is extremely deep and subtle; all seeds flow like a torrent. I do not teach this to the ordinary and foolish, lest they discriminate and grasp it as self.") Ibid.
 
-[^45]: *Laṅkāvatāra Sūtra* (Śikṣānanda trans.), fasc. 2: 「藏識海常住，境界風所動，種種諸識浪，騰躍而轉生。」("The ocean of store-consciousness abides constantly; stirred by the wind of object-realms, various consciousness-waves surge forth and arise.") *Taishō* vol. 16, No. 0672. Cf. Guṇabhadra trans. (T0670) fasc. 1; Bodhiruci trans. (T0671) fasc. 2.
+[^45]: *Laṅkāvatāra Sūtra* (Śikṣānanda trans.), fasc. 2: 「藏識海常住，境界風所動，種種諸識浪，騰躍而轉生。」("The ocean of store-consciousness abides constantly; stirred by the wind of object-realms, various consciousness-waves surge forth and arise.") *Taishō* vol. 16, No. 0672. Cf. Guṇabhadra trans. (T0670) fasc. 1, the same verse; Bodhiruci trans. (T0671) fasc. 2: 「梨耶識亦爾，境界風吹動」 ("The ālaya consciousness is likewise, blown and stirred by the wind of object-realms").
 
 [^46]: *Laṅkāvatāra Sūtra* (Śikṣānanda trans.), fasc. 2: 「意等七種識，應知亦如是，如海共波浪，心俱和合生。」 *Taishō* vol. 16, No. 0672.
 
@@ -462,7 +476,7 @@ This paper is the bird's-eye view of the S3 series. From the next paper onward, 
 
 [^50]: *Avataṃsaka Sūtra* (60 fasc.), fasc. 10, chapter 16 (Verses of the Bodhisattvas in the Yāma Heaven Palace), verse of Bodhisattva Rulailin (如來林): 「心如工畫師，畫種種五陰，一切世界中，無法而不造。如心佛亦爾，如佛眾生然，心佛及眾生，是三無差別。」("Mind is like a painter, painting all kinds of five aggregates...") *Taishō* vol. 9, No. 0278.
 
-[^51]: *Avataṃsaka Sūtra* (80 fasc.), fasc. 19: 「若人欲了知，三世一切佛，應觀法界性，一切唯心造。」("If one wishes to understand all Buddhas of the three times, one should contemplate the nature of the dharma-realm: all is created by mind alone.") *Taishō* vol. 10, No. 0279.
+[^51]: *Avataṃsaka Sūtra* (80 fasc.), fasc. 19, chapter "Verses of Praise in the Yāma Palace": 「若人欲了知，三世一切佛，應觀法界性，一切唯心造。」("If one wishes to understand all Buddhas of the three times, one should contemplate the nature of the dharma-realm: all is created by mind alone.") *Taishō* vol. 10, No. 0279.
 
 [^52]: *Śūraṅgama Sūtra*, fasc. 1, the seven inquiries into the location of mind: Ānanda proposes seven locations; the Buddha refutes each — 「無有是處」("There is no such place"). *Taishō* vol. 19, No. 0945.
 
@@ -474,7 +488,7 @@ This paper is the bird's-eye view of the S3 series. From the next paper onward, 
 
 [^56]: *Saṃdhinirmocana Sūtra*: 「阿陀那識甚深細，一切種子如瀑流」(note 44) — the canonical source for the first transformation's "all-seeds" (一切種) meaning. The *Cheng Weishi Lun*'s 「此能執持諸法種子令不失故名一切種」(note 5) is the treatise expansion of this sūtra verse.
 
-[^57]: This argument originates from an internal difficulty of the Āgama six-consciousness model (note 42). The Āgamas observed that the six consciousnesses are intermittent (e.g., in deep sleep, fainting); Yogācāra asks what sustains life during these interruptions and proposes the seventh and eighth consciousnesses as the answer. See S3-P03 for the ten arguments in detail.
+[^57]: This argument originates from an internal difficulty of the Āgama six-consciousness model (note 42). The Āgamas observed that the six consciousnesses are intermittent (e.g., in deep sleep, fainting); Yogācāra asks what sustains life during these interruptions and puts forward ten rational proofs for the existence of the eighth consciousness (see S3-P03 for details).
 
 ---
 
