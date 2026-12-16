@@ -66,7 +66,7 @@ Yet this does not mean secondary afflictions are unimportant. Quite the opposite
 
 This paper covers the fifth category of mental factors in the Hundred Dharmas — the twenty secondary afflictions (ten minor, two medium, eight major) — and analyzes their three-tier structure, consciousness-specific configurations, real-versus-nominal ontological status, and śamatha-vipaśyanā remedial relationships.
 
-§2 establishes scriptural foundations in two tiers: sūtras (Āgama, *Saṃdhinirmocana*, *Śūraṅgama*, *Avataṃsaka*, *Mahāprajñāpāramitā-śāstra*) and treatises (*Cheng weishi lun*, *Yogācārabhūmi*, *Bashi guiju buzhu*, *Pañcaskandhaka*). §3 unfolds the core argument in ten layers. §4 offers cross-disciplinary analogies. §5 provides Middle Way corrections. §6 concludes and previews S3-P11 (form-dharmas).
+§2 establishes scriptural foundations in two tiers: sūtras (Āgama, *Saṃdhinirmocana*, *Śūraṅgama*, *Avataṃsaka*, *Mahāprajñāpāramitā-śāstra*) and treatises (*Cheng weishi lun*, *Yogācārabhūmi*, *Bashi guiju buzhu*, *Pañcaskandhaka*). §3 unfolds the core argument in ten layers. §4 offers cross-disciplinary analogies. §5 provides Middle Way corrections. §6 concludes and leads into S3-P11 (form-dharmas).
 
 ---
 

@@ -178,7 +178,7 @@ In the *Yǎnyì chāo* (T1736, fasc. 11), Chengguan supplements Fazang's host-co
 
 On this basis the present author proposes, as an original extension, **a fifth class: the conduct-retinue** (*xíng juànshǔ* 行眷屬). When a single wholesome act — rejoicing included — arises, it necessarily arises bearing as its retinue all wholesome roots throughout the ten directions and three times. This extension is not foreign imposition but the natural consequence of Chengguan's own four: if flower, person, light, and dharma all bear retinues, how could conduct alone be retinueless? The proposal of a conduct-retinue brings the host-companion structure directly down to the register of vow-and-practice and supplies the structural bridge specifically required for pairing "rejoicing in merit and virtue" with the "Gate of Perfect-Luminous Host-Companion Completion."
 
-(The full defense of "conduct-retinue" as an original thesis is developed in S8-P10 §VI within the systematic ten-vows-to-ten-gates correspondence. The present P05 only soft-launches it, securing the advance ground for P10's hard launch.)
+(The full defense of "conduct-retinue" as an original thesis is given in S8-P10 §VI within the systematic ten-vows-to-ten-gates correspondence; the present paper only sketches its gist.)
 
 ### 2.7. Fazang's *Huányuán guān*: The Indra's-Net Contemplation of Mutually-Manifesting Host and Companion
 

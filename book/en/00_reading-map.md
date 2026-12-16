@@ -200,7 +200,7 @@ This table is the correspondence map between the book and the 92 underlying pape
 | 6.7 | S6-P07 | The Four Clear and Decisive Instructions on Purity—The First Protective Boundary Before Entering | 4,326 |
 | 6.8 | S6-P08 | The General Framework of the Fifty Skandha-Māras and the Ten States of the Form Aggregate—The Consecration of the Demon-Revealing Mirror | 4,677 |
 | 6.9 | S6-P09 | The Ten Māras of the Feeling Aggregate — The Refinement of the Second Arrow | 5,014 |
-| 6.10 | S6-P10 | The Ten Māras of the Perception Aggregate—Craving's Mirror-Other | 5,405 |
+| 6.10 | S6-P10 | The Ten Māras of the Perception Aggregate—Greed's Mirror-Other | 5,405 |
 | 6.11 | S6-P11 | The Ten Māras of the Formations Aggregate — The Mirror-Student and the Net of the *Brahmajāla* | 7,817 |
 | 6.12 | S6-P12 | The Ten Māras of the Consciousness Aggregate—The Final Grasping Between the Two Pillars | 6,825 |
 | 6.13 | S6-P13 | The Five Delusive Thinkings and the Road to Cessation | 10,418 |

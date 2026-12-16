@@ -217,7 +217,7 @@ P07 establishes the series's most complete six-step loop so far, isomorphic with
 
 Both are six-step loops. Both move from non-knowing to knowing. Both move from static intrinsicality to dynamic actualization. But they differ in *where agency lies*: the Avalokiteśvara-loop's agency rests with the practitioner (self-reflection); the Robe-Jewel's agency rests with the encounter (the emergence of *adhipati-pratyaya*). Together they form the complete bilateral of awakening: sometimes by self-power reflexive gaze (Avalokiteśvara), sometimes by other-power encounter (Robe-Jewel); the former is an *interior loop*, the latter an *exterior loop*. The Lotus Sūtra supplies here the side that the Heart Sūtra did not unfold — awakening can begin not from inward reflection but from *being told*.
 
-### 4.2 Foreshadowing P08: The Prediction Chapters
+### 4.2 Toward P08: The Prediction Chapters
 
 The P07 articulation of "intrinsic treasure" lays the foundation for the logic of prediction in P08 (Devadatta). *Prediction presupposes intrinsic seed*: without the seed, there is nothing to predict. The Robe-Jewel answers *why prediction is possible* (because of intrinsicality); the Topknot-Jewel answers *why prediction must be given* (because intrinsicality requires a corresponding event of disclosure). P08 then addresses *who may be predicted* — including Devadatta (the extreme evildoer) and the Dragon Girl (non-human, non-male, not-adult). These cases will push the *universality* of intrinsicality to its limit. P09 (Sadāparibhūta) converts this universality into concrete practice: bow to every sentient being, because every sentient being bears a jewel in the robe.
 
