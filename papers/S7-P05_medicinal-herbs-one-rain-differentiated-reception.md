@@ -292,7 +292,7 @@ Jizang's structure — "burning house cures ordinary beings, prodigal son cures 
 
 The three diseases are not three unrelated problems but three layers of the same problem: "misjudgement of one's own position within the three vehicles." Ordinary beings do not know that there are three vehicles to escape into; the two vehicles think they have already reached the top; the bodhisattva thinks the three vehicles are simply non-existent. The three corrections together constitute the complete project of "position correction."
 
-Subsequent papers in S7 (the conjured city, the cherished pearl, the hair-jewel) will further enrich this picture, but the three-parables-curing-three-diseases structure is now firmly in place as the foundation. One preparation this paper makes for S7-P06 on the conjured city: the conjured-city parable addresses the question of how an "expedient nirvāṇa designed for a particular type of capacity" can avoid being a deception — and the precondition of that question is the recognition that capacity-differences are real, which has now been established by the medicinal-herbs parable.
+Subsequent papers in S7 (the conjured city, the cherished pearl, the hair-jewel) further enrich this picture, but the three-parables-curing-three-diseases structure is now firmly in place as the foundation. One preparation this paper makes for S7-P06 on the conjured city: the conjured-city parable addresses the question of how an "expedient nirvāṇa designed for a particular type of capacity" can avoid being a deception — and the precondition of that question is the recognition that capacity-differences are real, which has now been established by the medicinal-herbs parable.
 
 ---
 
