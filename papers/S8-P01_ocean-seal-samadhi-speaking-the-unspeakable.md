@@ -79,7 +79,7 @@ Section 2 (*Scriptural and Treatise Sources*) is divided into three layers. Laye
 
 Section 3 (*Core Argument*) develops the four methodological declarations in turn, then closes with a meshing section that shows how all four converge upon the simultaneously sufficient structure of the ocean-seal samādhi.
 
-Section 4 (*Cross-disciplinary Resonance*) gives only a brief foreshadowing of the black-hole event-horizon analogy as a physical metaphor for the failure point. The full development is reserved for P06 (Indra's net mystery gate).
+Section 4 (*Cross-disciplinary Resonance*) gives only a brief foreshadowing of the black-hole event-horizon analogy as a physical metaphor for the failure point. The full development is given in P06 (Indra's net mystery gate).
 
 Section 5 (*Middle-Way Corrections*) addresses three pedagogical hazards directly relevant to this paper: the latent anxiety of "the *Avataṃsaka* is not buddha-vacana," the bidirectional slippage of the unspeakable, and the semantic shift of *acintya* between āgama and *Avataṃsaka*.
 
@@ -442,7 +442,7 @@ This is the central closing of section 3. The four declarations are structurally
 
 ## 4. Cross-Disciplinary Resonance: The Black Hole Event Horizon as a Physical Metaphor for the Failure Point (Foreshadowing)
 
-⚠️ *This section is a heuristic analogy, not a theoretical equivalence. The full development is reserved for P06 (the Indra's net mystery gate paper).*
+⚠️ *This section is a heuristic analogy, not a theoretical equivalence. The full development is given in P06 (the Indra's net mystery gate paper).*
 
 ### 4.1 Similarities
 
@@ -470,7 +470,7 @@ Reading the black hole event horizon together with the failure point is a heuris
 
 Physical models will be updated, revised, and replaced over time—general relativity may be superseded by a future theory of quantum gravity, and the concept of the event horizon may be modified. The failure point, however, does not depend on any specific physical theory. Its validity does not rely on the progress of physics; it depends on the structural fact that "a linear symbolic system cannot express a simultaneously sufficient structure."
 
-The foreshadowing of this section stops here. The full pairing of the black hole and Indra's net is reserved for S8-P06 (the Indra's net mystery gate paper), which presents, under the ⚠️ marker, a complete treatment of "why contemporary physical metaphors—black holes, the holographic universe, quantum entanglement—can help us understand Indra's net but cannot be reduced to Indra's net itself."
+The foreshadowing of this section stops here. The full pairing of the black hole and Indra's net is treated in S8-P06 (the Indra's net mystery gate paper), which presents, under the ⚠️ marker, a complete treatment of "why contemporary physical metaphors—black holes, the holographic universe, quantum entanglement—can help us understand Indra's net but cannot be reduced to Indra's net itself."
 
 ---
 
@@ -650,7 +650,7 @@ The pen of this paper stops here.
 |---|---|
 | **S7-P12 From Star to Black Hole** | Direct predecessor: S7 closes with the *she-xian* dyad—the star is the *Lotus*'s speaking-to-humans; the black hole is the *Avataṃsaka*'s self-speaking as the dharmadhātu. The word "stepped back" at the opening of section 1 here directly carries forward the *she-xian* structure of S7-P12. |
 | **S8-P02 The Position of Yogācāra in the Five-Teaching Classification** | Direct successor: section 7.3's open question is handed to P02, which takes "unobstructed wide and narrow freedom" as its mystery-gate posture and argue the container relationship between Yogācāra (beginning teaching) and the *Avataṃsaka* (round teaching). |
-| **S8-P06 No Distance to Cross** | Cross-paper foreshadowing: section 4's reading of the black hole / event horizon / failure point is a sketch; the full development of the physical metaphor is reserved for P06. |
+| **S8-P06 No Distance to Cross** | Cross-paper foreshadowing: section 4's reading of the black hole / event horizon / failure point is a sketch; the full development of the physical metaphor is given in P06. |
 | **S8-P07 Ocean-Seal Samādhi and Requesting the Buddhas to Abide in the World** | Shared thematic deepening: P07 takes "free placement of the subtle and refined" as its mystery-gate posture and carry the cultivation-theoretical depth of the ocean-seal samādhi. This paper and P07 share Fazang's thirteen-character definition in the *Wàngjìn huányuán guān* as their doctrinal anchor. |
 | **S8-P10 The Final Fascicle of the *Samantabhadra-caryā-praṇidhāna* and Dedicating All Universally: Eighty-Four Years Between Socket and Plug** | Formal structural argument: the "ten great vows = cultivation face of the ten mystery gates" original thesis declared in section 3.4 above is formally argued in the practice-gate correspondence section of P10 through doctrinal meshing, historical-causal investigation, and the reverse case. |
 | **S8-P11 Ten Vows under Ten Windows** | Meta-level review: P11 systematically reviews the structure of the ten mystery gates themselves, and the "ten mystery gates as writing posture" established in section 3.2 above is there reflexively discussed. |

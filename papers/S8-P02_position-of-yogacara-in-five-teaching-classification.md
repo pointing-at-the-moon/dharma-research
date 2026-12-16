@@ -416,7 +416,7 @@ What the practitioner needs to do is not "upgrade praising from the Initial Teac
 
 ## IV. Interdisciplinary Heuristic: The Camera Lens Analogy (⚠️)
 
-This section uses one simple analogy — the focal lengths of camera lenses — to capture the *non-staircase* character of the three-layer container. The fuller interdisciplinary unfolding (black holes, the information paradox, AdS/CFT duality) is reserved for S8-P06 (the *Gate of Indra's Net*), where the doctrinal soil is ready to receive it. The present section is strictly under 600 words and offers only an analogical hint, with no claims of theoretical equivalence.
+This section uses one simple analogy — the focal lengths of camera lenses — to capture the *non-staircase* character of the three-layer container. The fuller interdisciplinary unfolding (black holes, the information paradox, AdS/CFT duality) is given in S8-P06 (the *Gate of Indra's Net*), where the doctrinal soil is ready to receive it. The present section is strictly under 600 words and offers only an analogical hint, with no claims of theoretical equivalence.
 
 **Wide-angle lens, normal lens, macro lens.** A camera can mount three lenses of three different focal lengths to photograph the same scene.
 

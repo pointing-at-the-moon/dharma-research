@@ -544,7 +544,7 @@ The reader may object: but is this not just rhetorical multiplication? Are these
 
 #### Demonstration B: Paying Reverence and Respect to the Buddhas Contains All Ten Gates
 
-Paying reverence and respect to the buddhas is the totality among the ten vows. (The full argument for why is reserved for S8-P10 §VI; here we accept the structural fact.) We now ask: within paying reverence and respect to the buddhas, are the ten gates also contained? The answer must be yes—by the same symmetry as Demonstration A.
+Paying reverence and respect to the buddhas is the totality among the ten vows. (The full argument for why is given in S8-P10 §VI; here we accept the structural fact.) We now ask: within paying reverence and respect to the buddhas, are the ten gates also contained? The answer must be yes—by the same symmetry as Demonstration A.
 
 Concretely: paying reverence and respect to the buddhas means making prostrations and offerings to "all buddhas of past, present, and future, throughout the ten directions, exhausting the limits of empty space, of the dharma-realm." When this one act is performed in the perfect-teaching framework, the ten gates are simultaneously instantiated:
 
@@ -650,7 +650,7 @@ Per the series convention, cross-disciplinary convergence must explicitly mark t
 
 ### 4.5 Transition to S8-P06
 
-This section gives only the most simplified sketch of this structure. The complete argument—particularly the black hole information paradox, the AdS/CFT correspondence, the meaning of the holographic principle under the Indra's net reading, and the precise position of quantum computing and AI nonlocal algorithms within the S4-series adjudication of "AI as *adhipati-pratyaya*"—is reserved for S8-P06 "Vow 6 Requesting the Turning of the Dharma-Wheel × the Gate of Indra's Net Realm." **This paper only demonstrates the existence of this structure; it does not unfold its physical details.**
+This section gives only the most simplified sketch of this structure. The complete argument—particularly the black hole information paradox, the AdS/CFT correspondence, the meaning of the holographic principle under the Indra's net reading, and the precise position of quantum computing and AI nonlocal algorithms within the S4-series adjudication of "AI as *adhipati-pratyaya*"—is given in S8-P06 "Vow 6 Requesting the Turning of the Dharma-Wheel × the Gate of Indra's Net Realm." **This paper only demonstrates the existence of this structure; it does not unfold its physical details.**
 
 P11 is "the simplified version of the structural statement"; P06 is "the full version of the physics argument." When the reader reaches P06, they will not feel "I have already seen this in P11"; they will feel "so the section in P11 was the prelude, and here is the full unfolding."
 

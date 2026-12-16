@@ -648,7 +648,7 @@ One of the central theses of the S7 *Lotus* series is "gathering the three into 
 
 The two cannot be directly unified, but there is one implicit doctrinal junction: **the Lotus's "gathering the three into the one" and the *Avataṃsaka*'s "totality-and-distinction in mutual identity" share the same fundamental structure of "one-is-many, many-is-one."** The Lotus enters this structure from the teaching-vehicle face (three vehicles → one vehicle); the *Avataṃsaka* enters it from the observational face (totality ↔ distinction). S7-P02 ("The One Great Cause") has already given the Lotus-face account; the present paper gives the Huayan-face account. The relation between the two papers is parallel, not dependent—the reader may enter this shared structure from either paper.
 
-The present sub-section is only a marker; further unfolding is left to a future synthetic paper (such as S8-P12, the eight-series final closure) where the doctrinal junctions between the S8 and S7 series may be more thoroughly handled.
+The present sub-section is only a marker.
 
 ---
 

@@ -558,7 +558,7 @@ The specific contents of the ten formations-aggregate māras (the two notions of
 
 ### 6.3 Open Question for P11 — Why Is the Formations-Aggregate Māra Deeper Than the Perception-Aggregate Māra?
 
-The core question left for P11: **Why, when the māra no longer comes from outside, is the danger in fact greater? Why is the "mirror-student" harder to address than the "mirror-teacher"?**
+The core question taken up in P11: **Why, when the māra no longer comes from outside, is the danger in fact greater? Why is the "mirror-student" harder to address than the "mirror-teacher"?**
 
 A preliminary direction (P11 argues this in full): because the "mirror-teacher" has form, and that which has form is in principle detectable — provided you have canonical teachings, *vinaya*, and the contrast of authentic spiritual friends, at some moment you can notice "this person isn't right." But the "mirror-student" *is the practitioner himself* — how do you detect yourself? With what do you observe the very mind that is observing? Observer and observed are the same. This structural reflexive difficulty is the core difficulty of the ten formations-aggregate māras.
 
