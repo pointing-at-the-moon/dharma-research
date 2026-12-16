@@ -545,7 +545,7 @@ Past, present, and future are not three independent rivers of time, but three po
 >
 > "It is spoken only of the cause and effect included in form-dharmas."[^65]
 
-Direction (spatial orientation) has meaning only in the context of form-dharmas — consistent with Yogācāra's position that direction is provisionally established based on the relative positions of form-dharmas. Without form-dharmas, there are no directions; space is not an empty container preceding form.
+Direction (spatial orientation) has meaning only in the context of form-dharmas — consistent with Yogācāra's position that direction is provisionally established based on the relative positions of form-dharmas. Without form-dharmas, there are no directions; space is not an empty container preceding form-dharmas.
 
 #### 2.16 The Yogācāra-bhūmi-śāstra — Six Types of Provisional Existence
 
@@ -657,7 +657,7 @@ A daily-life analogy: you see a group of people queuing for coffee. The concept 
 
 **Acquisition** is the provisional designation for the "possession-relationship" between a sentient being and dharmas. The *Cheng weishi lun* replaces the Sarvāstivāda's substantial "acquisition" with three types of accomplishment: seed-accomplishment (having seeds in the ālaya-vijñāna), mastery-accomplishment (seeds capable of free activation), and manifest-accomplishment (the dharma currently active).[^51]
 
-All three can be explained through ālaya-vijñāna seed-theory — there is no need for an additional "acquisition" entity separate from form and mind. The essence of practice is changing the state of "acquisition" in the ālaya-vijñāna: from "acquiring" affliction (ordinary-being stage) to "acquiring" purity (noble stage) to "acquiring" uncontaminated wisdom (buddhahood). Yet ultimately, "acquisition" itself is provisionally designated — the Prajñā sūtras' "nothing to be attained" (*anupālambha*) is precisely the realization that "acquisition" has no intrinsic nature.
+The three kinds of accomplishment can all be explained through ālaya-vijñāna seed-theory — there is no need for an additional "acquisition" entity separate from form and mind. The essence of practice is changing the state of "acquisition" in the ālaya-vijñāna: from "acquiring" affliction (ordinary-being stage) to "acquiring" purity (noble stage) to "acquiring" uncontaminated wisdom (buddhahood). Yet ultimately, "acquisition" itself is provisionally designated — the Prajñā sūtras' "nothing to be attained" (*anupālambha*) is precisely the realization that "acquisition" has no intrinsic nature.
 
 **Life-faculty** is the nominal designation for "lifespan" in the triad of lifespan, warmth, and consciousness. The *Cheng weishi lun*'s assessment: "Life-faculty is merely provisionally established based on the positional differences of the root consciousness's direct seeds — it has no separate nature."[^48]
 
