@@ -58,7 +58,7 @@ Once the basic illusion of "I" is in place, manas automatically gives rise to fo
 
 The logical chain of the four is exceedingly tight: **not knowing there is no self (delusion) → taking the non-self to be self (view) → comparing high and low with self at the center (conceit) → clinging deeply to the self (love)**. One root illusion automatically unfolds into the whole structure of affliction.
 
-The *Cheng Weishi Lun* argues further that manas has **precisely these four** afflictions, no more and no fewer. Since self-view is a "wisdom," no other wisdom can exist in the same mind, so other views—extreme views, wrong views, and the rest—cannot arise. Since self-view has already "decisively assessed" the existence of self, "doubt" has nowhere to spring up. And because it is love directed at one's own self, aversion (a rejection of self) cannot arise. The four afflictions are exactly sufficient and necessary—this is a structurally complete system of self-grasping.
+The *Cheng Weishi Lun* argues further that manas has **precisely these four** afflictions, no more and no fewer. Since self-view is a "wisdom," no other wisdom can exist in the same mind, so other views—extreme view, wrong views, and the rest—cannot arise. Since self-view has already "decisively assessed" the existence of self, "doubt" has nowhere to spring up. And because it is love directed at one's own self, hatred (a rejection of self) cannot arise. The four afflictions are exactly sufficient and necessary—this is a structurally complete system of self-grasping.
 
 ### Obscured-Neutral — The Quiet Bias-Generator
 
@@ -66,7 +66,7 @@ Manas has one distinctive moral quality: **obscured-neutral** (有覆無記).
 
 "Obscured" means it veils its own mind and obstructs the holy path. "Neutral" means that it does not itself directly create wholesome or unwholesome karma. Put together: it is a background function that **does not directly create karma, yet tints all other karma-creation with the color of "for me."**
 
-This quality explains something—why manas operates so hiddenly. The craving, aversion, and delusion of the sixth consciousness are vigorous and obvious (I want this, I hate that), but the self-grasping of the seventh consciousness is utterly quiet. It does not shout, nor does it directly snatch at anything; it merely **silently paints over every cognition, every action, every stirring of thought with that one layer of color: "mine."**
+This quality explains something—why manas operates so hiddenly. The greed, hatred, and delusion of the sixth consciousness are vigorous and obvious (I want this, I hate that), but the self-grasping of the seventh consciousness is utterly quiet. It does not shout, nor does it directly snatch at anything; it merely **silently paints over every cognition, every action, every stirring of thought with that one layer of color: "mine."**
 
 As you read this very passage—the sixth consciousness is understanding it—but behind that, all along, there is a low hum: "**I** am reading, **I** understood, **I** find this convincing / I disagree." That low hum is manas. It will not stop, and it does not need your consent. It was already running before you became aware of it.
 

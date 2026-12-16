@@ -154,9 +154,9 @@ Among the five omnipresent factors, "attention" (manaskāra) presents an importa
 
 This terminological difference does not affect doctrinal consistency. *Saṃyukta Āgama* sūtra 346 unfolds an extremely important causal chain revealing how "wrong thinking" leads to cyclic existence:
 
-> "Because three dharmas are not severed, one cannot escape aging, sickness, and death: greed, hatred, and delusion. Because three more are not severed, one cannot escape greed, hatred, and delusion: personality view, attachment to precepts-and-vows, and doubt. Because three more are not severed, one cannot escape personality view, attachment to precepts-and-vows, and doubt: wrong thinking, frequenting wrong paths, and an indolent mind."[^19]
+> "Because three dharmas are not severed, one cannot escape aging, sickness, and death: greed, hatred, and delusion. Because three more are not severed, one cannot escape greed, hatred, and delusion: the view of the body, clinging to precepts and observances, and doubt. Because three more are not severed, one cannot escape the view of the body, clinging to precepts and observances, and doubt: wrong thinking, frequenting wrong paths, and an indolent mind."[^19]
 
-Wrong thinking → personality view, precepts-attachment, doubt → greed, hatred, delusion → aging, sickness, death. In reverse: right thinking → severing the three fetters → freedom from the three poisons → freedom from aging-sickness-death.
+Wrong thinking → view of the body (satkāya-dṛṣṭi), clinging to precepts and observances, doubt → greed, hatred, delusion → aging, sickness, death. In reverse: right thinking → severing the three fetters → freedom from the three poisons → freedom from aging-sickness-death.
 
 The Buddha, recounting his own awakening, placed "right thinking" at the heart of contemplating dependent origination:
 
@@ -563,7 +563,7 @@ The *Yogācārabhūmi* supplements the definition with a crucial detail:
 
 > "Whether drawn by appropriate reasoning, or by inappropriate reasoning, or by neither appropriate nor inappropriate reasoning."[^102]
 
-Wisdom pervades all three natures — appropriately drawn is wholesome wisdom, inappropriately drawn is unwholesome wisdom, and neither is neutral wisdom. This means "cleverness" does not equal "wisdom": a person can be highly skilled at analysis and reasoning (strong wisdom mental factor), but if the object is a wrong view (inappropriately drawn), that wisdom becomes a sharp instrument for creating unwholesome karma. The "sharpness" of the five sharp fetters (personality view, extreme view, wrong view, attachment to views, attachment to precepts-and-vows) is precisely the manifestation of unwholesome wisdom — discernment that is swift and sharp but misdirected.[^103]
+Wisdom pervades all three natures — appropriately drawn is wholesome wisdom, inappropriately drawn is unwholesome wisdom, and neither is neutral wisdom. This means "cleverness" does not equal "wisdom": a person can be highly skilled at analysis and reasoning (strong wisdom mental factor), but if the object is a wrong view (inappropriately drawn), that wisdom becomes a sharp instrument for creating unwholesome karma. The "sharpness" of the five sharp fetters (view of the body, extreme view, wrong view, clinging to views, clinging to precepts and observances) is precisely the manifestation of unwholesome wisdom — discernment that is swift and sharp but misdirected.[^103]
 
 Wisdom's further uniqueness: it is the only object-specific factor that associates with the seventh consciousness (manas). The *Bashi Guiju Buzhu* explicitly states: manas associates with "wisdom from the object-specifics"; the other four "do not associate because they are mutually incompatible."[^104] Manas's wisdom is its "discrimination" function when grasping the ālaya-vijñāna's subjective aspect as "self" — though this is erroneous discrimination (inappropriately drawn wisdom), psychologically it is still wisdom at work. This is why manas's self-grasping is so stubborn: it is not blind grasping but grasping accompanied by "discrimination" (albeit erroneous).
 
@@ -1006,7 +1006,7 @@ Lazarus, R. S., and S. Folkman. *Stress, Appraisal, and Coping*. New York: Sprin
 
 [^102]: 瑜伽師地論 *Yogācārabhūmi* fasc. 3: 「或由如理所引，或由不如理所引，或由非如理非不如理所引」 Wisdom pervading all three natures. T30, No. 1579.
 
-[^103]: The argument that the five sharp fetters (personality view, extreme view, wrong view, attachment to views, attachment to precepts-and-vows) have wisdom as their substance: see 成唯識論 *Cheng Weishi Lun* fasc. 6 on bad view among the root afflictions. To be detailed in S3-P09.
+[^103]: The argument that the five sharp fetters (view of the body, extreme view, wrong view, clinging to views, clinging to precepts and observances) have wisdom as their substance: see 成唯識論 *Cheng Weishi Lun* fasc. 6 on bad view among the root afflictions. To be detailed in S3-P09.
 
 [^104]: See note [61]: *Bashi guiju buzhu* fasc. 2, manas is associated only with the object-specific factor wisdom.
 

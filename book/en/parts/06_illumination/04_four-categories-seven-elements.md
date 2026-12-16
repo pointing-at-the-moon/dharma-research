@@ -12,7 +12,7 @@ You might say: that is my mind. Very well—where is your mind? Two chapters bac
 
 From the end of fascicle two through fascicle three, the Śūraṅgama Sūtra pushes this question all the way to its limit. The Buddha no longer discusses only the seeing-nature. He lays out every dharma there is—your body, your feelings, your thoughts, your eyes, the colors you see, your consciousness, even earth, water, fire, wind, and space—and within each one He points out the same single thing:
 
-> These dharmas are originally neither caused by conditions nor arising from a self-nature—they are the marvelous true suchness of the tathāgatagarbha.
+> These dharmas are originally neither caused by conditions nor arising from a self-nature—they are the marvelous suchness of the tathāgatagarbha.
 
 ### From the Seeing-Nature to All Dharmas
 
@@ -23,7 +23,7 @@ This sounds a great deal like the Heart Sūtra's "illuminated the emptiness of a
 
 These two readings do not contradict each other. One removes what is false (emptying the *parikalpita*, the universally constructed); the other points out what is true (revealing the *pariniṣpanna*, the perfectly accomplished nature). The "emptiness" the Heart Sūtra speaks of and the "suchness" the Śūraṅgama speaks of are two sides of one coin. But what the Śūraṅgama gives in this passage is not the answer of "emptiness"—it is the answer of "suchness."
 
-The Buddha employs four classification systems plus seven fundamental elements—the five aggregates, six entrances, twelve sense-fields, eighteen elements, then earth, water, fire, wind, space, seeing, and consciousness—laying every dharma out exhaustively on the table. Not for the sake of classifying. For the sake of letting you confirm, personally, within each category: **nowhere can you find an independently existing "thing," yet nowhere are you apart from the marvelous true suchness of the tathāgatagarbha.**
+The Buddha employs four classification systems plus seven fundamental elements—the five aggregates, six entrances, twelve sense-fields, eighteen elements, then earth, water, fire, wind, space, seeing, and consciousness—laying every dharma out exhaustively on the table. Not for the sake of classifying. For the sake of letting you confirm, personally, within each category: **nowhere can you find an independently existing "thing," yet nowhere are you apart from the marvelous suchness of the tathāgatagarbha.**
 
 The previous chapter led you to recognize the seeing-nature. This chapter lets you see: the seeing-nature was only the entrance—all dharmas are the same.
 
@@ -41,7 +41,7 @@ The Buddha uses five analogies to take apart the five aggregates one by one—fo
 
 **Consciousness aggregate—the *piṅgala* vase carried full of space.** Someone takes a vase, stops both its openings, fills it with "space," and carries it a thousand miles to deliver to another land. He thinks he has carried away the space from over here—but space was never short a piece because of the vase, and never gained a piece when it was poured out. The most upside-down thing about the consciousness aggregate is exactly here: you think there is a "my consciousness" doing the knowing of all things—but that "space sealed inside the vase" was never truly sealed in at all.
 
-Five analogies, five modes of delusion. The conclusion is completely identical: **originally neither caused by conditions nor arising from a self-nature.** This does not mean the five aggregates do not exist—it means their mode of existence is neither manufactured by outer conditions (not by conditions) nor sprung up independently on its own (not from a self-nature). Then what are they? Manifestations upon the marvelous true suchness of the tathāgatagarbha.
+Five analogies, five modes of delusion. The conclusion is completely identical: **originally neither caused by conditions nor arising from a self-nature.** This does not mean the five aggregates do not exist—it means their mode of existence is neither manufactured by outer conditions (not by conditions) nor sprung up independently on its own (not from a self-nature). Then what are they? Manifestations upon the marvelous suchness of the tathāgatagarbha.
 
 ### Six Entrances, Twelve Sense-Fields, Eighteen Elements—The Resolution Climbs Layer by Layer
 
@@ -103,7 +103,7 @@ Seen from outside, Earth is one complete sphere. Everything is happening on it�
 
 Now switch the perspective: you are standing on Earth's surface. You are one person caught in an earthquake. The ground heaves, life and death hang in the balance, the four elements churn beneath your feet—from where you stand, everything is in violent flux.
 
-What the four categories and seven elements do is exactly this switch of perspective. You have been standing on "Earth's surface" the whole time, looking out—the five aggregates, six entrances, twelve sense-fields, eighteen elements are everything you experience on the surface as "the ground heaving." What the Buddha wants you to see is the perspective of "looking at Earth from space": the totality of all dharmas has always been the marvelous true suchness of the tathāgatagarbha—originally pure by nature, pervading the dharma-realm. All the arising and ceasing, the coming and going you live through on the surface is, from that perspective, like weather on the Earth—intense, but it does not change Earth itself.
+What the four categories and seven elements do is exactly this switch of perspective. You have been standing on "Earth's surface" the whole time, looking out—the five aggregates, six entrances, twelve sense-fields, eighteen elements are everything you experience on the surface as "the ground heaving." What the Buddha wants you to see is the perspective of "looking at Earth from space": the totality of all dharmas has always been the marvelous suchness of the tathāgatagarbha—originally pure by nature, pervading the dharma-realm. All the arising and ceasing, the coming and going you live through on the surface is, from that perspective, like weather on the Earth—intense, but it does not change Earth itself.
 
 ⚠️ But the analogy has to be set down right here. Earth is a bounded physical object—it had a time of formation, and it will in the end be swallowed by the sun. The tathāgatagarbha has no boundary—"pervading the dharma-realm" is not one large sphere, but the absence of any division of inside and outside. An observer on Earth can leave the Earth; but within the tathāgatagarbha you cannot find an "outside" to stand in—because the very act of "standing and searching" is itself inside the tathāgatagarbha.
 

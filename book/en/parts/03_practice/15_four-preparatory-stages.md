@@ -2,7 +2,7 @@
 
 You have finished reading 3.14.
 
-Close the book. You have now walked the whole map of the hundred dharmas that this book lays out—the eight mind dharmas, the fifty-one mental factors, the eleven form dharmas, the twenty-four dharmas not associated with mind, the six unconditioned dharmas. Every one of them you have understood. You can state the proposition "all dharmas are without self," you can derive "the perfected nature is suchness," and you have passed through the twofold distinction of "the true nature of consciousness-only."
+Close the book. You have now walked the whole map of the hundred dharmas that this book lays out—the eight mind-dharmas, the fifty-one mental factors, the eleven form-dharmas, the twenty-four dharmas not associated with mind, the six unconditioned dharmas. Every one of them you have understood. You can state the proposition "all dharmas are without self," you can derive "the perfected nature is suchness," and you have passed through the twofold distinction of "the true nature of consciousness-only."
 
 Then you remember the last line of 3.14—
 
@@ -60,7 +60,7 @@ First, an overview. The four preparatory stages are **four progressively deepeni
 
 The four investigations are four aspects of the hundred dharmas:
 
-- **Investigation of name**—observing that the "name" of the hundred dharmas (the name-label) is only a linguistic convention. The name "ālaya-vijñāna" is not the actual operation of the ālaya-vijñāna; the tag "craving" is not the activity of the mental factor craving itself.
+- **Investigation of name**—observing that the "name" of the hundred dharmas (the name-label) is only a linguistic convention. The name "ālaya-vijñāna" is not the actual operation of the ālaya-vijñāna; the tag "greed" is not the activity of the mental factor greed itself.
 - **Investigation of referent**—observing that the "referent" a name points to (its object-meaning) is also a construction of consciousness. We assume the name points to an independently existing "thing," but that "thing" is itself a projection of consciousness.
 - **Investigation of the conventional designation of intrinsic nature**—observing that the "intrinsic nature" defined for each dharma is a conventional designation. "The intrinsic nature of contact is the bringing together of faculty, object, and consciousness"—this definition is a teaching convenience, not the "true face" of contact.
 - **Investigation of the conventional designation of distinctions**—observing that the "distinctions" between one dharma and another are also conventional designations. Wholesome and unwholesome, conditioned and unconditioned—these classifications are coordinates on the map, not the terrain itself.
@@ -84,7 +84,7 @@ Now we can enter the four stages themselves.
 
 **Heat**—drilling brings warmth; the fire has not yet come, but the temperature is rising. Within the "luminosity-attaining concentration" (the meditative state in which the light of wisdom is first obtained), the practitioner, for the first time, uses the four investigations to observe that name, referent, intrinsic nature, and distinctions are conventional designations—not learned from books, but **directly touched within observation**.
 
-The *Mahāyānasūtrālaṃkāra* describes this moment: "Because one sees only mental verbalization, one does not see any meaning." The practitioner begins to see: what we took to be cognition of "things themselves" has all along been cognition of "the mental verbalizing-and-discriminating about things." This insight, though not yet stable (regression is still possible), has planted the wholesome root—"heat" is precisely this state of "not yet burning but already warming."
+The *Mahāyānasūtrālaṃkāra* describes this moment: "Because one sees only mental speech, one does not see any meaning." The practitioner begins to see: what we took to be cognition of "things themselves" has all along been cognition of "the mental verbalizing-and-discriminating about things." This insight, though not yet stable (regression is still possible), has planted the wholesome root—"heat" is precisely this state of "not yet burning but already warming."
 
 **Summit**—like climbing to the peak of a mountain. The contemplative insight grows more acute and penetrating. The concentration it relies on is called "luminosity-increasing concentration"—the light of wisdom intensifies. The subtlety of the summit stage is that it is **the critical point between advance and retreat**: the insight is already strong, but it has not yet reached irreversibility. Like standing on a mountain peak, you can keep going forward into patience, or you can slip back through the interference of afflictions. Vasubandhu, glossing "summit" in his commentary on the *Mahāyānasaṃgraha*, gives three meanings—the summit can sustain bodily life (the wholesome roots can no longer be severed), the summit is the boundary of retreat (one can fall back), the summit is the boundary of advance (one can ascend). All three meanings coexist, and that is the true condition of the summit stage.
 
@@ -145,7 +145,7 @@ Back to the original question: reading and understanding ≠ realizing. How do y
 
 Having walked through this chapter, the answer is clear.
 
-The hundred dharmas are the **necessary map**—without them, you would not know what you are observing. "Affliction," "form dharmas," "mental factors," "suchness"—without the doctrine laid out across the previous thirteen chapters, these words are only linguistic labels and cannot move anything in observation. But the map must in the end be transcended—**what the four preparatory stages teach you is to see through, while holding the map in your hands, the reality that the map points toward.**
+The hundred dharmas are the **necessary map**—without them, you would not know what you are observing. "Affliction," "form-dharmas," "mental factors," "suchness"—without the doctrine laid out across the previous thirteen chapters, these words are only linguistic labels and cannot move anything in observation. But the map must in the end be transcended—**what the four preparatory stages teach you is to see through, while holding the map in your hands, the reality that the map points toward.**
 
 Heat is seeing that the marks on the map are in fact only marks (name and referent are conventional designations); summit is this seeing-through growing ever more acute; patience is affirming that "the terrain is not the map" (the emptiness of the apprehended, without regression); supreme worldly dharma is seeing that even the self "reading the map" is not an entity (the emptiness of the apprehender).
 

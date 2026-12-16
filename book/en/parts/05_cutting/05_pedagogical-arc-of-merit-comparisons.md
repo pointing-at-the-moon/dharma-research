@@ -78,7 +78,7 @@ Why would the Buddha use a tool that looks like a leaderboard but really is not?
 
 In Yogācāra there is a precise name for the answer: **wholesome aspiration.**
 
-The mental factor of *aspiration* (*chanda*) is not craving—it is a hope, a leaning of interest, toward some object. It can be directed toward the worldly five desires, or it can be directed toward wholesome dharmas. The *Yogācārabhūmi* has a line:
+The mental factor of *aspiration* (*chanda*) is not greed—it is a hope, a leaning of interest, toward some object. It can be directed toward the worldly five desires, or it can be directed toward wholesome dharmas. The *Yogācārabhūmi* has a line:
 
 > "The root of both cyclic existence and cessation—this is aspiration."
 

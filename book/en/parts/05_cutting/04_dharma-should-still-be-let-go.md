@@ -106,7 +106,7 @@ Another person hears that "the medicine has side effects" and simply refuses to 
 
 A third person: falls ill, takes the medicine, recovers, stops. He neither thanks the medicine for "saving me" (that would be making the tool sacred) nor complains that the medicine "had side effects" (that would be denying the tool's value). Medicine is medicine; when its work is done, its work is done. This is fidelity.
 
-The Buddha's teaching is the prescription. Affliction and ignorance are the illness; the Dharma is the medicine that treats it. When the illness is cured—that is, when true suchness has been seen—the medicine has fulfilled its function. To go on taking the medicine is to carry the raft as you walk. To throw the prescription away is to fling the raft into the middle of the river. To stop the medicine once you are well is the Middle Way.
+The Buddha's teaching is the prescription. Affliction and ignorance are the illness; the Dharma is the medicine that treats it. When the illness is cured—that is, when suchness has been seen—the medicine has fulfilled its function. To go on taking the medicine is to carry the raft as you walk. To throw the prescription away is to fling the raft into the middle of the river. To stop the medicine once you are well is the Middle Way.
 
 One further detail is worth noting: the person who has recovered knows this prescription. He may pass it to another patient. He no longer needs the medicine himself, but he knows there are others who still do. This is the bodhisattva's raft—the one who has crossed comes back to build rafts for others. He does not carry a raft as he walks, yet neither does he refuse to ready a raft for those still on the near shore.
 

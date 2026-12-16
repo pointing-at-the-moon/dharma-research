@@ -6,7 +6,7 @@ We have come to the end of Part V, and the Diamond Sūtra's teaching is finished
 
 But the end of the last chapter left a sharp question hanging:
 
-Part III, "Practice," spent fourteen chapters precisely assembling the *Treatise on the Hundred Dharmas*—the eight consciousnesses, the fifty-one mental factors, the eleven form dharmas, the twenty-four dissociated formations, the six unconditioned dharmas—one hundred dharma-items in all, taking apart every operating facet of the mind. That was an exceedingly precise map. By the time we reached Part V, the prajñā blade of the Diamond Sūtra had cut clean through the whole of it—all ninety-four conditioned dharmas among the hundred are like dreams and illusions.
+Part III, "Practice," spent fourteen chapters precisely assembling the *Treatise on the Hundred Dharmas*—the eight consciousnesses, the fifty-one mental factors, the eleven form-dharmas, the twenty-four non-concurrent formations, the six unconditioned dharmas—one hundred dharma-items in all, taking apart every operating facet of the mind. That was an exceedingly precise map. By the time we reached Part V, the prajñā blade of the Diamond Sūtra had cut clean through the whole of it—all ninety-four conditioned dharmas among the hundred are like dreams and illusions.
 
 So then: is the toolkit of Part III still of any use?
 
@@ -42,7 +42,7 @@ The Diamond Sūtra §17 says: "What is called all dharmas is not all dharmas, an
 
 The endpoint of the two—treatise and sūtra—is the very same sentence: all dharmas are without self. Only the way of walking differs.
 
-The hundred dharmas walk the road of "taking apart"—pulling all dharmas open, seeing each component clearly, discovering that within each component there is no "self" to be had. This is the rational road, the analytical road, the road of the mind-consciousness.
+The hundred dharmas walk the road of "taking apart"—pulling all dharmas open, seeing each component clearly, discovering that within each component there is no "self" to be had. This is the rational road, the analytical road, the road of the mental consciousness.
 
 The Diamond Sūtra walks the road of "is not"—all dharmas are not all dharmas. It does not pull the dharmas apart; it cuts directly on the dharma—this dharma is not the dharma you took it to be. This is the prajñā road, the contemplative road, the road of non-discriminative wisdom.
 
@@ -56,7 +56,7 @@ All of Part V has returned again and again to one analogy—the raft.
 
 **The hundred dharmas are the raft.**
 
-Part III spent fourteen chapters building the raft—the eight consciousnesses are the keel, the fifty-one mental factors are the planking, the form dharmas are the waterproofing, the dissociated formations are the ropes, the unconditioned dharmas point the direction of the far shore. This raft is precise, sturdy, fully functional.
+Part III spent fourteen chapters building the raft—the eight consciousnesses are the keel, the fifty-one mental factors are the planking, the form-dharmas are the waterproofing, the non-concurrent formations are the ropes, the unconditioned dharmas point the direction of the far shore. This raft is precise, sturdy, fully functional.
 
 Part V spent ten chapters teaching the river-crossing—the "is not" structure points out that the raft is not the shore; the kōan-mirror shows whether the practitioner is still clutching the raft; "all marks are false" says that what the raft looks like is not the point; "the Dharma should still be let go" says to release your grip on reaching the shore; the merit comparisons say not to count up the raft's mileage; "giving rise to mind without abiding" says not to take root on the raft; the dual-layer structure lets you see the raft's front half and back half; "the Tathāgata cannot be seen through marks" says the raft's outward appearance is not the Buddha; the six similes say the raft itself is illusory.
 

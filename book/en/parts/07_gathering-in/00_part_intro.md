@@ -2,7 +2,7 @@
 
 The demon-revealing mirror has finished its work.
 
-The previous part, the Śūraṅgama, walked all the way to the end and left behind a complete map of the terrain—fifty conjured cities along the way, a fine-grained genealogy of the five kinds of delusion, and one governing principle running through all five aggregates: *establish no ultimate position anywhere*. On that map, every place that looks like a destination is marked "not the end." The luminous signs are not it. The lightness and ease are not it. Even the clear comprehension of the dharma-body is not it. One conjured city after another is passed through.
+The previous part, the Śūraṅgama, walked all the way to the end and left behind a complete map of the terrain—fifty conjured cities along the way, a fine-grained genealogy of the five kinds of delusion, and one governing principle running through all five aggregates: *establish no ultimate position anywhere*. On that map, every place that looks like a destination is marked "not the end." The luminous signs are not it. The pliancy and ease are not it. Even the clear comprehension of the dharma-body is not it. One conjured city after another is passed through.
 
 And so a natural question rises to the surface—**if none of the way-stations is ultimate, then where is the ultimate?**
 

@@ -87,7 +87,7 @@ The most direct scriptural ground for this teaching is the *Anūnatvāpūrṇatv
 > **Those who hold the great wrong view are those who see the realm of beings as increasing, or see the realm of beings as decreasing.**
 > … The realm of beings is the dharma body; the dharma body is the realm of beings. Śāriputra, of these two dharmas the meaning is one, only the name differs.
 
-Notice that the Buddha judges this mistaken view directly as "the great wrong view"—not a minor misunderstanding, but a fundamental inversion. Why? Because "apart from the dharma-realm of tathatā, the fixed characteristic of 'beings' cannot be found." Beings and the dharma body differ in name and appearance, but in substance they are one and the same thing. So no matter how many beings attain buddhahood, the buddha-realm does not increase, and the realm of beings does not decrease.
+Notice that the Buddha judges this wrong view directly as "the great wrong view"—not a minor misunderstanding, but a fundamental inversion. Why? Because "apart from the dharma-realm of tathatā, the fixed characteristic of 'beings' cannot be found." Beings and the dharma body differ in name and appearance, but in substance they are one and the same thing. So no matter how many beings attain buddhahood, the buddha-realm does not increase, and the realm of beings does not decrease.
 
 The *Ratnagotravibhāga* makes this clear with a vivid analogy—**earthenware, silver, and gold vessels**: the self-nature-pure mind is equal and without difference in ordinary beings (earthenware), sages (silver), and Buddhas (gold). The vessels' materials differ, but the space they can hold is one and the same. Space does not increase because of the vessel's material, nor decrease because of it.
 

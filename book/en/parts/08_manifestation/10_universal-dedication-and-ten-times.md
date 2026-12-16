@@ -196,7 +196,7 @@ The dedication verse is no longer a closing gesture at the end of the morning an
 
 This chapter ends here.
 
-True suchness, original awareness, was never your merit; it is the light of the dharma realm. That you can recite this dedication verse is the present disclosure of this lamp-chain without beginning and without end. Dedication is not sending my light out; it is recognizing that this light has always belonged to the entire dharma realm.
+Suchness, original awareness, was never your merit; it is the light of the dharma realm. That you can recite this dedication verse is the present disclosure of this lamp-chain without beginning and without end. Dedication is not sending my light out; it is recognizing that this light has always belonged to the entire dharma realm.
 
 The eighty-four-year gap turns a structural proposition into doctrinal iron-clad evidence. The socket and the plug belong to two separately formed lineages, yet their specifications match perfectly—this cannot be human design; it can only be **the same perfect-teaching structure self-disclosing in two registers, the doctrinal and the cultivational.**
 

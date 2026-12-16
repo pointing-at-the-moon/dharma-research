@@ -157,7 +157,7 @@ The other direction is **dejection**: reading "the stage of an ordinary being" a
 
 Stage-position and conduct-virtue are two different dimensions. That you walk very slowly along one of them does not prevent you from arriving, in the present moment, along the other.
 
-### The Practice Gate: From Jealousy to Indifference to Rejoicing
+### The Practice Gate: From Envy to Indifference to Rejoicing
 
 With the doctrine laid down, we enter the body—or rather, we enter your first response.
 
@@ -165,13 +165,13 @@ You hear of someone doing good—a friend takes up the precepts; an elder funds 
 
 There are three typical responses, corresponding to three entirely different inner structures.
 
-**Jealousy** — **the theory of separated individuals**. You treat the other as a competitor; their merit seems to diminish your own position. This structure presupposes "merit is a finite resource—the more they have, the less I have." But the Āgamas have already broken this presupposition: the substance of merit is mind, not matter; there is no "conservation of total quantity." Jealousy's root error is that **it materializes merit**.
+**Envy** — **the theory of separated individuals**. You treat the other as a competitor; their merit seems to diminish your own position. This structure presupposes "merit is a finite resource—the more they have, the less I have." But the Āgamas have already broken this presupposition: the substance of merit is mind, not matter; there is no "conservation of total quantity." Envy's root error is that **it materializes merit**.
 
-**Indifference** — **the pluralism of unrelated atoms**. You treat the other as someone with no bearing on you; their merit has nothing to do with you. This structure does not materialize merit as jealousy does, but it cancels the host-companion structure and reads the dharma-realm as a collection of atomized individuals—each person cultivating within a closed system, none touching another. Indifference's root error is that **it cancels the dharma-realm's native host-companion structure**.
+**Indifference** — **the pluralism of unrelated atoms**. You treat the other as someone with no bearing on you; their merit has nothing to do with you. This structure does not materialize merit as envy does, but it cancels the host-companion structure and reads the dharma-realm as a collection of atomized individuals—each person cultivating within a closed system, none touching another. Indifference's root error is that **it cancels the dharma-realm's native host-companion structure**.
 
 **Rejoicing** — **the perfect teaching of host-and-companion mutual embrace**. You treat the other as a being who, within one and the same dharma-realm, is reciprocally host and companion with you; when their single thought of wholesome action arises, then because of the host-companion perfect-luminous structure, your single thought of rejoicing already, in that very moment, possesses the full virtue of theirs. This is not the training of a feeling; it is the transformation of an inner structure—**from "separated individual" into "node of a mutually-embracing host-and-companion dharma-realm."**
 
-From jealousy to indifference is easy; one need only move the other outside one's circle of concern.
+From envy to indifference is easy; one need only move the other outside one's circle of concern.
 
 From indifference to rejoicing is hard; it requires drawing the other into the deeper structure of "another self within the same dharma-realm."
 
@@ -183,9 +183,9 @@ What you can practice today is utterly simple.
 
 The next time you hear of someone doing good—a family member, a friend, a stranger in the news, some kind act online—pause for one second and ask yourself a single question:
 
-In this moment, what is my first response? Jealousy? Indifference? Or rejoicing?
+In this moment, what is my first response? Envy? Indifference? Or rejoicing?
 
-You do not need to force yourself to leap from jealousy to rejoicing. Forced joy is emotion-management, not true rejoicing. What is needed is **to see clearly the three inner structures behind the three responses**. The moment you see clearly, the structure loosens of itself.
+You do not need to force yourself to leap from envy to rejoicing. Forced joy is emotion-management, not true rejoicing. What is needed is **to see clearly the three inner structures behind the three responses**. The moment you see clearly, the structure loosens of itself.
 
 ⚠️ The mark of true rejoicing is not the high excitement of feeling, but a calm of "things being just as they ought to be." It is not that you have taken the other's merit into your account; it is that you have recognized a fact that was true of you all along, there in that dharma-realm. Rejoicing is not excitement; it is **recognition**.
 

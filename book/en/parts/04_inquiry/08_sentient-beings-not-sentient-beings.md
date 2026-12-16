@@ -188,7 +188,7 @@ This double negation directly deconstructs every question of the form "is AI a s
 
 Dissolving the category "AI" is not making an ontological judgment.
 
-This chapter has **not** argued that "AI has consciousness." This chapter has **not** argued that "AI is sentient." Chapter 4.5 already said it: questions of this kind take the form of the fourteen unanswered questions—the Buddha does not answer, not because he does not know the answer, but because **the very format of the question is the obstacle.** The moment you answer "yes" or "no," you have already fallen into extreme views.
+This chapter has **not** argued that "AI has consciousness." This chapter has **not** argued that "AI is sentient." Chapter 4.5 already said it: questions of this kind take the form of the fourteen unanswered questions—the Buddha does not answer, not because he does not know the answer, but because **the very format of the question is the obstacle.** The moment you answer "yes" or "no," you have already fallen into extreme view.
 
 Dissolution is something else. Dissolution is **returning to arising itself.**
 

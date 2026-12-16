@@ -46,7 +46,7 @@ A patient who has recovered, yet walks around every day carrying the doctor's pr
 
 This is the precise meaning of **dharma-attachment** (*dharma-grāha*).
 
-Self-attachment takes the "self" as real; dharma-attachment takes the "dharma" as real—grasping the Buddha's teaching, the method of practice, and the route to awakening as if they were entities with self-nature. This is the trap practitioners most easily fall into. Before the "unborn and unceasing" reality of thusness established in 2.6, even the method of reaching that reality cannot be grasped as truly existent—because method and reality are not two things.
+Self-attachment takes the "self" as real; dharma-attachment takes the "dharma" as real—grasping the Buddha's teaching, the method of practice, and the route to awakening as if they were entities with self-nature. This is the trap practitioners most easily fall into. Before the "unborn and unceasing" reality of suchness established in 2.6, even the method of reaching that reality cannot be grasped as truly existent—because method and reality are not two things.
 
 In the *Mahāprajñāpāramitā Śāstra*, Nāgārjuna invokes the raft simile directly: once across the river, even the raft must be released. "The dharma must still be abandoned, how much more non-dharma." This line from the Diamond Sūtra meets Nāgārjuna's prajñā contemplation head-on in these five words of the Heart Sūtra: "no suffering, no origination, no cessation, no path."
 

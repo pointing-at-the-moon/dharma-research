@@ -52,7 +52,7 @@ What is the dharma-body, after all?
 
 The *Cheng weishi lun* gives a precise definition — the dharma-body is "apart from marks, quiescent, beyond all discursive elaboration," and moreover "cannot be spoken of as form, mind, or any such thing."
 
-This carries great weight. The *Treatise on the Hundred Dharmas* divides all dharmas into five classes: form-dharmas (eleven), mind-dharmas (the eight consciousnesses), mental factors (fifty-one), factors not associated with mind (twenty-four), and unconditioned dharmas (six). The dharma-body is in none of the first four classes — not a form-dharma, not a mind-dharma, not a mental factor, not a factor not associated with mind. Is it then an unconditioned dharma? Yes, and yet not in the sense of those items among the six unconditioned dharmas taken as conceptual labels (the last of the six unconditioned is "suchness unconditioned") — it is the "truly pure dharma-realm," containing the boundless merits of the four wisdoms.
+This carries great weight. The *Treatise on the Hundred Dharmas* divides all dharmas into five classes: form-dharmas (eleven), mind-dharmas (the eight consciousnesses), mental factors (fifty-one), non-concurrent formations (twenty-four), and unconditioned dharmas (six). The dharma-body is in none of the first four classes — not a form-dharma, not a mind-dharma, not a mental factor, not a non-concurrent formations. Is it then an unconditioned dharma? Yes, and yet not in the sense of those items among the six unconditioned dharmas taken as conceptual labels (the last of the six unconditioned is "suchness unconditioned") — it is the "truly pure dharma-realm," containing the boundless merits of the four wisdoms.
 
 To put it plainly: the dharma-body is not a thing that can be seen, nor a thing that can be thought. It cannot be reached by the senses, nor grasped by concepts.
 
@@ -61,7 +61,7 @@ This does not mean the dharma-body is empty. The *Cheng weishi lun* stresses pre
 Yogācāra divides the Buddha's body into three levels —
 
 **Dharma-body**: apart from marks, quiescent, unconditioned, invisible. This is the true Tathāgata.
-**Enjoyment-body**: the pure form-body displayed once wisdom is complete — invisible to ordinary beings, visible to the bodhisattvas in the pure lands.
+**Enjoyment-body**: the subtle matter-body displayed once wisdom is complete — invisible to ordinary beings, visible to the bodhisattvas in the pure lands.
 **Transformation-body**: the various forms displayed for teaching sentient beings; the thirty-two marks belong to this class.
 
 The "Buddha" the reader meets in the various sūtras — walking, teaching, going on alms-round, entering nirvāṇa — is the transformation-body. It is the form the Buddha displays in order to meet sentient beings where they are. The dharma-body is not at this level.

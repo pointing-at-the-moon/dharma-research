@@ -20,7 +20,7 @@ Central question: once on the road, what lets you see clearly? Central scripture
 
 **Part Three · practice: walking by Yogācāra**
 
-Central question: once you have seen clearly, what lets you walk? Central scripture and treatise: the Treatise on the Hundred Dharmas, the Verses Delineating the Eight Consciousnesses, the Saṃdhinirmocana Sūtra. Central stance: precision. Fourteen chapters plus two supplementary chapters take mind-consciousness apart to its finest grain—the selflessness of all dharmas, the three schemata, the three transformations, the *ālaya-vijñāna*, *manas*, the sixth mind-consciousness, the first five consciousnesses, the fifty-one mental factors, form, the dissociated formations, the unconditioned, and the transformation of consciousness into wisdom. This is the part that most resembles a "toolbox," and it reads a little dense—but once you finish it, you will know that practice is no longer a matter of feeling your way; it has coordinates.
+Central question: once you have seen clearly, what lets you walk? Central scripture and treatise: the Treatise on the Hundred Dharmas, the Verses Delineating the Eight Consciousnesses, the Saṃdhinirmocana Sūtra. Central stance: precision. Fourteen chapters plus two supplementary chapters take mind-consciousness apart to its finest grain—the selflessness of all dharmas, the three schemata, the three transformations, the *ālaya-vijñāna*, *manas*, the sixth consciousness, the first five consciousnesses, the fifty-one mental factors, form, the non-concurrent formations, the unconditioned, and the transformation of consciousness into wisdom. This is the part that most resembles a "toolbox," and it reads a little dense—but once you finish it, you will know that practice is no longer a matter of feeling your way; it has coordinates.
 
 **Part Four · inquiry: practising in the age of AI**
 
@@ -143,12 +143,12 @@ This table is the correspondence map between the book and the 92 underlying pape
 | 3.5 | S3-P04 | Manas — The Self-Grasping You Cannot See | 2,667 |
 | 3.6 | S3-P05 | The Sixth Consciousness — The Only Mind That Can Hold Up a Mirror | 2,572 |
 | 3.7 | S3-P06 | The First Five Consciousnesses: The Immediacy of the Senses | 2,248 |
-| 3.8 | S3-P07 | The Universals and the Object-Specifics—The Smallest Engine of Mind | 2,698 |
+| 3.8 | S3-P07 | The Omnipresent Factors and the Object-Specifics—The Smallest Engine of Mind | 2,698 |
 | 3.9 | S3-P08 | Wholesome Mental Factors: The Fuel for Practice | 3,171 |
-| 3.10 | S3-P09 | The Fundamental Afflictions and the Indeterminates: The Engine of Saṃsāra | 3,172 |
-| 3.11 | S3-P10 | Subsidiary Afflictions—The Branches of Suffering | 4,375 |
+| 3.10 | S3-P09 | The Root Afflictions and the Indeterminates: The Engine of Saṃsāra | 3,172 |
+| 3.11 | S3-P10 | Secondary Afflictions—The Branches of Suffering | 4,375 |
 | 3.12 | S3-P11 | Form-Dharmas — The World Projected by Consciousness | 4,293 |
-| 3.13 | S3-P12 | Dissociated Factors: The Provisional Designation of Concepts | 5,955 |
+| 3.13 | S3-P12 | Non-Concurrent Formations: The Provisional Designation of Concepts | 5,955 |
 | 3.14 | S3-P13 | The Unconditioned Dharmas — Where the Hundred Dharmas End | 4,942 |
 | 3.15 | S3-SUP01 | The Four Preparatory Stages — From Knowing to Seeing | 4,278 |
 | 3.16 | S3-P14 | Transformation into Wisdom — Coming Home | 4,631 |

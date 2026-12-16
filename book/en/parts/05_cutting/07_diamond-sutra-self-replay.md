@@ -54,9 +54,9 @@ Word order, word choice, the object of the cut—three pieces of evidence point 
 
 Yogācāra gave these two layers of grasping their own names.
 
-**Afflictive obstruction**—the affliction stirred up by grasping at an "I." Craving, aversion, delusion; the tangle of the passions; the recoil from birth, aging, sickness, and death—all of these begin from one assumption: "there is an I." Break that assumption, and the root of affliction loosens. This is the work of the first half.
+**Afflictive obstruction**—the affliction stirred up by grasping at an "I." Greed, hatred, delusion; the tangle of the passions; the recoil from birth, aging, sickness, and death—all of these begin from one assumption: "there is an I." Break that assumption, and the root of affliction loosens. This is the work of the first half.
 
-**Cognitive obstruction**—the cognitive blindness caused by grasping at "the dharma." Practice to a certain depth and craving, aversion, and delusion grow fainter—but a subtler layer of grasping comes out: "I get it now," "look how far I've come," "this teaching is better than that one." These attachments do not breed craving or aversion, yet they screen off the direct seeing of truth. This is the work of the second half.
+**Cognitive obstruction**—the cognitive blindness caused by grasping at "the dharma." Practice to a certain depth and greed, hatred, and delusion grow fainter—but a subtler layer of grasping comes out: "I get it now," "look how far I've come," "this teaching is better than that one." These attachments do not breed greed or hatred, yet they screen off the direct seeing of truth. This is the work of the second half.
 
 The two obstructions are not side by side; they are in sequence. Without breaking afflictive obstruction, talking about cognitive obstruction is pointless—a person still tangled in their own emotions is in no position to consider subtle attachment to the dharma. But the reverse is also true: break only afflictive obstruction and not cognitive obstruction, and practice stalls at a comfortable spot that is in fact stuck—the afflictions have faded, the person even looks the part, but they cannot get past that last threshold of "I am a practitioner."
 
@@ -76,7 +76,7 @@ In the second chapter we saw that the Diamond Sūtra is a mirror.
 
 Now we can say it more precisely: the Diamond Sūtra is **two mirrors**.
 
-The first half is the first mirror. It reflects a person's grasping at outer things—how much they are clutching, what they fear to lose, what they want to prove. Standing before this mirror, a person sees their own craving, fear, and self-defense. See it clearly, and the grasping loosens.
+The first half is the first mirror. It reflects a person's grasping at outer things—how much they are clutching, what they fear to lose, what they want to prove. Standing before this mirror, a person sees their own greed, fear, and self-defense. See it clearly, and the grasping loosens.
 
 The second half is the second mirror. What it reflects is not the thing being clutched, but **the very act of clutching**. Harder still, what it reflects is **the posture of "having already let go."**
 

@@ -30,7 +30,7 @@ After studying the five aggregates, twelve bases, and eighteen elements, a sharp
 
 ## I. Introduction: Three Lists, or Three Blades?
 
-The preceding eleven papers unfolded the hundred dharmas one by one, from the general framework to the form dharmas; the S2 papers, in turn, illumined the five aggregates as empty within prajñā. The reader now holds three things: the five aggregates, the twelve bases, the eighteen elements. All three enumerate the same matter—this body-mind that is mistaken for a "self."
+The preceding eleven papers unfolded the hundred dharmas one by one, from the general framework to the form-dharmas; the S2 papers, in turn, illumined the five aggregates as empty within prajñā. The reader now holds three things: the five aggregates, the twelve bases, the eighteen elements. All three enumerate the same matter—this body-mind that is mistaken for a "self."
 
 A question therefore cannot be avoided: **if what is being counted is one and the same body-mind, why count it three times?**
 
@@ -72,7 +72,7 @@ The three schemata are not the business of Abhidharma and Āgama alone; when Pra
 
 > Therefore in emptiness there is no form, no feeling, perception, formations, or consciousness *[negating the five aggregates]*; no eye, ear, nose, tongue, body, or mind, no form, sound, smell, taste, touch, or dharma *[negating the twelve bases]*; no eye-element, up to no mind-consciousness-element *[negating the eighteen elements]*.[^5]
 
-This is a decisive stroke: prajñā negates "self" not by uttering a blanket "no-self," but by **negating along the three schemata in turn**—first the five aggregates, then the twelve bases, then the eighteen elements. Why does prajñā too proceed by the three schemata? Because the breaking of attachment must break at the lodging-place of attachment; beings grasp body-mind as real, and that grasp is distributed across the three sites of "mind, matter, knower," so prajñā too must follow the threefold sequence, negating site by site. In the Āgama the three schemata are "unfolded to show"; in prajñā they are "veiled to empty"—the directions of unfolding and veiling are opposite, yet the three points where the blade falls are exactly the same. This is the mirror image, within the gate of prajñā, of what this paper calls "responsive folding." (For a segment-by-segment exposition of the *Heart Sūtra*'s threefold negation, see the canonical-translation axis, Heart Sūtra movement six.)
+This is a decisive stroke: prajñā negates "self" not by uttering a blanket "no-self," but by **negating along the three schemata in turn**—first the five aggregates, then the twelve bases, then the eighteen elements. Why does prajñā too proceed by the three schemata? Because the breaking of attachment must break at the lodging-place of attachment; beings grasp body-mind as real, and that grasp is distributed across the three sites of "mind, matter, knower," so prajñā too must follow the threefold sequence, negating site by site. In the Āgama the three schemata are "unfolded to show"; in prajñā they are "negated to empty"—the directions of unfolding and negating are opposite, yet the three points where the blade falls are exactly the same. This is the mirror image, within the gate of prajñā, of what this paper calls "responsive folding." (For a segment-by-segment exposition of the *Heart Sūtra*'s threefold negation, see the canonical-translation axis, Heart Sūtra movement six.)
 
 ### B. The Treatise Corpus
 
@@ -223,7 +223,7 @@ What is learned is not three sets of classification to memorize, but three ways 
 | No. | Title | Taishō vol. | Number | Cited in this paper |
 |-----|-------|-------------|--------|---------------------|
 | 1 | Saṃyukta-āgama | T2 | No. 0099 | Khandha-, Saḷāyatana-, Dhātu-saṃyuktas; truth of suffering |
-| 2 | Heart Sūtra | T8 | No. 0251 | Threefold-negation passage (no form … no mind-consciousness-element) |
+| 2 | Heart Sūtra | T8 | No. 0251 | Threefold-negation passage (no form … no mental consciousness-element) |
 | 3 | Abhidharmakośa | T29 | No. 1558 | Fasc. 1, Exposition of Elements (definition verse; delusion-faculty-inclination verse) |
 | 4 | Mahāvibhāṣā | T27 | No. 1545 | Fuller exposition of establishing the three schemata |
 | 5 | Treatise on the Hundred Dharmas | T31 | No. 1614 | Opening list of the five categories |
@@ -262,7 +262,7 @@ What is learned is not three sets of classification to memorize, but three ways 
 
 [^6]: *Abhidharmakośa*, fasc. 1, Exposition of Elements, "heap, gateway-of-arising, lineage—these are the meanings of aggregate, base, and element"; the definition verse of the three schemata (aggregate = heap, base = gateway, element = lineage), Taishō vol. 29, No. 1558.
 
-[^7]: *Abhidharmakośa*, fasc. 1, Exposition of Elements, "because of the threefold difference of delusion, faculty, and inclination, the aggregates, bases, and elements are taught as three"; the matrix verse and Vasubandhu's prose exposition of the three differences (the prose specifies delusion as threefold—of the mental, of the material, or of both; faculty as sharp, middling, and dull; inclination as for the brief, the middling, and the extensive), Taishō vol. 29, No. 1558. Paramārtha's old translation (No. 1559) differs in wording, same in import.
+[^7]: *Abhidharmakośa*, fasc. 1, Exposition of Elements, "because of the threefold difference of delusion, faculty, and inclination, the aggregates, bases, and elements are taught as three"; the matrix verse and Vasubandhu's prose exposition of the three differences (the prose specifies delusion as threefold—deluded about the mental factors and grasping them all together as self, deluded only about form, or deluded about both form and mind; faculty as sharp, middling, and dull; inclination as for the brief, the middling, and the extensive), Taishō vol. 29, No. 1558. Paramārtha's old translation (No. 1559) differs in wording, same in import.
 
 [^8]: *Abhidharma-mahāvibhāṣā*, fasc. 71, the fuller exposition of the grounds for establishing the three schemata (setting forth aggregates-bases-elements as the "extensive-and-concise three" according to delusion, faculty, and inclination), Taishō vol. 27, No. 1545.
 

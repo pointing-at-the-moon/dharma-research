@@ -46,7 +46,7 @@ The sixth consciousness—it ranges across all three object-types, all three mod
 
 The seventh, manas—it takes only **hybrid objects** (half-real, half-false: the genuine seeing-part of the ālaya-vijñāna mistakenly grasped as "self"); it operates only in **non-veridical cognition** (mistaken cognition); it is obscured and neutral; it associates with eighteen mental factors. Its signature: constant deliberative self-grasping—unseen, yet everywhere.
 
-The eighth, the ālaya-vijñāna—it takes only **real objects**; it operates only in **direct perception**; it is unobscured and neutral; it associates with only the **five universals**. The most minimal of all—it does nothing actively, it only faithfully holds seeds and manifests.
+The eighth, the ālaya-vijñāna—it takes only **real objects**; it operates only in **direct perception**; it is unobscured and neutral; it associates with only the **five omnipresent factors**. The most minimal of all—it does nothing actively, it only faithfully holds seeds and manifests.
 
 The Bodhisattva Dharmapāla seals this map in a single couplet: "The five and the eight grasp neither dharma nor person; the sixth and seventh are evenly matched in both." The first five consciousnesses and the eighth consciousness grasp neither dharma-self nor person-self; the sixth and seventh are evenly matched in dharma-grasping and self-grasping alike.
 

@@ -58,7 +58,7 @@ Put this way, **phenomenally** it produces an effect very much like "the future 
 
 If dharma-nature is all-pervading and the seeds are inherently present, why can you still not receive it? Why do you still need decades, even long aeons, of practice?
 
-The Dharma answers this with "adventitious afflictions." Adventitious (*āgantuka*)—not the host, but a guest who arrives for a while. The nature of mind is originally pure; afflictions are not an intrinsic component of mind. They are adventitious dust, perfumed on layer by layer out of ignorance, attached, drifting in from outside.
+The Dharma answers this with "adventitious afflictions." Adventitious (*āgantuka*)—not the host, but a guest who arrives for a while. The nature of mind is originally pure; afflictions are not an intrinsic component of mind. They are adventitious dust, perfumed on layer by layer out of delusion, attached, drifting in from outside.
 
 It is easy to slip into a misunderstanding here: to think that "adventitious dust can be brushed away" means the afflictions are unreal and need no handling. It does not. Adventitious dust, though not the essence of mind, **really** blocks the channel—craving, aversion, delusion, self-grasping, dharma-grasping, every kind of habitual tendency: each layer is an actual impedance. Precisely because it really blocks the channel, the work of practice is real, not theater.
 

@@ -8,9 +8,9 @@ Prajñā has given you the seeing. It has not given you the walking.
 
 ---
 
-At this point a rather strange reaction tends to surface. Someone who has just finished reading the Heart Sūtra turns to the first page of Part Three—eight consciousnesses, fifty-one mental factors, eleven form-dharmas, twenty-four dissociated factors, six unconditioned dharmas—and feels, inwardly, a kind of resistance.
+At this point a rather strange reaction tends to surface. Someone who has just finished reading the Heart Sūtra turns to the first page of Part Three—eight consciousnesses, fifty-one mental factors, eleven form-dharmas, twenty-four non-concurrent formations, six unconditioned dharmas—and feels, inwardly, a kind of resistance.
 
-The reason for the resistance can be put into words: the Heart Sūtra has just said there is **no** eye, ear, nose, tongue, body, or mind; **no** form, sound, smell, taste, touch, or object; **no** realm of the eye, on through to **no** realm of mind-consciousness—so why does Part Three turn around and split the mind into eight layers, then into fifty-one mental factors, then into eleven kinds of form? Isn't this grabbing back, one by one, the very things we were just told do not exist?
+The reason for the resistance can be put into words: the Heart Sūtra has just said there is **no** eye, ear, nose, tongue, body, or mind; **no** form, sound, smell, taste, touch, or object; **no** realm of the eye, on through to **no** realm of mental consciousness—so why does Part Three turn around and split the mind into eight layers, then into fifty-one mental factors, then into eleven kinds of form? Isn't this grabbing back, one by one, the very things we were just told do not exist?
 
 This doubt must not be suppressed. It is the one thing along this seam that most deserves a careful look.
 
@@ -32,7 +32,7 @@ Apophatic and cataphatic are not two positions undercutting each other. They are
 
 If this distinction is not made clearly, two kinds of distortion show up in practice.
 
-**The first distortion: prajñā without Yogācāra.** The result is the lazy emptiness of "it's all empty anyway." Someone catches a faint sense of emptiness in meditation and assumes the whole job is done—no longer willing to look closely at whether this present moment is diligence or restlessness, trust or doubt, real compassion or self-congratulation. Everything gets swallowed by that single word "empty," and practice becomes a blur of background noise. But emptiness is not laziness—emptiness is what shows up **only after the most precise observation**. Without that precise groundwork, the "emptiness" spoken of afterward is just another form of evasion.
+**The first distortion: prajñā without Yogācāra.** The result is the lazy emptiness of "it's all empty anyway." Someone catches a faint sense of emptiness in meditation and assumes the whole job is done—no longer willing to look closely at whether this present moment is vigor or agitation, trust or doubt, real compassion or self-congratulation. Everything gets swallowed by that single word "empty," and practice becomes a blur of background noise. But emptiness is not laziness—emptiness is what shows up **only after the most precise observation**. Without that precise groundwork, the "emptiness" spoken of afterward is just another form of evasion.
 
 **The second distortion: Yogācāra without prajñā.** The result is showing off, treating the technical terms as jewelry. Someone memorizes all hundred of the hundred dharmas, has the fifty-one mental factors down cold—but treats these hundred dharmas as "a hundred things that really exist," lined up and seated inside the mind. The toolbox becomes part of the self; the terminology becomes a new identity. The precision of Yogācāra is a scalpel, not a medal on the chest; it is there to excise clinging, not to be hung up as a display of erudition.
 

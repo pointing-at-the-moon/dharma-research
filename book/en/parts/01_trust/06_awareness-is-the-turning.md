@@ -8,7 +8,7 @@ It is not that people are lazy, nor that they do not try hard enough. It is that
 
 ### Attention: The Steering Wheel of Consciousness
 
-Chapter 1.3 already introduced the five universal mental factors (*sarvatraga*)—the five basic movements of mind that arise together, all at once, and operate as one. At the time we only named them; we did not unfold them. From this chapter onward we unfold the first, and the most pivotal: attention (*manaskāra*).
+Chapter 1.3 already introduced the five omnipresent mental factors (*sarvatraga*)—the five basic movements of mind that arise together, all at once, and operate as one. At the time we only named them; we did not unfold them. From this chapter onward we unfold the first, and the most pivotal: attention (*manaskāra*).
 
 The *Cheng Weishi Lun* gives attention a definition that is exact to the point: "**Its nature is to alert the mind; its function is to direct the mind toward its object.**" Two functions, one movement.
 
@@ -16,9 +16,9 @@ The *Cheng Weishi Lun* gives attention a definition that is exact to the point: 
 
 **Directing the mind toward its object**—pulling the mind toward something. Once awake, the mind is carried somewhere. You hear a dog bark while walking, and the mind turns toward it at once—that pull is attention.
 
-The mind is a horse; attention is the rein. Whether the horse is held by the rein, and which way it is pulled, decides where the whole process goes next. Contact (meeting the object), feeling (sensing pleasant or unpleasant), perception (attaching a label), volition (stirring into action)—the other four universal factors that follow are all shaped by attention.
+The mind is a horse; attention is the rein. Whether the horse is held by the rein, and which way it is pulled, decides where the whole process goes next. Contact (meeting the object), feeling (sensing pleasant or unpleasant), perception (attaching a label), volition (stirring into action)—the other four omnipresent factors that follow are all shaped by attention.
 
-To say the key point once more: attention is the **foremost** of the five universals, the **starting point** of every movement of mind. If the starting point is crooked, everything after it is crooked; if the starting point is straight, only then is there any practice to speak of.
+To say the key point once more: attention is the **foremost** of the five omnipresent factors, the **starting point** of every movement of mind. If the starting point is crooked, everything after it is crooked; if the starting point is straight, only then is there any practice to speak of.
 
 ### Appropriate Attention, and Inappropriate Attention
 

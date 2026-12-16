@@ -94,7 +94,7 @@ At the end of the six-characteristics section in the *Treatise on the Five Teach
 
 > This is the realm of wisdom and not of eventful consciousness; by this skillful means, one encounters the One Vehicle.
 
-The six characteristics are the realm of *wisdom* (the direct illumination of *prajñā*), not the realm of *eventful consciousness* (the conceptual discrimination of the sixth, mind-consciousness). The six characteristics are not an object for the consciousness to conceptualize; they are a realm for wisdom to behold directly.
+The six characteristics are the realm of *wisdom* (the direct illumination of *prajñā*), not the realm of *eventful consciousness* (the conceptual discrimination of the sixth, mental consciousness). The six characteristics are not an object for the consciousness to conceptualize; they are a realm for wisdom to behold directly.
 
 ### The Six Meanings and the Six Characteristics—A Bridge for the Reader of This Book's Part Three
 

@@ -6,13 +6,13 @@ The key turns in the lock. The lights are still off, but the late sun slants in 
 
 By this chapter, the journey through the hundred dharmas feels exactly like that.
 
-From 3.1 to 3.13, this book has taken apart, one layer at a time, the four classes of conditioned dharmas—the transforming power of the mind dharmas, the workings of the mental factors, the projection of the form dharmas, the designation of the factors dissociated from mind. With every layer peeled away, your grip on "self" and "world" loosened a little. By the end of 3.13, the dissociated factors had no resistance left to them at all; conditioned dharmas had thinned out to their thinnest point.
+From 3.1 to 3.13, this book has taken apart, one layer at a time, the four classes of conditioned dharmas—the transforming power of the mind-dharmas, the workings of the mental factors, the projection of the form-dharmas, the designation of the non-concurrent formations. With every layer peeled away, your grip on "self" and "world" loosened a little. By the end of 3.13, the non-concurrent formations had no resistance left to them at all; conditioned dharmas had thinned out to their thinnest point.
 
 And then? Take one more step—where does it lead?
 
 The answer is not a new place. The answer is: **the very place you have been all along.**
 
-The fifth class of the hundred dharmas—the **unconditioned dharmas**, six of them—is not another stop in the sense of a journey's end. It is the true face of all dharmas, the face that shows once you have seen through the structure of the first four classes. The six unconditioned dharmas—**space, analytical cessation, non-analytical cessation, immovable cessation, cessation of perception and feeling, and suchness**—turn on a single axis: suchness. **Suchness is the real nature of consciousness itself.**
+The fifth class of the hundred dharmas—the **unconditioned dharmas**, six of them—is not another stop in the sense of a journey's end. It is the true face of all dharmas, the face that shows once you have seen through the structure of the first four classes. The six unconditioned dharmas—**space, cessation-through-discrimination, cessation-not-through-discrimination, imperturbable, cessation of perception and feeling, and suchness**—turn on a single axis: suchness. **Suchness is the real nature of consciousness itself.**
 
 The *Cheng Weishi Lun*, fascicle nine, locks this destination into a single verse:
 
@@ -39,13 +39,13 @@ The Āgamas also fixed early on the relationship between the unconditioned and t
 
 ### The Shape of the Six Unconditioned Dharmas: Five Are Side-Profiles of Suchness, One Is Suchness Itself
 
-The *Hundred Dharmas Treatise* lists the fifth class as six: space unconditioned, analytical cessation, non-analytical cessation, immovable cessation, cessation-of-perception-and-feeling unconditioned, and suchness unconditioned.
+The *Hundred Dharmas Treatise* lists the fifth class as six: space unconditioned, cessation-through-discrimination, cessation-not-through-discrimination, the imperturbable, cessation-of-perception-and-feeling unconditioned, and suchness unconditioned.
 
 These six are not six different "things."
 
-The *Cheng Weishi Lun*, fascicle eight, lays the point out with great clarity: "Space, analytical cessation, non-analytical cessation, and the rest—under which nature are they subsumed? All three may subsume them. As appearances of space and so forth produced by mind, arising in dependence on mind, they belong to the other-dependent nature; ordinary beings, falsely grasping them as truly existent, place them under the thoroughly imagined nature; **but as meanings such as 'space' provisionally established upon suchness, they belong to the perfectly accomplished nature.**"
+The *Cheng Weishi Lun*, fascicle eight, lays the point out with great clarity: "Space, cessation-through-discrimination, cessation-not-through-discrimination, and the rest—under which nature are they subsumed? All three may subsume them. As appearances of space and so forth produced by mind, arising in dependence on mind, they belong to the other-dependent nature; ordinary beings, falsely grasping them as truly existent, place them under the thoroughly imagined nature; **but as meanings such as 'space' provisionally established upon suchness, they belong to the perfectly accomplished nature.**"
 
-The key is that last clause. The first five dharmas are different meanings "provisionally established" upon suchness—space unconditioned is the provisional name for suchness "where form meets no obstruction," analytical cessation is the provisional name for suchness "where afflictions are severed," immovable cessation and cessation-of-perception-and-feeling are the provisional names for suchness "in deep absorption," non-analytical cessation is the provisional name for suchness "where conditions are absent." **Suchness is the substance; the first five dharmas are its functions.**
+The key is that last clause. The first five dharmas are different meanings "provisionally established" upon suchness—space unconditioned is the provisional name for suchness "where form meets no obstruction," cessation-through-discrimination is the provisional name for suchness "where afflictions are severed," the imperturbable and cessation-of-perception-and-feeling are the provisional names for suchness "in deep absorption," cessation-not-through-discrimination is the provisional name for suchness "where conditions are absent." **Suchness is the substance; the first five dharmas are its functions.**
 
 An image. Suchness is like white light; the first five unconditioned dharmas are the different colors that white light refracts into through different prisms. The colors are real (they exist other-dependently), but the white light is the source (the perfectly accomplished nature). The red light you see does not mean some separate light-source called "red light" exists—red light is simply how white light shows under a red prism.
 
@@ -53,52 +53,52 @@ This image answers to an important correction: ⚠️ **the six unconditioned dh
 
 With this skeleton in place, the meaning of each of the six falls easily into order.
 
-### Space, Non-Analytical Cessation, Immovable Cessation, Cessation of Perception and Feeling — Suchness Showing in Four Settings
+### Space, Cessation-not-through-Discrimination, the Imperturbable, Cessation of Perception and Feeling — Suchness Showing in Four Settings
 
 These four can be sketched briefly, because each is "suchness as it shows in some particular setting," and none of them is the final home of practice.
 
 **Space unconditioned**—the shallowest of the six. The *Pañcaskandhaka* defines it as "that which accommodates form," merely the provisional name for "where form meets no obstruction." In meditation a sense of "wide-open space" may arise in the mind—and it is very easy to mistake this for having seen suchness. But it is closer to space unconditioned: only the "accommodating state" that appears when mental activity briefly subsides; it is not suchness. **Suchness is not a feeling of openness, not the stillness of "nothing there"**—suchness is the real nature of all dharmas. It is present amid the bustle, present amid the quiet; "at all stages it ever abides in its nature," neither "more suchness" because of a meditative state nor "less suchness" because of distraction.
 
-**Non-analytical cessation**—when conditions are not complete, a dharma simply does not arise. This is not the permanent severance of afflictions (it "does not permanently destroy the latent afflictions") but the absence of the conditions for present activity. The seeds are still there; they merely have, for now, no chance to sprout.
+**Cessation-not-through-discrimination**—when conditions are not complete, a dharma simply does not arise. This is not the permanent severance of afflictions (it "does not permanently destroy the latent afflictions") but the absence of the conditions for present activity. The seeds are still there; they merely have, for now, no chance to sprout.
 
-Non-analytical cessation points to an important strategy in practice. Beyond directly countering the afflictions with wisdom (the analytical-cessation route), you can also **actively manage the conditions**, so that the circumstances for unwholesome dharmas to manifest are kept absent—ordering your practice environment, choosing good spiritual friends and a community of practice, building a steady rhythm of daily life. This is the practical counterpart to the "non-combination" discussed in 3.13.
+Cessation-not-through-discrimination points to an important strategy in practice. Beyond directly countering the afflictions with wisdom (the analytical-cessation route), you can also **actively manage the conditions**, so that the circumstances for unwholesome dharmas to manifest are kept absent—ordering your practice environment, choosing good spiritual friends and a community of practice, building a steady rhythm of daily life. This is the practical counterpart to the "non-combination" discussed in 3.13.
 
-But know this: non-analytical cessation is a stopgap, not the final word. Once the conditions reassemble, the dharma can still arise. True liberation requires analytical cessation—permanent severance at the level of the seeds.
+But know this: cessation-not-through-discrimination is a stopgap, not the final word. Once the conditions reassemble, the dharma can still arise. True liberation requires cessation-through-discrimination—permanent severance at the level of the seeds.
 
-**Immovable cessation**—from the fourth dhyāna upward, where neither pain nor pleasure arises, the quiet state in which the mind is not stirred. The Āgama's "attaining the fourth dhyāna... attaining an immovable mind" is this very state. "Immovable" carries two senses: unmoved by pain and pleasure (beyond the two extremes), and unmoved by worldly dharmas (settled in supramundane concentration). The *Laṅkāvatāra* calls the eighth-ground bodhisattva the "Immovable Ground," and the two resonate doctrinally—the bodhisattva who has attained the acceptance of the non-arising of dharmas is "immovable" not merely in the sense of meditative stillness, but in the sense of irreversibility with respect to suchness.
+**The imperturbable**—from the fourth dhyāna upward, where neither pain nor pleasure arises, the quiet state in which the mind is not stirred. The Āgama's "attaining the fourth dhyāna... attaining an immovable mind" is this very state. "Imperturbable" (immovable) carries two senses: unmoved by pain and pleasure (beyond the two extremes), and unmoved by worldly dharmas (settled in supramundane concentration). The *Laṅkāvatāra* calls the eighth-ground bodhisattva the "Immovable Ground," and the two resonate doctrinally—the bodhisattva who has attained the acceptance of the non-arising of dharmas is "immovable" not merely in the sense of meditative stillness, but in the sense of irreversibility with respect to suchness.
 
 **Cessation-of-perception-and-feeling unconditioned**—the unconditioned within the attainment of cessation. The first six consciousnesses cease, the defiled portion of the seventh consciousness ceases, and even "perception" and "feeling" come to rest. As 3.13 has already shown, this is a saintly attainment, "beyond ordinary beings."
 
 The most crucial scriptural witness for the attainment of cessation comes from the *Cheng Weishi Lun*, fascicle four: "For one who abides in the attainment of cessation, the activities of body, speech, and mind have all ceased, yet the lifespan is not extinguished, warmth has not departed, the faculties are not impaired—**consciousness does not leave the body**... Moreover, if in this state there were no consciousness at all, the person would be like rubble or tile, no longer counted among the living." In the attainment of cessation, the first six consciousnesses and the defiled portion of the seventh stop completely, but **the eighth consciousness still sustains the body**. This is why one in the attainment of cessation is still a living being, not a corpse.
 
-These two unconditioned states revealed in deep absorption share a trap to guard against: ⚠️ **neither immovable cessation nor cessation of perception and feeling is nirvāṇa.** They are temporary unconditioned states within absorption; once one emerges, the mind and consciousness stir again. Non-Buddhists and some practitioners lose their way here—taking deep absorption for liberation, equating a meditative state with the ultimate. The sequence of the Buddha's own passing into nirvāṇa makes the point: he entered, in order, from the first dhyāna up to the attainment of cessation, **then emerged from the attainment of cessation, descended back through the attainments to the first dhyāna, ascended again to the fourth dhyāna, and entered final nirvāṇa from there**—if the attainment of cessation were itself nirvāṇa, he would not have needed to leave it and enter again.
+These two unconditioned states revealed in deep absorption share a trap to guard against: ⚠️ **neither the imperturbable nor cessation of perception and feeling is nirvāṇa.** They are temporary unconditioned states within absorption; once one emerges, the mind and consciousness stir again. Non-Buddhists and some practitioners lose their way here—taking deep absorption for liberation, equating a meditative state with the ultimate. The sequence of the Buddha's own passing into nirvāṇa makes the point: he entered, in order, from the first dhyāna up to the attainment of cessation, **then emerged from the attainment of cessation, descended back through the attainments to the first dhyāna, ascended again to the fourth dhyāna, and entered final nirvāṇa from there**—if the attainment of cessation were itself nirvāṇa, he would not have needed to leave it and enter again.
 
 Each of the four has its place, but not one of them is the final home. Suchness is not inside some special state; suchness is in the real nature of every state.
 
-### Analytical Cessation — The One Most Directly Bound Up with Practice
+### Cessation-through-Discrimination — The One Most Directly Bound Up with Practice
 
-Of the six unconditioned dharmas, the one closest to practice is analytical cessation (*pratisaṃkhyā-nirodha*).
+Of the six unconditioned dharmas, the one closest to practice is cessation-through-discrimination (*pratisaṃkhyā-nirodha*).
 
-"Analytical" is the **discerning** function of prajñā-wisdom; "cessation" is the **final non-arising** of contaminated dharmas; together they mean "freedom from bondage"—liberation from the binding of the afflictions. The *Vyākhyā*'s definition wastes no words: "Analytical cessation is the cessation that is liberation, because it **permanently destroys the latent afflictions**."
+"Analytical" is the **discerning** function of prajñā-wisdom; "cessation" is the **final non-arising** of contaminated dharmas; together they mean "freedom from bondage"—liberation from the binding of the afflictions. The *Vyākhyā*'s definition wastes no words: "Cessation-through-discrimination is the cessation that is liberation, because it **permanently destroys the latent afflictions**."
 
-The key is those four words, "permanently destroys the latent afflictions." As 3.10 and 3.11 have shown, the afflictions have both present activity and seeds; press down the present activity without cutting the seeds, and the afflictions return again and again. Analytical cessation severs them thoroughly at the **level of the seeds**—severed forever, never to arise again.
+The key is those four words, "permanently destroys the latent afflictions." As 3.10 and 3.11 have shown, the afflictions have both present activity and seeds; press down the present activity without cutting the seeds, and the afflictions return again and again. Cessation-through-discrimination severs them thoroughly at the **level of the seeds**—severed forever, never to arise again.
 
-There is a very deep point here, easily read past: **analytical cessation is not a new purity that practice "creates"; it is the original purity, showing itself once the obscuration is removed.** The *Cheng Weishi Lun*, fascicle nine, puts it precisely: "Though suchness is pure in nature, its appearance is defiled; therefore, when defilement is removed, we provisionally speak of a 'new purity,' and this new purity is called the transformation of the basis."
+There is a very deep point here, easily read past: **cessation-through-discrimination is not a new purity that practice "creates"; it is the original purity, showing itself once the obscuration is removed.** The *Cheng Weishi Lun*, fascicle nine, puts it precisely: "Though suchness is pure in nature, its appearance is defiled; therefore, when defilement is removed, we provisionally speak of a 'new purity,' and this new purity is called the transformation of the basis."
 
 "Though suchness is pure in nature, its appearance is defiled"—the **nature** of suchness has always been pure; only its **appearance**, at the stage of the ordinary being, is overlaid with defilement. At the moment defilement is removed, the so-called "new purity" is spoken of only provisionally—nothing new has been added to suchness itself; the obscuration has simply been taken away, and the purity that was always there can show.
 
-The whole logic of practice is in that sentence. You are not trying to "manufacture" a nirvāṇa; you are trying to **reveal** the nirvāṇa that was always there. You are not trying to "reach" suchness; you are trying to **remove** what obscures it. This is not at all the same model as the ordinary idea of "pursuing a goal" or "becoming a better person"—that model still works by addition, still keeps putting things into the storehouse of consciousness. The direction of analytical cessation is **subtraction**, not addition.
+The whole logic of practice is in that sentence. You are not trying to "manufacture" a nirvāṇa; you are trying to **reveal** the nirvāṇa that was always there. You are not trying to "reach" suchness; you are trying to **remove** what obscures it. This is not at all the same model as the ordinary idea of "pursuing a goal" or "becoming a better person"—that model still works by addition, still keeps putting things into the storehouse of consciousness. The direction of cessation-through-discrimination is **subtraction**, not addition.
 
-How analytical cessation unfolds across the five stages of practice:
+How cessation-through-discrimination unfolds across the five stages of practice:
 
 - **The stage of accumulation and the stage of intensified effort**—hearing, reflecting, cultivating, gathering the conditions. The affliction-seeds are still there, but the seeds of right view are growing.
-- **The path of seeing**—non-discriminating wisdom first appears, and the seeds of the discriminatively arisen afflictions are severed all at once. For the first time, analytical cessation "shows itself"—one portion of it—in the practitioner's mind.
-- **The path of cultivation**—the gradual training of the ten grounds, where the seeds of the innate afflictions are severed step by step. Analytical cessation grows complete ground by ground.
-- **The ultimate stage**—the affliction-barrier and the cognitive-barrier permanently severed, analytical cessation made complete—great nirvāṇa.
+- **The path of seeing**—non-discriminating wisdom first appears, and the seeds of the discriminatively arisen afflictions are severed all at once. For the first time, cessation-through-discrimination "shows itself"—one portion of it—in the practitioner's mind.
+- **The path of cultivation**—the gradual training of the ten grounds, where the seeds of the innate afflictions are severed step by step. Cessation-through-discrimination grows complete ground by ground.
+- **The ultimate stage**—the affliction-barrier and the cognitive-barrier permanently severed, cessation-through-discrimination made complete—great nirvāṇa.
 
-With every portion of affliction severed, one more portion of analytical cessation "shows." **It is not that suchness has grown larger; it is that the obscuration has grown less.**
+With every portion of affliction severed, one more portion of cessation-through-discrimination "shows." **It is not that suchness has grown larger; it is that the obscuration has grown less.**
 
-From the Āgamas' "the permanent exhaustion of craving, of aversion, of delusion," to the *Heart Sūtra*'s "because there is nothing to attain... far removed from inverted, dreamlike thinking, ultimate nirvāṇa," to Yogācāra's analytical cessation—the same line runs unbroken: sever the afflictions with wisdom, and the liberation that was always there shows itself.
+From the Āgamas' "the permanent exhaustion of craving, of aversion, of delusion," to the *Heart Sūtra*'s "because there is nothing to attain... far removed from inverted, dreamlike thinking, ultimate nirvāṇa," to Yogācāra's cessation-through-discrimination—the same line runs unbroken: sever the afflictions with wisdom, and the liberation that was always there shows itself.
 
 ### Suchness Unconditioned — The Real Nature of Consciousness-Only
 
@@ -122,7 +122,7 @@ Those three words, "at all stages," are the key. At the stage of the ordinary be
 
 The *Saṃdhinirmocana Sūtra* fixes the point from another direction: "The ultimate-non-nature revealed by dharma-selflessness—**at all times, at all times, the dharma-nature of all dharmas abides, unconditioned.** Because it is incompatible with all defilement, at all times, at all times, the dharma-nature of all dharmas abides, and is therefore unconditioned." Suchness is not something that only begins to exist when practice begins; it abides "at all times, at all times." Defilement has never truly stained suchness; it only looks stained at the level of the ordinary being's appearance.
 
-The *Yogācārabhūmi-śāstra* compresses the point as far as it will go: "Because it is one flavor throughout all domains, the perfectly accomplished nature has no established numerical distinctions." Suchness is **one flavor** in every dharma. The suchness of form dharmas and the suchness of mind dharmas are not two; the suchness of wholesome dharmas and the suchness of unwholesome dharmas are not two. One flavor.
+The *Yogācārabhūmi-śāstra* compresses the point as far as it will go: "Because it is one flavor throughout all domains, the perfectly accomplished nature has no established numerical distinctions." Suchness is **one flavor** in every dharma. The suchness of form-dharmas and the suchness of mind-dharmas are not two; the suchness of wholesome dharmas and the suchness of unwholesome dharmas are not two. One flavor.
 
 If you can see, in any single dharma, its suchness—see that form is, in its nature, thus; that an affliction is, in its nature, thus; that this very thought, right now, is in its nature thus—then you have seen the suchness of all dharmas. Because suchness has only one flavor.
 
@@ -149,28 +149,28 @@ So the small equation reads:
 
 Three terms, one and the same thing. From the angle of "setting it apart from the false" it is called the real nature of consciousness-only; from the angle of "the third of the three natures" it is called the perfectly accomplished; from the angle of "the real nature of all dharmas, pervading everywhere" it is called suchness.
 
-This equation locks down one thing: **suchness is nowhere else.** It is the real nature of every one of the hundred dharmas. When you were reading 3.1 on the mind dharmas, the suchness of the mind dharmas was already there; when you were reading 3.12 on the form dharmas, the suchness of the form dharmas was already there; when you were reading 3.13 on the factors dissociated from mind, even those thinnest designated concepts had their suchness. It was only obscured by the thoroughly imagined, so you did not see it.
+This equation locks down one thing: **suchness is nowhere else.** It is the real nature of every one of the hundred dharmas. When you were reading 3.1 on the mind-dharmas, the suchness of the mind-dharmas was already there; when you were reading 3.12 on the form-dharmas, the suchness of the form-dharmas was already there; when you were reading 3.13 on the non-concurrent formations, even those thinnest designated concepts had their suchness. It was only obscured by the thoroughly imagined, so you did not see it.
 
 The *Saṃdhinirmocana Sūtra* gives the path to seeing suchness with great clarity: "**Upon the other-dependent characteristic, through the condition of not grasping at the thoroughly imagined characteristic, the perfectly accomplished characteristic can be known.**" Do not leave the other-dependent to look elsewhere for the perfectly accomplished. **Upon** the other-dependent, remove the thoroughly imagined, and the perfectly accomplished shows of itself. The three natures are not three worlds; they are three facets of one and the same dharma.
 
 A flower—the flower is a coming-together of conditions (other-dependent); to grasp the flower as "my flower," as "a flower that blooms forever," is the thoroughly imagined; the real nature of the flower is suchness (perfectly accomplished). An affliction—the affliction arises from conditions (other-dependent); to grasp the affliction as "a real me suffering" is the thoroughly imagined; the real nature of the affliction is likewise suchness. In every dharma, all three natures are present at once.
 
-The *Yogācārabhūmi-śāstra* points out one more deeply important observation: "**The perfectly accomplished nature … should be said to have no abiding place and no support.**" Suchness depends on no dharma. The hundred dharmas of the first four classes all have something to depend on (mental factors depend on mind, form dharmas depend on consciousness's transformation, dissociated factors depend on the relative positions of form and mind); suchness depends on nothing. It is not produced by anything; it is the real nature of all dharmas, not the product of any.
+The *Yogācārabhūmi-śāstra* points out one more deeply important observation: "**The perfectly accomplished nature … should be said to have no abiding place and no support.**" Suchness depends on no dharma. The hundred dharmas of the first four classes all have something to depend on (mental factors depend on mind, form-dharmas depend on consciousness's transformation, non-concurrent formations depend on the relative positions of form and mind); suchness depends on nothing. It is not produced by anything; it is the real nature of all dharmas, not the product of any.
 
 ### The Loop of the Hundred Dharmas' Descent Closes
 
 Now we can look back over the whole arc.
 
-> mind dharmas → mental factors → form dharmas → dissociated factors → unconditioned dharmas
+> mind-dharmas → mental factors → form-dharmas → non-concurrent formations → unconditioned dharmas
 > the transformer / the mental content / the projected material aspect / the conceptual designated aspect / the real nature of consciousness
 
-From the mind dharmas to the dissociated factors, the ontological density falls steadily all the way: the power to discern → functional correspondence → resistance → positional designation → not even designation left. With every layer peeled away, the grasping at "real existence" is loosened by one degree. By the end of 3.13, conditioned dharmas had thinned out to mere concept.
+From the mind-dharmas to the non-concurrent formations, the ontological density falls steadily all the way: the power to discern → functional correspondence → resistance → positional designation → not even designation left. With every layer peeled away, the grasping at "real existence" is loosened by one degree. By the end of 3.13, conditioned dharmas had thinned out to mere concept.
 
 Take one more step, and you are at the unconditioned dharmas—not arriving at a new place, but discovering that the real nature of **this whole journey itself** is suchness.
 
 The image of the car comes to its close in this chapter.
 
-The mind dharmas are the driver, the mental factors the driving frame of mind, the form dharmas the road and the scenery, the dissociated factors the map and the timetable—then what are the unconditioned dharmas?
+The mind-dharmas are the driver, the mental factors the driving frame of mind, the form-dharmas the road and the scenery, the non-concurrent formations the map and the timetable—then what are the unconditioned dharmas?
 
 **They are the moment you finally look up and see: the driver, the frame of mind, the road, the scenery, the map—the real nature of all of it is one and the same thing.** The journey is not a movement from this shore to the far shore; you never left home at all.
 

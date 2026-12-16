@@ -26,7 +26,7 @@ Each layer is more subtle than the last, and harder to illuminate. The first lay
 
 The six faculties (eye, ear, nose, tongue, body, mind) together with the six objects (form, sound, smell, taste, touch, mental-object) are together called the twelve sense-fields.
 
-"Sense-field" (*āyatana*) precisely means a **gate of generation**—cognition grows from here. When the eye-faculty meets a form-object, eye-consciousness grows in the very instant of that meeting; when the ear-faculty meets a sound-object, ear-consciousness grows in that moment. Faculty and object are the conditions out of which consciousness grows.
+"Sense-field" (*āyatana*) precisely means a **gate of generation**—cognition grows from here. When the eye-faculty meets a visible form, eye-consciousness grows in the very instant of that meeting; when the ear-faculty meets a sound-object, ear-consciousness grows in that moment. Faculty and object are the conditions out of which consciousness grows.
 
 Most people's default picture of the world runs roughly like this: out there is a world that exists independently (the six objects); the senses (the six faculties) open like windows to let the world in; and cognition happens inside the window. This picture sounds entirely natural, but hidden inside it are two attachments that have never once been examined—
 
@@ -41,7 +41,7 @@ What prajñā illuminates is exactly the opposite: faculty and object are **both
 
 ### The Eighteen Elements—Even "Cognizing" Itself Is a Construction
 
-Add in the six consciousnesses (eye-consciousness through mind-consciousness), and you have the eighteen elements. The deconstruction of the eighteen elements reaches the deepest layer of all.
+Add in the six consciousnesses (eye-consciousness through mental consciousness), and you have the eighteen elements. The deconstruction of the eighteen elements reaches the deepest layer of all.
 
 At the level of the twelve sense-fields, a person might just barely accept that "external objects are not entirely real." But somewhere inside, there usually remains a hidden consolation: "at least I am cognizing—**at least the act of cognizing is real.**"
 
@@ -49,7 +49,7 @@ The illumination of the eighteen elements takes away even this last consolation.
 
 Even "cognizing" itself is constructed by consciousness.
 
-What the eye "sees" is already an image processed by eye-consciousness, not the original face of the external object. What the ear "hears" is already a sound interpreted by ear-consciousness, not the sound-wave itself. And deeper still—the "self" that mind-consciousness "sees" is also constructed by consciousness, not a truly existing subject.
+What the eye "sees" is already an image processed by eye-consciousness, not the original face of the external object. What the ear "hears" is already a sound interpreted by ear-consciousness, not the sound-wave itself. And deeper still—the "self" that mental consciousness "sees" is also constructed by consciousness, not a truly existing subject.
 
 **You think you are "seeing the world"; in fact you are living inside "the world constructed by consciousness."**
 

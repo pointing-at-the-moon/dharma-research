@@ -25,11 +25,11 @@ The *Treatise on the Hundred Dharmas* provides a precise map of mental operation
 
 You have learned the hundred dharmas. Now what?
 
-The preceding eleven papers in this series have unfolded the hundred dharmas from their overarching framework down to the form dharmas. The reader now understands how the eight consciousnesses operate, how the fifty-one mental factors are configured, and how form dharmas are projections of consciousness. But knowing all this and personally verifying that "all dharmas are without self" remain separated by an enormous distance — a distance that corresponds precisely to the "Path of Intensified Practice" (prayoga-avasthā) in the Yogācāra five-stage model.
+The preceding eleven papers in this series have unfolded the hundred dharmas from their overarching framework down to the form-dharmas. The reader now understands how the eight consciousnesses operate, how the fifty-one mental factors are configured, and how form-dharmas are projections of consciousness. But knowing all this and personally verifying that "all dharmas are without self" remain separated by an enormous distance — a distance that corresponds precisely to the "Path of Intensified Practice" (prayoga-avasthā) in the Yogācāra five-stage model.
 
 The five stages of the Yogācāra path are:
 
-1. **Path of Accumulation** (sambhāra-avasthā): Developing wisdom through study and reflection; gathering merit and wisdom provisions
+1. **Path of Accumulation** (sambhāra-avasthā): Developing the wisdoms of hearing, thinking, and cultivating; gathering merit and wisdom provisions
 2. **Path of Preparation** (prayoga-avasthā): Four investigative contemplations and four realizations of actuality; progressively contemplating emptiness ← **Focus of this paper**
 3. **Path of Seeing** (prativedhāvasthā): True seeing of the path; non-discriminating wisdom arises
 4. **Path of Cultivation** (bhāvanā-avasthā): The ten grounds; repeatedly removing obstructions
@@ -63,11 +63,11 @@ This is not a polite disclaimer. The "provisions" (sambhāra) of the Path of Acc
 >
 > "Until the awareness [of the Path of Preparation] has not yet arisen, [the practitioner] seeks to abide in the nature of consciousness-only, yet cannot yet suppress or eliminate the latent tendencies of the dual grasping."
 >
-> The treatise comments: "From the arousing of the profound and firm great bodhicitta, up to the point before the arising of the awareness conducive to decisive discrimination, seeking to abide in the true ultimate nature of consciousness-only — all of this falls within the Path of Accumulation, because one is gathering various superior provisions in order to advance toward unsurpassed perfect awakening. Because one strives for liberation for the sake of sentient beings, this is also called 'aspects conducive to liberation.' The bodhisattva at this stage, relying on the four superior powers of causes, spiritual friends, mental engagement, and provisions, deeply trusts and understands the meaning of consciousness-only — yet has not yet comprehended the emptiness of the apprehended and the apprehender. Dwelling mostly outside the gate, practicing the bodhisattva path externally, and therefore unable to suppress or eliminate the latent tendencies produced by the dual grasping, or to prevent the dual grasping from manifesting."[^2]
+> The treatise comments: "From the arousing of the profound and firm great bodhicitta, up to the point before the arising of the awareness conducive to decisive discrimination, seeking to abide in the true ultimate nature of consciousness-only — all of this falls within the Path of Accumulation, because one is gathering various superior provisions in order to advance toward unsurpassed perfect awakening. Because one strives for liberation for the sake of sentient beings, this is also called 'aspects conducive to liberation.' The bodhisattva at this stage, relying on the four superior powers of causes, spiritual friends, attention, and provisions, deeply trusts and understands the meaning of consciousness-only — yet has not yet comprehended the emptiness of the apprehended and the apprehender. Dwelling mostly outside the gate, practicing the bodhisattva path externally, and therefore unable to suppress or eliminate the latent tendencies produced by the dual grasping, or to prevent the dual grasping from manifesting."[^2]
 
 [^2]: *Cheng Weishi Lun* 《成唯識論》卷九，T31, No. 1585. 「從發深固大菩提心，乃至未起順決擇識，求住唯識真勝義性，齊此皆是資糧位攝，為趣無上正等菩提，修集種種勝資糧故。為有情故，勤求解脫，由此亦名順解脫分。此位菩薩依因、善友、作意、資糧四勝力故，於唯識義雖深信解，而未能了能、所取空，多住外門修菩薩行，故於二取所引隨眠，猶未有能伏滅功力，令彼不起二取現行。」
 
-This passage is critical. "Deeply trusts and understands, yet has not yet comprehended the emptiness of apprehended and apprehender" — the bodhisattva at the Path of Accumulation has no doubt about the Yogācāra teaching, but conviction is not realization. "Dwelling mostly outside the gate, practicing the bodhisattva path externally" — still "outside the gate," accumulating the capital needed to enter through the practice of the six perfections. Kuiji, in his commentary on the *Heart Sūtra*, makes the distinction even more explicit:
+This passage is critical. "Deeply trusts and understands, yet has not yet comprehended the emptiness of apprehended and apprehender" — the bodhisattva at the Path of Accumulation has no doubt about the Yogācāra teaching, but conviction is not realization. "Dwelling mostly outside the gate, practicing the bodhisattva path externally" — still "outside the gate," accumulating the capital needed to enter through the six perfections and the myriad practices. Kuiji, in his commentary on the *Heart Sūtra*, makes the distinction even more explicit:
 
 > "As for this emptiness-nature: at the Path of Accumulation, through hearing and reflection, one mostly just trusts and understands it. Only at the Path of Preparation does one purely cultivate contemplation — though both are called 'illuminating,' because they still bear characteristic appearances, one has not yet realized the truth. Only when abiding on the ten grounds, giving rise to uncontaminated contemplation and penetrating the true principle, does one actually illuminate emptiness."[^3]
 
@@ -115,7 +115,7 @@ Warmth, like the heat generated before fire emerges from drilling, is the harbin
 
 The objects examined by the four investigative contemplations correspond exactly to four aspects of the hundred dharmas:
 
-**Contemplation of name** (nāma-paryeṣaṇā): Observing that the "names" of the hundred dharmas are merely conventional designations. The label "ālaya-vijñāna" is not the actual operation of the ālaya-vijñāna; the tag "craving" is not the mental factor of craving itself. Names are linguistic conventions, not the essence of things.
+**Contemplation of name** (nāma-paryeṣaṇā): Observing that the "names" of the hundred dharmas are merely conventional designations. The label "ālaya-vijñāna" is not the actual operation of the ālaya-vijñāna; the tag "greed" is not the mental factor of greed itself. Names are linguistic conventions, not the essence of things.
 
 **Contemplation of meaning** (vastu-paryeṣaṇā): Observing that the "meanings" (objects/referents) to which the hundred dharmas point are also constructions of mental activity. We assume that names point to independently existing "things," but those "things" are themselves projections of consciousness.
 
@@ -125,7 +125,7 @@ The objects examined by the four investigative contemplations correspond exactly
 
 The *Yogācārabhūmi* provides the canonical definition:
 
-> "What are the four kinds of investigative contemplation? First, contemplation of name; second, contemplation of thing; third, contemplation of the conventional designation of self-nature; fourth, contemplation of the conventional designation of distinction. Contemplation of name: the bodhisattvas, regarding name, see only name — this is called contemplation of name. Contemplation of thing: the bodhisattvas, regarding thing, see only thing — this is called contemplation of thing." And so on for self-nature and distinction.[^8]
+> "What are the four kinds of investigative contemplation? First, contemplation of name; second, contemplation of thing; third, contemplation of the conventional designation of self-nature; fourth, contemplation of the conventional designation of distinction. Contemplation of name: the bodhisattvas, regarding name, see only name — this is called contemplation of name. Contemplation of thing: the bodhisattvas, regarding thing, see only thing — this is called contemplation of thing. Contemplation of the conventional designation of self-nature: the bodhisattvas, regarding the conventional designation of self-nature, see only the conventional designation of self-nature — this is called contemplation of the conventional designation of self-nature. Contemplation of the conventional designation of distinction: the bodhisattvas, regarding the conventional designation of distinction, see only the conventional designation of distinction — this is called contemplation of the conventional designation of distinction."[^8]
 
 [^8]: *Yogācārabhūmi* 《瑜伽師地論》卷三十六 (Chapter on True Meaning), T30, No. 1579. 「云何名為四種尋思？一者、名尋思，二者、事尋思，三者、自性假立尋思，四者、差別假立尋思。名尋思者，謂諸菩薩於名唯見名，是名名尋思。事尋思者，謂諸菩薩於事唯見事，是名事尋思。」
 
@@ -151,13 +151,13 @@ Vasubandhu, in the *Mahāyānasaṃgraha-bhāṣya* (Paramārtha), explains "sum
 
 Patience here does not mean "endurance" but "acceptance" or "affirmation" — a definitive embracing of truth. The practitioner, relying on the "truth-conforming concentration" (anulomikī-kṣānti-samādhi), deepens from the four investigative contemplations into the four realizations of actuality (catvāri yathābhūta-parijñānāni).
 
-> "Relying on the truth-conforming concentration, one develops the lower realization of actuality, definitively confirming and maintaining the non-existence of the apprehended, and within the non-existence of the apprehender also conformingly accepting. Since there is no real object apart from the apprehending consciousness, how could there be a real consciousness apart from the apprehended object? Apprehended and apprehender are established in mutual dependence."[^11]
+> "Relying on the truth-conforming concentration, one develops the lower realization of actuality, definitively confirming and maintaining the non-existence of the apprehended, and within the non-existence of the apprehender also conformingly accepting. Since there is no real object apart from the apprehending consciousness, how could there be a real consciousness apart from the apprehended object? Apprehended and apprehender are established in mutual dependence. At the time of the sealing and conforming patiences, they are together established as 'patience'; sealing the former and conforming to the latter, the name 'sealing-and-conforming' is established; and because one patiently accepts the emptiness of object and of consciousness, it is also called 'patience.'"[^11]
 
 [^11]: *Cheng Weishi Lun* 《成唯識論》卷九，T31, No. 1585. 「依印順定，發下如實智，於無所取決定印持，無能取中亦順樂忍。既無實境離能取識，寧有實識離所取境？所取、能取相待立故。」
 
 The *Yogācārabhūmi* defines the four realizations of actuality with extraordinary precision:
 
-> "What is the realization of actuality drawn from contemplation of name? The bodhisattvas, having through contemplation of name seen that there is only name, then with regard to this name realize as it actually is: such-and-such a name is conventionally designated for such-and-such a meaning, to cause beings in the world to give rise to concepts, views, and verbal expression. If, for all form-bearing objects of conceptualization, names such as 'form' were not conventionally established, there would be no one who could give rise to conceptualization of form regarding those objects. If there were no conceptualization, there could be no superimposed grasping. If there were no grasping, there would be no verbal expression."[^12]
+> "What is the realization of actuality drawn from contemplation of name? The bodhisattvas, having through contemplation of name seen that there is only name, then with regard to this name realize as it actually is: such-and-such a name is conventionally designated for such-and-such a meaning, to cause beings in the world to give rise to concepts, views, and verbal expression. If, for all form-bearing objects of conceptualization, names such as 'form' were not conventionally established, there would be no one who could give rise to conceptualization of form regarding those objects. If there were no conceptualization, there could be no superimposed grasping. If there were no grasping, there would be no verbal expression. If one can thus know as it actually is, this is called the realization of actuality drawn from contemplation of name."[^12]
 
 [^12]: *Yogācārabhūmi* 《瑜伽師地論》卷三十六，T30, No. 1579. 「云何名尋思所引如實智？謂諸菩薩於名尋思唯有名已，即於此名如實了知……若於一切色等想事，不假建立色等名者，無有能於色等想事起色等想；若無有想，則無有能起增益執；若無有執，則無言說。」
 
@@ -178,6 +178,8 @@ The core achievement of the patience stage is the confirmation of the "emptiness
 [^13]: *Madhyāntavibhāga* 《辯中邊論》卷一，T31, No. 1600. 「依止唯識有所得故，先有於境無所得生；復依於境無所得故，後有於識無所得生。由是方便，得入所取能取無相。」
 
 The logic: first, by recognizing that "consciousness exists" one comes to know that "objects do not [independently] exist" (emptiness of the apprehended). Then from "objects do not exist" one derives that "consciousness also does not [independently] exist" (emptiness of the apprehender) — because apprehender and apprehended are established in mutual dependence. Without an object being cognized, cognition itself loses its ground for independent existence.
+
+The emptiness of the apprehended means: the practitioner has confirmed that "the object that is cognized" is not a reality independent of consciousness. Everything in the Hundred Dharmas — mind, mental factors, form-dharmas, non-concurrent formations — as "objects under observation," has no independent existence apart from consciousness.
 
 Patience is divided into three degrees. The *Cheng Weishi Lun*, fascicle 9, says: "When lower patience arises, it seals the characteristic of the emptiness of objects; as middle patience advances, regarding the apprehending consciousness, it assents with joyful acceptance that it is empty just as the object is; when upper patience arises, it seals the emptiness of the apprehender."[^14] Thus **lower patience** seals the emptiness of the apprehended; **middle patience** inclines toward the emptiness of the apprehender, accepting it without yet sealing it; **upper patience** seals the emptiness of the apprehender.
 
@@ -293,17 +295,19 @@ The preceding seven sections have detailed the doctrinal architecture, meditativ
 
 **The achievement of warmth: the first kindling of wisdom-fire, and wholesome roots that can no longer be severed.** For the first time, the practitioner directly "sees" in meditation the conventionally designated nature of verbal concepts — not knowledge acquired from books but an experience directly contacted in contemplation. The *Mahāyānasūtrālaṃkāra* describes this stage:
 
-> "At that time the bodhisattva, progressively attaining a settled mind, sees only mental verbalization — does not see any meaning."
+> "At that time the bodhisattva, progressively attaining a settled mind, sees only mental speech — does not see any meaning."
 >
-> The commentary: "This bodhisattva, first attaining settled mind and departing from mental verbalization, does not see the specific or general characteristics of any meaning — sees only mental verbalization. This seeing is the bodhisattva's warmth stage; this stage is named 'luminosity.'"[^24]
+> The commentary: "This bodhisattva, first attaining settled mind and departing from mental speech, does not see the specific or general characteristics of any meaning — sees only mental speech. This seeing is the bodhisattva's warmth stage; this stage is named 'luminosity.'"[^24]
 
 [^24]: *Mahāyānasūtrālaṃkāra* 《大乘莊嚴經論》卷七 (Chapter on Instruction), T31, No. 1604. 「爾時此菩薩，次第得定心，唯見意言故，不見一切義。」
 
-"Sees only mental verbalization, does not see any meaning" — this is a momentous cognitive shift. The practitioner begins to see: what we took to be cognition of "things themselves" has actually been cognition of "mental verbalizations about things" all along. Once this insight is obtained for the first time, although it is not yet stable, the wholesome root has been planted and will not be destroyed.
+"Sees only mental speech, does not see any meaning" — this is a momentous cognitive shift. The practitioner begins to see: what we took to be cognition of "things themselves" has actually been cognition of "mental verbalizations about things" all along. Once this insight is obtained for the first time, although it is not yet stable, the wholesome root has been planted and will not be destroyed.
 
 **The achievement of summit: dharma-luminosity increases; consciousness-only is penetrated.**
 
-> "In order to increase dharma-luminosity, firm diligence arises. Dharma-luminosity having increased, one penetrates and abides in mind-only."[^25]
+> "In order to increase dharma-luminosity, firm vigor arises. Dharma-luminosity having increased, one penetrates and abides in mind-only."
+>
+> "Commentary: Here the bodhisattva, in order to increase the dharma-luminosity, gives rise to firm vigor; abiding in this dharma-luminosity, he penetrates mind-only. This penetration is the bodhisattva's stage of the summit."[^25]
 
 [^25]: *Mahāyānasūtrālaṃkāra* 《大乘莊嚴經論》卷七，T31, No. 1604. 「為長法明故，堅固精進起，法明增長已，通達唯心住。」
 
@@ -311,7 +315,9 @@ The preceding seven sections have detailed the doctrinal architecture, meditativ
 
 **The achievement of patience: irreversibility.** This is the most decisive step among the Four Preparatory Stages. The *Mahāyānasūtrālaṃkāra* says:
 
-> "All meanings are nothing but light; because one sees only mind, one attains the cessation of the confusion of the imagined — this is abiding in patience."[^26]
+> "All meanings are nothing but light; because one sees only mind, one attains the cessation of the confusion of the imagined — this is abiding in patience."
+>
+> "Commentary: Here, when the bodhisattva sees that all objects are the light of mind, and that there is no other seeing apart from the light of mind, he then attains the cessation of the confusion of the grasped. This seeing is the bodhisattva's stage of patience."[^26]
 
 [^26]: *Mahāyānasūtrālaṃkāra* 《大乘莊嚴經論》卷七，T31, No. 1604. 「諸義悉是光，由見唯心故，得斷所執亂，是則住於忍。」
 
@@ -321,7 +327,9 @@ The preceding seven sections have detailed the doctrinal architecture, meditativ
 
 **The achievement of the supreme worldly dharma: subject and object both vanish — the instant before touching suchness.** The *Mahāyānasūtrālaṃkāra* describes:
 
-> "Though the confusion of the imagined has been severed, there still remains the grasping at the apprehender. To sever this as well, one swiftly realizes the uninterrupted samādhi."[^28]
+> "Though the confusion of the imagined has been severed, there still remains the grasping at the apprehender. To sever this as well, one swiftly realizes the uninterrupted samādhi."
+>
+> "Commentary: Here the bodhisattva, in order to sever the confusion of the grasper, further swiftly realizes the uninterrupted samādhi. Question: for what reason is this samādhi called 'uninterrupted'? Answer: because when the confusion of the grasper ceases, at that time one enters without interval; hence it receives this name. This entering without interval is the bodhisattva's stage of the supreme worldly dharma."[^28]
 
 [^28]: *Mahāyānasūtrālaṃkāra* 《大乘莊嚴經論》卷七，T31, No. 1604. 「所執亂雖斷，尚餘能執故，斷此復速證，無間三摩提。」
 
@@ -378,17 +386,17 @@ This kind of observation can be applied to every single dharma among the hundred
 
 The very ordering of the five categories in the *Treatise on the Hundred Dharmas* implicitly encodes the logic of the Path of Preparation:
 
-- **Mind dharmas** (eight consciousnesses) → Observing the apprehender: these are the "subject" side that cognizes
+- **Mind-dharmas** (eight consciousnesses) → Observing the apprehender: these are the "subject" side that cognizes
 - **Mental factor dharmas** (fifty-one mental factors) → Observing the detailed functions of the apprehender
-- **Form dharmas** (eleven forms) → Observing the apprehended: these are the "object" side being cognized
-- **Dharmas not associated with mind** (twenty-four) → Observing verbal designations: concepts like "attainment," "life faculty," "time" are paradigmatic cases of "name-designation"
+- **Form-dharmas** (eleven forms) → Observing the apprehended: these are the "object" side being cognized
+- **Dharmas not associated with mind** (twenty-four) → Observing verbal designations: concepts like "attainment," "life-faculty," "time" are paradigmatic cases of "name-designation"
 - **Unconditioned dharmas** (six) → Pointing toward the destination of observation: suchness
 
-The Four Preparatory Stages' principle of "first emptying the apprehended, then emptying the apprehender" corresponds exactly to a reverse deconstruction through the five categories, from form dharmas back to mind dharmas.
+The Four Preparatory Stages' principle of "first emptying the apprehended, then emptying the apprehender" corresponds exactly to a reverse deconstruction through the five categories, from form-dharmas back to mind-dharmas.
 
 The *Mahāyānasaṃgraha-bhāṣya* (by Asvabhāva) explicitly states that the objects of the four investigative contemplations are the name, meaning, self-nature, and distinction of the imagined nature:
 
-> "During the intensified practice, the factor-cause of skillful means that investigates and sees 'conventionally existent but in reality non-existent' is called 'investigative contemplation.' The factor-result of skillful means that is the definitive active wisdom knowing 'conventionally existent but in reality unattainable' is called 'realization of actuality.' Name here refers to 'form, feeling, and the rest' — also including name-causes, name-results, phrases, and so on. Investigating these names as being only mental verbalization in nature, only conventional and not real, not apart from mental verbalization — this is called contemplation of name."[^33]
+> "During the intensified practice, the factor-cause of skillful means that investigates and sees 'conventionally existent but in reality non-existent' is called 'investigative contemplation.' The factor-result of skillful means that is the definitive active wisdom knowing 'conventionally existent but in reality unattainable' is called 'realization of actuality.' Name here refers to 'form, feeling, and the rest' — also including name-causes, name-results, phrases, and so on. Investigating these names as being only mental speech in nature, only conventional and not real, not apart from mental speech — this is called contemplation of name."[^33]
 
 > "If name, meaning, self-nature, and distinction are all conventionally established, then one verifies that the four kinds of illusory manifestation, subsumed under the dependent nature, are without the characteristic of self-nature and distinction. 'Equally unattainable' means: one comprehends that the four aspects of the imagined nature are all unattainable."[^34]
 
@@ -409,7 +417,7 @@ The *Mahāyānasaṃgraha* describes the entire process of the Path of Preparati
 >
 > "The bodhisattva in the tranquil stage contemplates that mind is only a reflection; abandoning the characteristics of external dust, one contemplates in absorption only one's own mental images. The bodhisattva, abiding within, enters into the non-existence of the apprehended; then contemplates the emptiness of the apprehender; finally touches the non-attainment of both."[^36]
 
-> "Because the bodhisattva enters into the characteristic of mental verbalization through the apparent manifestation of meaning, one enters the imagined nature. Because one enters the meaning of consciousness-only, one enters the dependent nature. And how does one enter the consummated nature? If one abandons the idea of consciousness-only, then the mental verbalizations — the seeds of previously heard dharma — the bodhisattva having already discerned and suppressed the conceptualization of dust, because apparent manifestations of all meanings no longer have productive conditions, they cease to arise. Therefore, mental verbalizations that appear like consciousness-only also cease to arise. For this reason, the bodhisattva simply abides in the non-discrimination of all meanings and names — through non-discriminating wisdom, one realizes, attains, and abides in the dharma-realm of suchness."[^37]
+> "Because the bodhisattva enters into the characteristic of mental speech through the apparent manifestation of meaning, one enters the imagined nature. Because one enters the meaning of consciousness-only, one enters the dependent nature. And how does one enter the consummated nature? If one abandons the idea of consciousness-only, then the mental verbalizations — the seeds of previously heard dharma — the bodhisattva having already discerned and suppressed the conceptualization of dust, because apparent manifestations of all meanings no longer have productive conditions, they cease to arise. Therefore, mental verbalizations that appear like consciousness-only also cease to arise. For this reason, the bodhisattva simply abides in the non-discrimination of all meanings and names — through non-discriminating wisdom, one realizes, attains, and abides in the dharma-realm of suchness."[^37]
 
 [^36]: *Mahāyānasaṃgraha* 《攝大乘論》卷二，T31, No. 1593. 「菩薩在靜位，觀心唯是影……後觸二無得。」
 [^37]: *Mahāyānasaṃgraha* 《攝大乘論》卷二，T31, No. 1593. 「若捨唯識想已……由無分別智得證得住真如法界。」
@@ -454,7 +462,7 @@ The Four Preparatory Stages are not four separate meditation methods that can be
 
 ### ❌ Misconception 2: "Emptiness" Means Nothing Exists
 
-The "emptiness of the apprehended" and the "emptiness of the apprehender" are easily misread as nihilism — "the external world doesn't exist, the internal mind doesn't exist, everything is empty." This is the classic "pernicious emptiness" (ucchedavāda), precisely what the Middle Way Correction exists to guard against.
+The "emptiness of the apprehended" and the "emptiness of the apprehender" are easily misread as nihilism — "the external world doesn't exist, the internal mind doesn't exist, everything is empty." This is the classic "pernicious emptiness", precisely what the Middle Way Correction exists to guard against.
 
 The "emptiness" contemplated in the Four Stages is the emptying of the "imagined nature" (parikalpita-svabhāva) — emptying the reifying attachment we impose on things — not the negation of the "dependent nature" (paratantra-svabhāva) of conditionally arisen phenomena. The hundred dharmas continue to operate, mental activity continues, the world continues to appear. What is emptied is only the false belief that "these are independently existing entities."
 
@@ -528,7 +536,7 @@ The hundred dharmas are the necessary map — without it, the practitioner would
 | Śatadharmaprakāśamukha | T31, No. 1614 | Five categories of hundred dharmas; all dharmas are without self |
 | Madhyāntavibhāga | T31, No. 1600 | Fasc. 1: Method of entering signlessness (emptying apprehended then apprehender) |
 | Mahāyānasaṃgraha-bhāṣya (Paramārtha) | T31, No. 1595 | Fasc. 8: Commentary on warmth, summit, patience, supreme worldly dharma; three meanings of summit |
-| Mahāyānasūtrālaṃkāra | T31, No. 1604 | Fasc. 7: Achievements of each of the four stages |
+| Mahāyānasūtrālaṃkāra | T31, No. 1604 | Fasc. 7: Achievements of each of the four wholesome roots (luminosity → increase of dharma-luminosity → severing the confusion of the grasped → the uninterrupted samādhi) |
 | Abhidharmasamuccaya-vyākhyā | T31, No. 1606 | Fasc. 13: Supreme worldly dharma as a single instant |
 | Sandhinirmocana Sūtra | T16, No. 676 | Fasc. 2: Definition of three natures; contemplating three natures to sever defilement and realize purity |
 | Heart Sūtra Commentary | T33, No. 1710 | Fasc. 1: Overview of four absorptions, forty stages of accumulation; fasc. 2: hearing and reflection at accumulation stage |
@@ -542,11 +550,11 @@ The hundred dharmas are the necessary map — without it, the practitioner would
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S3-P01 All Dharmas Without Self | P01's "all dharmas are without self" → SUP01 shows how the Four Stages transform the hundred dharmas from academic inventory to instruments of liberation |
-| S3-P02 Three Transformations: Panorama | P02's eight-consciousness structure → SUP01's objects of the four contemplations (apprehender side: mind dharmas and mental factors) |
-| S3-P07 Omnipresent & Object-Specific Factors | P07's five universal factors (contact, attention, etc.) → SUP01 uses "contact" as the exemplary case for the four contemplations |
-| S3-P08 Wholesome Mental Factors: Fuel for Practice | P08's wholesome factors → SUP01's Path of Accumulation foundation (faith, diligence, shame, etc.) |
-| S3-P11 Form Dharmas: World Projected by Mind | P11's form dharmas → SUP01's objects of apprehended-emptiness observation (object side) |
-| S3-P12 Dissociated Formations: Conceptual Constructs | P12's "conventional designation" → SUP01's core objects for contemplation of name (paradigmatic name-designations) |
+| S3-P02 Three Transformations: Panorama | P02's eight-consciousness structure → SUP01's objects of the four contemplations (apprehender side: mind-dharmas and mental factors) |
+| S3-P07 Omnipresent & Object-Specific Factors | P07's five omnipresent factors (contact, attention, etc.) → SUP01 uses "contact" as the exemplary case for the four contemplations |
+| S3-P08 Wholesome Mental Factors: Fuel for Practice | P08's wholesome factors → SUP01's Path of Accumulation foundation (faith, vigor, shame, etc.) |
+| S3-P11 Form-Dharmas: World Projected by Mind | P11's form-dharmas → SUP01's objects of apprehended-emptiness observation (object side) |
+| S3-P12 Non-Concurrent Formations: Conceptual Constructs | P12's "conventional designation" → SUP01's core objects for contemplation of name (paradigmatic name-designations) |
 | S3-P13 Unconditioned Dharmas: The Destination | P13's suchness → SUP01's goal of the Path of Seeing (direct realization of the consummated nature) |
 | S3-P14 Transformation into Wisdom: Coming Home | P14's five stages → SUP01 fully elaborates the four wholesome roots of the preparatory stage |
 | S1-P09 Preparing the Vessel | S1-P09's vessel preparation → SUP01's three-layer foundation of accumulation (study, discipline, bodhicitta) |

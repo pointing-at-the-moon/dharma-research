@@ -4,7 +4,7 @@ Part One asked you: "Who is driving?" Part Two let you see it: the five aggregat
 
 ### A Little Treatise of Five Hundred and Forty-Two Characters
 
-Vasubandhu's *Śatadharmaprakāśamukha-śāstra*—the Treatise on the Doors Illuminated by a Hundred Dharmas—runs, in its main body, to only five hundred and forty-two Chinese characters. It opens with two questions: "What are all dharmas? What is meant by being without self?" The first question unfolds into the classification of the five categories of the hundred dharmas—consciousnesses, mental factors, form, dissociated formations, unconditioned dharmas. The second question is answered at the close, drawn together by the "twofold selflessness"—the selflessness of person (*pudgala-nairātmya*) and the selflessness of dharmas (*dharma-nairātmya*).
+Vasubandhu's *Śatadharmaprakāśamukha-śāstra*—the Treatise on the Doors Illuminated by a Hundred Dharmas—runs, in its main body, to only five hundred and forty-two Chinese characters. It opens with two questions: "What are all dharmas? What is meant by being without self?" The first question unfolds into the classification of the five categories of the hundred dharmas—consciousnesses, mental factors, form, non-concurrent formations, unconditioned dharmas. The second question is answered at the close, drawn together by the "twofold selflessness"—the selflessness of person (*pudgala-nairātmya*) and the selflessness of dharmas (*dharma-nairātmya*).
 
 It begins with "all dharmas are without self" and ends with "the twofold selflessness." Five hundred and forty-two characters, a precise closed loop.
 
@@ -20,7 +20,7 @@ The hundred dharmas inherit exactly this Middle Way spirit. They do not proclaim
 
 ### The Arrangement of the Five Categories Is Itself the Path of Practice
 
-After listing the five categories, the treatise explains the logic of their order in a single line: "Because [consciousnesses] are supreme among all; because [mental factors] are associated with them; because [form] is the shadow projected by the first two; because [dissociated formations] are positional distinctions of the first three; because [unconditioned dharmas] are what the first four reveal. Such is the sequence."
+After listing the five categories, the treatise explains the logic of their order in a single line: "Because [consciousnesses] are supreme among all; because [mental factors] are associated with them; because [form] is the shadow projected by the first two; because [non-concurrent formations] are positional distinctions of the first three; because [unconditioned dharmas] are what the first four reveal. Such is the sequence."
 
 This is not only a classificatory note. The "sequence" is itself a road that runs from consciousness to suchness:
 
@@ -30,7 +30,7 @@ This is not only a classificatory note. The "sequence" is itself a road that run
 
 **Form—shadow projected by the first two.** The world you see is not an independently existing objective reality, but the "projected image" of mind and mental factors. This step breaks the dualism of "mind inside, world outside."
 
-**Dissociated formations—positional distinctions of the first three.** Time, space, quantity, gain and loss, arising and ceasing—these concepts you take to exist objectively are in fact provisional designations of the activity of consciousness. This step breaks the sense that concepts are real things.
+**Non-concurrent formations—positional distinctions of the first three.** Time, space, quantity, gain and loss, arising and ceasing—these concepts you take to exist objectively are in fact provisional designations of the activity of consciousness. This step breaks the sense that concepts are real things.
 
 **Unconditioned—what the first four reveal.** The first four categories are all conditioned (made through causes and conditions). The fifth category is unconditioned (not made). What the first four "reveal" is precisely suchness. After working analytically through all the conditioned dharmas, what the practitioner arrives at is not a new discovery but this: suchness has been here all along.
 
@@ -42,7 +42,7 @@ The first of the five categories, the consciousnesses, comprises the eight consc
 
 The *Cheng Weishi Lun* cites the *Triṃśikā* (Thirty Verses): "They depend on transformations of consciousness. These transformations are of three kinds only: called maturation, deliberation, and the discernment of objects."
 
-The first transformation is the ālaya-consciousness (the deep storehouse of mind), the fundamental storehouse of all seeds, which "turns ceaselessly like a torrent"—uninterrupted, yet changing in every instant. The second transformation is the manas-consciousness, the automatic mechanism that ceaselessly grasps the ālaya-consciousness as "self," the engine of self-grasping running twenty-four hours a day. The third transformation is the first six consciousnesses, the six cognitive functions you can directly observe.
+The first transformation is the ālaya-consciousness (the deep storehouse of mind), the fundamental storehouse of all seeds, which "turns ceaselessly like a torrent"—uninterrupted, yet changing in every instant. The second transformation is the manas, the automatic mechanism that ceaselessly grasps the ālaya-consciousness as "self," the engine of self-grasping running twenty-four hours a day. The third transformation is the first six consciousnesses, the six cognitive functions you can directly observe.
 
 The interaction of the three transformations forms a cycle: the ālaya-consciousness holds the seeds; the seeds meet conditions and manifest as the activity of the first seven consciousnesses; the activity of the first seven consciousnesses then perfumes the ālaya-consciousness back into new seeds. This cycle of "seed → manifestation → perfuming → seed" is the basic operating mechanism of life. Chapter 3.3 will unfold this structure in full.
 
@@ -66,7 +66,7 @@ The definition of the transformation of the basis is breathtakingly precise: the
 
 The transformation of the basis is not the building of a new mind, nor the destruction of the old consciousness. It is, on the very same mind, a change in your relationship with that mind. The hundred dharmas are still those same hundred dharmas, but you no longer take them to be "mine," "fixed," or "inherently real."
 
-Two misunderstandings arise easily here. First, supposing that memorizing a hundred terms amounts to "having learned Yogācāra." The hundred dharmas are a tool, not an exam—a hundred terms are only the entry point, just as memorizing the name of every muscle does not make you able to diagnose patients. The value of the hundred dharmas lies in awareness: the moment in daily life when you recognize "ah, this is restlessness," "this is conceit at work," that is when the hundred dharmas begin to function. The terms are the finger; awareness is the moon. And the entire toolkit so carefully assembled across Part Three will, by the time of the Diamond Sūtra in Part Five, be identified as "a provisional designation on the dependent nature"—the toolkit is still there, but your relationship to it will have changed completely. There is no need to rush to put it down now. First cross the river; then set down the raft.
+Two misunderstandings arise easily here. First, supposing that memorizing a hundred terms amounts to "having learned Yogācāra." The hundred dharmas are a tool, not an exam—a hundred terms are only the entry point, just as memorizing the name of every muscle does not make you able to diagnose patients. The value of the hundred dharmas lies in awareness: the moment in daily life when you recognize "ah, this is agitation," "this is conceit at work," that is when the hundred dharmas begin to function. The terms are the finger; awareness is the moon. And the entire toolkit so carefully assembled across Part Three will, by the time of the Diamond Sūtra in Part Five, be identified as "a provisional designation on the dependent nature"—the toolkit is still there, but your relationship to it will have changed completely. There is no need to rush to put it down now. First cross the river; then set down the raft.
 
 Second, supposing that "all dharmas are consciousness-only" means that mind can alter matter, that thinking makes it so. The "only" in consciousness-only is an epistemological position: all experience is inseparable from the participation of consciousness; you have never contacted anything "outside of consciousness." It does not deny the causal role of external conditions, nor does it claim that mind can manipulate matter at will. What consciousness-only breaks is the attachment to "an independent reality existing outside the mind"; it does not set up the new attachment that "mind can create everything."
 
@@ -74,4 +74,4 @@ Second, supposing that "all dharmas are consciousness-only" means that mind can 
 
 The map is spread open. But before we take apart these hundred parts, there is an earlier question to ask first—this hundred-dharma map is itself an enlargement of an older map the Buddha drew before it; and for one and the same body-mind, he drew more than that one. Why? Chapter 3.2, "The Three Schemata," answers this first.
 
-Only then do we take apart the first region in earnest—the dynamic panorama of the eight consciousnesses. How do the three transformations work together? How does the ālaya-consciousness hold the seeds, how does the manas-consciousness grasp at "self," how do the first six consciousnesses produce karma? Chapter 3.3 unfolds this three-layered structure in full.
+Only then do we take apart the first region in earnest—the dynamic panorama of the eight consciousnesses. How do the three transformations work together? How does the ālaya-consciousness hold the seeds, how does the manas grasp at "self," how do the first six consciousnesses produce karma? Chapter 3.3 unfolds this three-layered structure in full.
