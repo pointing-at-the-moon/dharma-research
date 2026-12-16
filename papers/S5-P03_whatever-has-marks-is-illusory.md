@@ -391,7 +391,7 @@ Each of the five aggregates (form, feeling, perception, formations, consciousnes
 
 This does not negate dependent arising (that is a core Buddhist teaching); it indicates that if you treat "conditions" as a graspable "ultimate explanation," then "conditions" has become another parikalpita. You have been liberated from clinging to "self-nature existence" only to cling to "conditional existence" — this is a deeper form of dharma-grasping. The Śūraṅgama's "fundamentally neither caused nor uncaused" cuts one layer further: even conditionality cannot be reified.
 
-However, this paper's primary framework operates within the Yogācāra three natures, with paratantra/parikalpita analysis at its core. The Śūraṅgama's "neither caused nor uncaused" as a deeper pointer is reserved for the S6 Śūraṅgama series. It is introduced here only to mark the boundary — this paper's analysis extends to paratantra; the Śūraṅgama's analysis transcends even the paratantra/causation framework itself.
+However, this paper's primary framework operates within the Yogācāra three natures, with paratantra/parikalpita analysis at its core. The Śūraṅgama's "neither caused nor uncaused" as a deeper pointer is treated in the S6 Śūraṅgama series. It is introduced here only to mark the boundary — this paper's analysis extends to paratantra; the Śūraṅgama's analysis transcends even the paratantra/causation framework itself.
 
 ### 5.4 ❌ The Five Progressive Cuts Are Not a Practice KPI
 

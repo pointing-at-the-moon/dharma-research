@@ -347,7 +347,7 @@ The side effect of declaration two: reader-expectation management. When the read
 
 Every paper must contain, in section 3 or section 5, an explicit "language stops here" passage. This is not rhetorical humility; it is structural honesty. The reader needs to see where we lay down the pen, why we lay it down, and what to rely on after crossing that line.
 
-This paper, P01, sets the following passage as the methodological anchor for the entire series; later papers will return to it repeatedly:
+This paper, P01, sets the following passage as the methodological anchor for the entire series; later papers return to it repeatedly:
 
 > Every paper in this series will stop somewhere. The place where it stops is not an oversight; it is a gesture of reverence. A three-dimensional pen cannot draw a ten-dimensional object. The most one can do is mark precisely the position where the pen is laid down, so that the reader knows: beyond this line, you must rely on your own dharma-eye.
 

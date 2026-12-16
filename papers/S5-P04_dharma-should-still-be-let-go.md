@@ -454,7 +454,7 @@ Fifth, §6's position in the Diamond Sūtra's dual-layer structure (P07's framew
 
 ### 6.2 Open Questions
 
-The "right use of paratantra" principle revealed by the raft analogy will be further developed in subsequent papers:
+The "right use of paratantra" principle revealed by the raft analogy is further developed in subsequent papers:
 
 Giving as a specific instance of the raft — in the Diamond Sūtra's merit comparisons, giving of seven treasures is a wholesome act within paratantra, while clinging to the merit of giving is carrying the raft while walking. The first half's merit comparisons use external measures (seven treasures); the second half uses internal measures (receiving, holding, reciting). The question of merit's distinct pedagogical functions across the two halves is analyzed in S5-P05.
 
