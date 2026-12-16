@@ -49,8 +49,8 @@ Take the thirty-seven factors apart, and the structure is perfectly clear:
 | 1 | **Four foundations of mindfulness** | Body, feelings, mind, phenomena | Observe |
 | 2 | **Four right efforts** | Abandon evil already arisen / prevent evil not yet arisen / generate good not yet arisen / strengthen good already present | Act |
 | 3 | **Four bases of spiritual power** | Desire, effort, mind, investigation | Stabilize |
-| 4 | **Five faculties** | Trust, effort, mindfulness, concentration, wisdom | Root |
-| 5 | **Five powers** | Trust, effort, mindfulness, concentration, wisdom (same names, but now matured into force) | Strengthen |
+| 4 | **Five faculties** | Faith, effort, mindfulness, concentration, wisdom | Root |
+| 5 | **Five powers** | Faith, effort, mindfulness, concentration, wisdom (same names, but now matured into force) | Strengthen |
 | 6 | **Seven factors of awakening** | Mindfulness, investigation of phenomena, effort, joy, tranquility, concentration, equanimity | Awaken |
 | 7 | **Noble eightfold path** | Right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration | Integrate |
 
