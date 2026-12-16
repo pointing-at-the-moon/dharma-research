@@ -976,7 +976,7 @@ Lusthaus, Dan. *Buddhist Phenomenology: A Philosophical Investigation of Yogāc�
 
 [^36]: *Pañcaskandhaka*, definitions of the four unconditioned dharmas. *Taishō* vol. 31, No. 1612.
 
-[^37]: *Abhidharma-samuccaya-vyākhyā*, fasc. 2. Eight unconditioned dharmas. *Taishō* vol. 31, No. 1606.
+[^37]: *Abhidharma-samuccaya*, fasc. 1. Eight unconditioned dharmas. *Taishō* vol. 31, No. 1605.
 
 [^38]: *Abhidharma-samuccaya-vyākhyā*, fasc. 2: 「如是建立八無為中，當知所依差別故。分析真如假立三種，不由自性故」 Three types of suchness are provisionally established by differences of basis, not by intrinsic nature. *Taishō* vol. 31, No. 1606.
 
