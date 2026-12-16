@@ -36,7 +36,7 @@ This passage reveals something important: manas's "discerning deliberation" is n
 
 The phrase "perpetually and discerningly deliberating" must be taken apart one word at a time.
 
-**Perpetually**—never interrupted. The first five consciousnesses are intermittent (you fall asleep, and eye-consciousness ceases); the sixth, mind-consciousness, is also intermittent (in a faint, in deep dreamless sleep, it can pause); only the seventh consciousness is **never interrupted**. The *Verses on the Eight Consciousnesses* make this clear in four lines: some consciousnesses are perpetual but not discerning, others are discerning but not always operating—only manas is **both perpetual and discerning**, always present and always precise.
+**Perpetually**—never interrupted. The first five consciousnesses are intermittent (you fall asleep, and eye-consciousness ceases); the sixth, mental consciousness, is also intermittent (in a faint, in deep dreamless sleep, it can pause); only the seventh consciousness is **never interrupted**. The *Verses on the Eight Consciousnesses* make this clear in four lines: some consciousnesses are perpetual but not discerning, others are discerning but not always operating—only manas is **both perpetual and discerning**, always present and always precise.
 
 **Discerningly**—not a vague feeling but a precise lock. Manas perpetually and precisely locks onto the subjective aspect of the eighth consciousness, the ālaya-vijñāna, and identifies it as "self." This locking has been going on since the first time you opened your eyes, and it has never once stopped.
 
@@ -189,7 +189,7 @@ But here an honest correction must be made at once.
 
 Equality wisdom is **not something you can accomplish just by reading this chapter**. The *Cheng Weishi Lun*, Fascicle 10, says it clearly: equality wisdom first arises only "at the initial manifestation of the bodhisattva's path of seeing." The *Verses on the Eight Consciousnesses* are more specific: "The sixth and seventh consciousnesses transform in the causal stage; the first five and the eighth perfect in the fruition stage"—the transformation of the sixth and seventh consciousnesses happens during the causal process of cultivation, while the first five and the eighth reach perfection only at the stage of fruition. The commentary points to the key mechanism: "The seventh consciousness has no power to sever afflictions on its own; its grasping depends entirely on the sixth consciousness."
 
-**Manas cannot liberate itself.** Its transformation depends entirely on the awareness-power of the sixth consciousness, mind-consciousness.
+**Manas cannot liberate itself.** Its transformation depends entirely on the awareness-power of the sixth consciousness, mental consciousness.
 
 This means that counteracting projection is a **long process of cultivation**, not a matter of intellectual understanding.
 

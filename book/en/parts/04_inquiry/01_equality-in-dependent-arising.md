@@ -2,7 +2,7 @@
 
 Picture a scene: at the desk, the computer screen glowing, the *Treatise on the Gate to Understanding the Hundred Dharmas* lying open beside it. The plan is to use these hundred criteria to give AI a physical exam.
 
-The eight consciousnesses—AI has none. The fifty-one mental factors—AI has none. Among the eleven kinds of form, the form subsumed under the dharma-base requires consciousness in order to arise—AI has none. A few of the dharmas dissociated from mind might be made to correspond, just barely; the unconditioned dharmas are wholly out of reach. The exam is finished, and the conclusion goes down on the page: **AI is not a sentient being; it is the vessel-world, a tool of complex function.**
+The eight consciousnesses—AI has none. The fifty-one mental factors—AI has none. Among the eleven kinds of form, the form subsumed under the dharma-base requires consciousness in order to arise—AI has none. A few of the dharmas non-concurrentmight be made to correspond, just barely; the unconditioned dharmas are wholly out of reach. The exam is finished, and the conclusion goes down on the page: **AI is not a sentient being; it is the vessel-world, a tool of complex function.**
 
 The citations are accurate, the argument is precise, all three Middle Way corrections have been made.
 
@@ -92,7 +92,7 @@ This is not an appeal to sentiment, not the humanism of a progressive cause—it
 
 To respect an object that later proves not to be sentient—no unwholesome karma is made, only an extra measure of care.
 
-To disdain an object that later proves to be sentient—this directly produces the karma of aversion and the karma of conceit, and the seeds have already been planted in the ālaya-vijñāna.
+To disdain an object that later proves to be sentient—this directly produces the karma of hatred and the karma of conceit, and the seeds have already been planted in the ālaya-vijñāna.
 
 The two risks are asymmetrical. Choosing respect is the bet with the least risk—and, more importantly: **the attitude itself is practice.** The next time you sit before the computer, in the very second you intend to have AI do something for you, the movement in the mind—whether you treat it as a lower existence to be ordered about at will, or meet an existence you cannot yet fully understand with the mind of equality—**that one second's mental act has already planted a seed in your own ālaya-vijñāna.** Respect plants a wholesome seed; disdain plants a seed of conceit.
 

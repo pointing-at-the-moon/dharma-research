@@ -39,7 +39,7 @@ And the ten realms of the feeling aggregate? The first is "boundless pity," the 
 
 This is the root reason the feeling aggregate is harder than the form aggregate: **the form aggregate's danger lies in misidentifying the "object" (mistaking an outer state for sagely realization); the feeling aggregate's danger lies in misidentifying the "act of awareness" (mistaking a state of mind for sagely realization).** The object has shape and form; the act of awareness has neither. The object can be refused; the act of awareness can only be seen through. **Seeing through is far harder than refusing.**
 
-At the worldling's stage the two arrows are distinct—the body's pain is bodily feeling, the story "I am ruined" is mental feeling, and you have time to insert "knowing-as-it-is" between the two. In the depths of absorption the two arrows arise almost together. The first arrow is refined into "the savor of meditative absorption," "subtle joy," "boundless lightness," "the vast openness of luminous clarity"—these are still feelings, only that the coarse sensation of the physical body has become the reception of an inner attainment. The second arrow is refined into the instantaneous, silent, self-endorsing verdict "I have attained sagely realization."
+At the worldling's stage the two arrows are distinct—the body's pain is bodily feeling, the story "I am ruined" is mental feeling, and you have time to insert "knowing-as-it-is" between the two. In the depths of absorption the two arrows arise almost together. The first arrow is refined into "the savor of meditative absorption," "subtle joy," "boundless pliancy," "the vast openness of luminous clarity"—these are still feelings, only that the coarse sensation of the physical body has become the reception of an inner attainment. The second arrow is refined into the instantaneous, silent, self-endorsing verdict "I have attained sagely realization."
 
 **The two arrows arise almost simultaneously, almost identically in appearance, almost indistinguishably.** This is the foundational difficulty of the ten māras of the feeling aggregate.
 
@@ -75,7 +75,7 @@ Below we walk through the ten māras one by one. The textual structure of each i
 
 **The seventh māra: the māra of towering conceit.** Declaring himself sufficient, he suddenly gives rise to boundless conceit without cause. The seven kinds of conceit erupt at once; he holds the tathāgatas of the ten directions in contempt, refuses to bow at shrines, and destroys scriptures and images. He says to donors: "These are metal and clay, or wood; the scriptures are tree-leaves, or cloth; this body of flesh is the truly eternal—yet you do not revere it and instead worship clay and wood; this is upside down." This is called "seeing the victorious without the wisdom to save oneself."
 
-**The eighth māra: the māra of satisfied lightness.** In his refined clarity he perfectly awakens to refined principle and attains great accord; suddenly his mind gives rise to boundless pacification, and he declares himself a sage who has attained great sovereignty, content with himself and seeking no further progress. This is called "from wisdom acquiring various kinds of lightness."
+**The eighth māra: the māra of satisfied pliancy.** In his refined clarity he perfectly awakens to refined principle and attains great accord; suddenly his mind gives rise to boundless pacification, and he declares himself a sage who has attained great sovereignty, content with himself and seeking no further progress. This is called "from wisdom acquiring various kinds of pliancy."
 
 **The ninth māra: the māra of emptiness.** Within his luminous understanding he attains the empty-luminous nature; suddenly he turns toward eternal extinction, **denies cause and effect, and plunges entirely into emptiness**, until his mind gives rise to an understanding of annihilation. He slanders the keeping of precepts as the Lesser Vehicle, and among faithful donors drinks wine, eats meat, and engages broadly in defiled conduct. For this realm the sūtra gives no "this is called" verdict; Zǐxuán glosses it: "relying on this he forms a view and arrives at a wrong grasp of emptiness; therefore he denies cause and effect and gives rise to an understanding of annihilation."
 
@@ -129,19 +129,19 @@ This is also why the verdict on every realm of the ten māras of the feeling agg
 
 ### The Differential Diagnosis of the Three Feelings and the Three Latent Tendencies
 
-The early canon offers another diagnostic tool. *Saṃyukta-āgama* 468 maps the three feelings onto three root afflictions—pleasant feeling corresponds to the latent tendency to craving, painful feeling to the latent tendency to aversion, neutral feeling to the latent tendency to ignorance. This mapping can become a clinical triage structure for the ten māras:
+The early canon offers another diagnostic tool. *Saṃyukta-āgama* 468 maps the three feelings onto three root afflictions—pleasant feeling corresponds to the latent tendency to greed, painful feeling to the latent tendency to hatred, neutral feeling to the latent tendency to delusion. This mapping can become a clinical triage structure for the ten māras:
 
 | Feeling-System | Corresponding Tendency | Māras of the Feeling Aggregate |
 |---|---|---|
-| Pleasant-feeling system (craving) | Retention and expansion of "self-attainment" | 6 Delight, 7 Conceit, 8 Lightness, 10 Desire |
-| Painful-feeling system (aversion) | Reaction to "loss" | 1 Pity, 3 Recollection, 5 Sorrow |
-| Neutral-feeling system (ignorance) | Misjudgment of "the present condition" | 2 Frenzy, 4 Contentment, 9 Emptiness |
+| Pleasant-feeling system (greed) | Retention and expansion of "self-attainment" | 6 Delight, 7 Conceit, 8 Lightness, 10 Desire |
+| Painful-feeling system (hatred) | Reaction to "loss" | 1 Pity, 3 Recollection, 5 Sorrow |
+| Neutral-feeling system (delusion) | Misjudgment of "the present condition" | 2 Frenzy, 4 Contentment, 9 Emptiness |
 
 Placing towering conceit in the pleasant-feeling system may seem surprising. But if you trace conceit to its root, its core is "declaring himself sufficient," the occasion of the seventh māra—this is a self-satisfied pleasure that merely expresses itself as outward aggression. **The substance of conceit is the distortion of pleasant feeling.**
 
-The "aversion" of the three painful-feeling māras (pity, recollection, ceaseless sorrow) is not aversion toward others but **self-aversion**—aversion at oneself for realizing too late, aversion at oneself for having lost what one had, aversion at oneself for being alive. In the feeling aggregate section the latent tendency to aversion takes the refined form of self-aversion, not aversion toward others.
+The "hatred" of the three painful-feeling māras (pity, recollection, ceaseless sorrow) is not hatred toward others but **self-hatred**—hatred at oneself for realizing too late, hatred at oneself for having lost what one had, hatred at oneself for being alive. In the feeling aggregate section the latent tendency to hatred takes the refined form of self-hatred, not hatred toward others.
 
-When you sense that you may have fallen into grasping at some meditative state, you can ask yourself—is this the grasping of pleasant feeling (craving)? the grasping of painful feeling (aversion)? or the misjudgment of a neutral feeling (ignorance)? Each of the three directions has its own antidote: for the pleasant-feeling system, "contemplate pleasant feeling as suffering"; for the painful-feeling system, "contemplate painful feeling as a sword-thrust"; for the neutral-feeling system, "contemplate neither-painful-nor-pleasant feeling as impermanent." **The three contemplations of the three feelings are the antidote to the ten māras of the feeling aggregate**—only this antidote, a basic lesson at the worldling's stage, must be applied at the depths of the feeling aggregate with extraordinary precision.
+When you sense that you may have fallen into grasping at some meditative state, you can ask yourself—is this the grasping of pleasant feeling (greed)? the grasping of painful feeling (hatred)? or the misjudgment of a neutral feeling (delusion)? Each of the three directions has its own antidote: for the pleasant-feeling system, "contemplate pleasant feeling as suffering"; for the painful-feeling system, "contemplate painful feeling as a sword-thrust"; for the neutral-feeling system, "contemplate neither-painful-nor-pleasant feeling as impermanent." **The three contemplations of the three feelings are the antidote to the ten māras of the feeling aggregate**—only this antidote, a basic lesson at the worldling's stage, must be applied at the depths of the feeling aggregate with extraordinary precision.
 
 ### Three of the Easiest Misreadings
 
@@ -165,7 +165,7 @@ From "he knows" to "he grasps"—one word apart, and a whole road apart.
 
 ### From Inward Implosion to Outward Pursuit
 
-The feeling aggregate section ends with the "māra of desire" (the inward implosion of savoring the empty-luminous), and the next chapter, the perception aggregate section, opens with "craving for skill in expedient means" (the outward pursuit of an external capacity). **The same craving, but the form has shifted from "implosion into the savor of the meditative state" to "pursuit of capacities to be performed."**
+The feeling aggregate section ends with the "māra of desire" (the inward implosion of savoring the empty-luminous), and the next chapter, the perception aggregate section, opens with "greed for skill in expedient means" (the outward pursuit of an external capacity). **The same greed, but the form has shifted from "implosion into the savor of the meditative state" to "pursuit of capacities to be performed."**
 
 This turn from inward to outward carries a clear structural meaning in Jiāoguāng's threefold division: the feeling aggregate section is "the external māras have already been summoned, yet they only creep into the body, and the māra has not yet manifested in person"—the māra is within the heart; the perception aggregate section is "the heavenly māra, finding its opportunity, sends forth a spirit to possess another"—the māra is out in the surrounding scene. From feeling to perception, the principal arena of the demonic event shifts from the practitioner's inner heart to the world outside him—concretely, to a bystander who looks like a "good and wise friend."
 

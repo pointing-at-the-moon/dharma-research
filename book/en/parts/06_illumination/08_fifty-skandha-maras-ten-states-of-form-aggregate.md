@@ -2,7 +2,7 @@
 
 ### Why Did Anuruddha's Light Disappear?
 
-Anuruddha—the arhat we met in chapter five of this part, the one who lost his physical sight and then attained perfect penetration through the eye faculty—appears, in a much earlier story, while still a bhikkhu. He was practicing meditation in a forest grove together with two of his dharma-brothers, Nandiya and Kimbila.
+Anuruddha—the arhat we met in chapter five of this part, the one who lost his physical sight and then attained perfect penetration through the eye-faculty—appears, in a much earlier story, while still a bhikkhu. He was practicing meditation in a forest grove together with two of his dharma-brothers, Nandiya and Kimbila.
 
 One day the Buddha came to visit. He asked Anuruddha how his meditation was progressing. Anuruddha answered with complete candor: **in concentration he could "obtain light and see forms," but the light would immediately vanish. Why?**
 
@@ -10,7 +10,7 @@ The Buddha's reply is one of the rarest passages in the entire Āgama corpus—*
 
 > Anuruddha! Before I attained the unsurpassed, right and true Way, I too obtained light and saw forms, and the light I saw would also immediately vanish.
 
-The Buddha then enumerated, one by one, the eleven "afflictions" (*upakkilesa*) that he himself had identified during that period—the affliction of doubt, of inattention, of the perception of bodily illness, of drowsiness, of excess exertion (forcing too hard, "like a man gripping a fly too tightly and killing it"), of excess laxity (too slack, "and the fly escapes"), of terror, of elation, of self-exaltation, of diverse perceptions, and of failure to attend to forms.
+The Buddha then enumerated, one by one, the eleven "afflictions" (*upakkilesa*) that he himself had identified during that period—the affliction of doubt, of inattention, of the perception of bodily illness, of sleep, of excess exertion (forcing too hard, "like a man gripping a fly too tightly and killing it"), of excess laxity (too slack, "and the fly escapes"), of terror, of elation, of self-exaltation, of diverse perceptions, and of failure to attend to forms.
 
 This passage has long been neglected in the East Asian meditative tradition, yet it is of great importance. It tells us two things.
 
@@ -104,7 +104,7 @@ Both states concern a new perception of one's own body. This is the most basic, 
 
 The third state, **Dharma-voices heard in space**—suddenly one hears someone in empty space expounding the Dharma, or hears the ten directions all expounding secret meanings at once.
 
-Why does hearing form a layer of its own, and why is it placed before vision? Because, in the context of perfect penetration through the ear faculty, **hearing is the meditator's working surface**—the whole of his attention rests on the ear faculty. So when the form aggregate loosens, the earliest symptoms appear in hearing. This is entirely consistent with the placement of ear-faculty perfect penetration as the main thread running through the whole Śūraṅgama.
+Why does hearing form a layer of its own, and why is it placed before vision? Because, in the context of perfect penetration through the ear-faculty, **hearing is the meditator's working surface**—the whole of his attention rests on the ear-faculty. So when the form aggregate loosens, the earliest symptoms appear in hearing. This is entirely consistent with the placement of ear-faculty perfect penetration as the main thread running through the whole Śūraṅgama.
 
 **Layer three · Sensation** (states four, five, six, seven):
 

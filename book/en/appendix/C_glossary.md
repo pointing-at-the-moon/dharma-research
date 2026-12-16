@@ -69,7 +69,7 @@ The five aggregations that constitute the "self": form (matter), feeling (sensat
 **In this book**: 2.4 Illuminating the Five Aggregates as All Empty; 2.5 Form Is Itself Emptiness.
 
 ### 五位百法 · the hundred dharmas in five categories
-Yogācāra divides all dharmas into five great categories totaling one hundred kinds: consciousnesses (8), mental factors (51), form (11), dissociated formations (24), and the unconditioned (6).
+Yogācāra divides all dharmas into five great categories totaling one hundred kinds: consciousnesses (8), mental factors (51), form (11), non-concurrent formations (24), and the unconditioned (6).
 **First appears**: Mahāyāna Śatadharmā-vidyādvāra Śāstra (T31 No. 1614).
 **In this book**: all of Part III, especially 3.1.
 
@@ -220,7 +220,7 @@ The feeling aggregate among the five aggregates; among the fifty skandha-māras 
 **In this book**: 6.9 The Ten Demons of the Feeling Aggregate.
 
 ### 取 · clinging (upādāna)
-One of the twelve links of dependent arising; the tight grasping that will not release the object of craving.
+One of the twelve links of dependent arising; the tight grasping that will not release the object of greed.
 **First appears**: the Āgamas' discourses on the twelve links of dependent arising (T2 No. 99).
 **In this book**: 2.8 A New Reading of the Twelve Links.
 
@@ -273,7 +273,7 @@ The fruit-retribution drawn forth by karma; the cause (karma) and the fruit (the
 **First appears**: the Āgamas; Abhidharmakośa, fascicle 6; Cheng Weishi Lun, fascicle 2.
 **In this book**: 3.4 The Ālaya-vijñāna (also called the maturation-consciousness).
 
-### 第六意識 · the sixth mind-consciousness (mano-vijñāna)
+### 第六意識 · the sixth consciousness (mental consciousness, mano-vijñāna)
 The only consciousness among the eight able to reflect back upon itself; it creates karma and, at the same time, turns the defiled into the pure.
 **First appears**: the Āgamas (the teaching of the six consciousnesses); Cheng Weishi Lun, fascicle 5.
 **In this book**: 3.6 The Only Consciousness That Can Look in a Mirror.
@@ -294,7 +294,7 @@ The fundamental error of not knowing the true character of reality and grasping 
 **In this book**: 2.8 Ignorance Is the Inversion of Perception.
 
 ### 無為法 · the unconditioned (dharmas)
-Dharmas that are not fashioned by causes and conditions; Yogācāra treats them as nominally posited (prajñapti), not as definitely real existents. Six are posited: space, analytical cessation, non-analytical cessation, immovable cessation, the cessation of perception and feeling, and suchness.
+Dharmas that are not fashioned by causes and conditions; Yogācāra treats them as nominally posited (prajñapti), not as definitely real existents. Six are posited: space, cessation-through-discrimination, cessation-not-through-discrimination, the imperturbable, the cessation of perception and feeling, and suchness.
 **First appears**: the Abhidharma; the Treatise on the Hundred Dharmas.
 **In this book**: 3.14 The Unconditioned Dharmas — the End Point of the Hundred Dharmas.
 

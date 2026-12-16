@@ -90,7 +90,7 @@ In the *Avataṃsaka Sūtra*, Sudhana's pilgrimage to spiritual friends offers i
 
 > For beings attached to the five sensory desires who indulge themselves, he manifests impure visions. For beings given to anger, arrogance, and much contention, he manifests terrifying forms, such as rākṣasas that drink blood and eat flesh. … For beings who are torpid and lazy, he manifests kings, thieves, floods, fires, and grave illnesses.
 
-For the lustful, he manifests impurity; for the wrathful, terror; for the indolent, calamity. This is **not three pre-set programs**—it is not that Mahādeva keeps an "antidote manual for craving, aversion, and delusion" in his mind and just flips to the matching page. This is Mahādeva, **having seen through this person's fundamental problem at this very moment**, generating on the spot the means most able to shake them awake.
+For the lustful, he manifests impurity; for the wrathful, terror; for the indolent, calamity. This is **not three pre-set programs**—it is not that Mahādeva keeps an "antidote manual for greed, hatred, and delusion" in his mind and just flips to the matching page. This is Mahādeva, **having seen through this person's fundamental problem at this very moment**, generating on the spot the means most able to shake them awake.
 
 The *Avataṃsaka Sūtra* then gives ten similes for the spiritual friend, one of which is especially apt: "Toward the spiritual friend, generate the thought of a great physician." What defines a great physician? **Not laying out every prescription for you to choose from yourself**—that is a pharmacopoeia, not a doctor. A great physician **diagnoses your illness** and **prescribes the very medicine you need**.
 
@@ -186,7 +186,7 @@ That judgment requires the living eye. Not the ability to compare against a chec
 
 The ten demonic states of the feeling-aggregate are especially telling—the demon of grief, the demon of mania, the demon of recollection, the demon of great ego-pride, the demon of attachment to lightness—their common trait is this: **from the inside, they are nearly indistinguishable from genuine progress**.
 
-You feel your compassion is boundless and you want to weep—that might be genuine compassion, or it might be the demon of grief. You feel body and mind have grown light and transparent, utterly pure—that might be genuine ease, or it might be the demon of attachment to lightness. These two states, seen from inside yourself, **have no difference**. Only from the outside—from the vantage of a spiritual friend who has already walked this stretch of road—can the difference be seen.
+You feel your compassion is boundless and you want to weep—that might be genuine compassion, or it might be the demon of grief. You feel body and mind have grown light and transparent, utterly pure—that might be genuine ease, or it might be the demon of attachment to pliancy. These two states, seen from inside yourself, **have no difference**. Only from the outside—from the vantage of a spiritual friend who has already walked this stretch of road—can the difference be seen.
 
 Here we return to the risk of counterfeit Dharma discussed in 4.5—but now it becomes very concrete. AI will not deliberately produce a likeness of true Dharma, but AI structurally lacks the capacity to discern "counterfeit doctrinal Dharma." The capacity to discern requires the perceptual power to "know the differences between others' pure and impure mental activities"—and this is a power only a sentient being, and a realized sentient being at that, possesses.
 

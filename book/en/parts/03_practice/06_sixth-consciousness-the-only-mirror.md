@@ -2,7 +2,7 @@
 
 The last chapter left us with a question. The ālaya-vijñāna cannot see itself (it does not discriminate at all). Manas cannot see itself (its whole job is to manufacture an illusion). The first five consciousnesses cannot see themselves (they have no such depth). **So then—who can see all of this?**
 
-Only one—**the sixth consciousness, the mind-consciousness** (*mano-vijñāna*).
+Only one—**the sixth consciousness, the mental consciousness** (*mano-vijñāna*).
 
 The protagonist of this chapter is that single mind, the only one that can hold up a mirror. It can notice "I am angry." It can notice "the judgment I just made was slanted." It can even notice "manas just automatically threw up another feeling of 'me.'" This capacity to turn around and look back is utterly distinctive—among the eight consciousnesses, **only the sixth consciousness possesses it**.
 
@@ -12,7 +12,7 @@ But that same consciousness is also the source of all weighty karma. The second 
 
 Among the eight consciousnesses, only the sixth can truly set bodily karma (action) and verbal karma (speech) in motion, and lay down the attracting karma that decides where one's next birth will be, along with the fulfilling karma that fixes its particular conditions. Manas creates no karma (it only grasps at self, it does not act). The ālaya-vijñāna creates no karma (it merely stores the fruits of past karma). The first five consciousnesses can produce only a faint sliver of good or evil—**the one that really shoulders the weight of karma is the sixth consciousness**.
 
-How does a single sentence make it out of your mouth? The eye consciousness sees an expression (direct perception); the sixth consciousness instantly recalls (it remembers a similar situation from the past), then judges ("he's mocking me"); the mental factor of aversion arises, drives the mental factor of volition (deliberating, deciding, activating), which drives the tongue consciousness and the body consciousness, and out comes the sentence. The whole chain may run in under half a second, but **the one in charge at every step is the sixth consciousness**. That is exactly what "in activating body and speech, it alone is supreme" means—all eight consciousnesses take part, but only one calls the shot.
+How does a single sentence make it out of your mouth? The eye consciousness sees an expression (direct perception); the sixth consciousness instantly recalls (it remembers a similar situation from the past), then judges ("he's mocking me"); the mental factor of hatred arises, drives the mental factor of volition (deliberating, deciding, activating), which drives the tongue consciousness and the body consciousness, and out comes the sentence. The whole chain may run in under half a second, but **the one in charge at every step is the sixth consciousness**. That is exactly what "in activating body and speech, it alone is supreme" means—all eight consciousnesses take part, but only one calls the shot.
 
 This is the paradox of consciousness: **it is the only mind that can see the cage, and it is the chief builder of the cage**. Practice means letting this same consciousness turn from builder into the one who takes the cage apart.
 
@@ -38,9 +38,9 @@ Yogācāra divides the discriminating function of consciousness into three kinds
 
 The first five consciousnesses **have recollective discrimination but lack conceptual discrimination**—they leave impressions, but they do not infer. Conceptual discrimination is the exclusive domain of consciousness.
 
-⚠️ Here lies a common misreading: the idea that "conceptual discrimination" is itself a sin to be wiped out. **It is not.** Used rightly, conceptual discrimination is deliberation, reflection in accord with reality, the choosing of wholesome dharmas; used wrongly, it is fantasy, distortion, the making up of stories. Practice does not abolish the capacity to conceptualize; it turns that capacity around—from the direction of self, of craving, of aversion, toward the direction of accord with reality, of seeing as it truly is, of working for all beings.
+⚠️ Here lies a common misreading: the idea that "conceptual discrimination" is itself a sin to be wiped out. **It is not.** Used rightly, conceptual discrimination is deliberation, reflection in accord with reality, the choosing of wholesome dharmas; used wrongly, it is fantasy, distortion, the making up of stories. Practice does not abolish the capacity to conceptualize; it turns that capacity around—from the direction of self, of greed, of hatred, toward the direction of accord with reality, of seeing as it truly is, of working for all beings.
 
-The point where practice enters is extremely precise: **between recollective discrimination and conceptual discrimination**. You are stung by a remark—the ear consciousness directly takes in the sound (self-nature discrimination); consciousness at once recalls past experiences of being hurt (recollective discrimination); then it begins to infer "he must have done it on purpose," "he's always looked down on me" (conceptual discrimination)—the mental factor of aversion arises, and verbal karma follows.
+The point where practice enters is extremely precise: **between recollective discrimination and conceptual discrimination**. You are stung by a remark—the ear consciousness directly takes in the sound (self-nature discrimination); consciousness at once recalls past experiences of being hurt (recollective discrimination); then it begins to infer "he must have done it on purpose," "he's always looked down on me" (conceptual discrimination)—the mental factor of hatred arises, and verbal karma follows.
 
 The very moment you become aware that "I am conceptualizing right now," there opens the possibility of not being carried off by the conceptualizing. This is the precise landing point of 1.6's "awareness is the turning point"—**awareness does not destroy the affliction; awareness gives you one more option, the option of not following it along**.
 
@@ -72,7 +72,7 @@ But precisely because it is watching, it is also the easiest **to be deceived by
 
 ### Interruption in Five States—Awareness Is Not Automatic
 
-Consciousness is not running at every moment. The *Cheng Weishi Lun* lists five states in which it cuts out: **birth in the Heaven of No-Thought, the no-thought absorption, the absorption of cessation, deep (dreamless) sleep, and deep unconsciousness**. Apart from these, consciousness "constantly arises."
+Consciousness is not running at every moment. The *Cheng Weishi Lun* lists five states in which it cuts out: **birth in the Heaven of No-Thought, the no-thought absorption, the attainment of cessation, deep (dreamless) sleep, and deep unconsciousness**. Apart from these, consciousness "constantly arises."
 
 This pattern of interruption carries an important implication for practice: **the power of awareness is not automatic and constant**. The eighth consciousness is constant but does not deliberate; the seventh is both constant and deliberating but only grasps at self—neither of them cuts out, but neither of them is awareness. The sixth consciousness is the true bearer of awareness, but it interrupts, it gets clouded over, it tires.
 
@@ -84,7 +84,7 @@ The third verse sketches the endpoint of consciousness's practice:
 
 > **Arising at the initial moment of the Joyful Ground; innate afflictions still manifest as active bonds and latent seeds; after the Far-Reaching Ground, purely uncontaminated; observing wisdom, perfectly luminous, illuminates the great chiliocosm.**
 
-At the first ground (the Joyful Ground), on seeing the path, the discrimination-arisen afflictive obstructions begin to be severed; but the innate obstructions remain, "bound" in their active manifestation and "asleep" in their seeds. At the fourth ground the active manifestation of innate identity-view is severed for good; before the seventh ground, contaminated and uncontaminated operate side by side; from the eighth ground (the Immovable Ground) on, consciousness is purely uncontaminated, and non-discriminating wisdom continues of itself without break.
+At the first ground (the Joyful Ground), on seeing the path, the discrimination-arisen afflictive obstructions begin to be severed; but the innate obstructions remain, "bound" in their active manifestation and "asleep" in their seeds. At the fourth ground the active manifestation of innate view of the body is severed for good; before the seventh ground, contaminated and uncontaminated operate side by side; from the eighth ground (the Immovable Ground) on, consciousness is purely uncontaminated, and non-discriminating wisdom continues of itself without break.
 
 At this point the sixth consciousness completes the transformation of its basis, turning into **wondrous observing wisdom**. The *Cheng Weishi Lun* gives this wisdom four core functions: **it skillfully observes the self-characteristics and shared characteristics of all dharmas** (observing, without obstruction and without omission, both the particular character and the common character of every dharma); **it gathers in and holds all the dhāraṇī-gates and samādhi-gates** (encompassing immeasurable retentions and concentrations); **it teaches the Dharma without obstruction** (saying to beings of every disposition exactly the one line that they, at this moment, can understand and use); and **it cuts off doubt and brings benefit and joy** (raining down the great rain of Dharma, cutting off all doubt, and bringing beings benefit).
 

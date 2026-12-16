@@ -100,7 +100,7 @@ This "great merit" is not ordinary battle merit — not killing a few men, not w
 
 > seeing the army of the worthies and sages battle the māra of the five aggregates, the māra of the defilements, and the māra of death, and win great merit — extinguishing the three poisons, transcending the three realms, breaking the net of māra.
 
-Breaking the clinging to the five aggregates, breaking the bondage of the defilements, breaking the fear of death. Transcending the realms of desire, of form, and of formlessness. Severing craving, aversion, and delusion. The one who can do these things — that one is "of great merit."
+Breaking the clinging to the five aggregates, breaking the bondage of the defilements, breaking the fear of death. Transcending the realms of desire, of form, and of formlessness. Severing greed, hatred, and delusion. The one who can do these things — that one is "of great merit."
 
 The Buddha then draws the story back to the Lotus itself:
 
@@ -130,7 +130,7 @@ Though the jewel in the robe and the jewel in the topknot are Mahāyāna parable
 
 The root of the jewel in the robe is **the mind's intrinsic purity**. The *Saṃyukta Āgama*, fascicle ten, sūtra 267, says:
 
-> Bhikṣus! Reflect well and contemplate the mind … Through the long night the mind has been stained by craving, by aversion, by delusion. Bhikṣus, **when the mind is troubled, beings are troubled; when the mind is pure, beings are pure.**
+> Bhikṣus! Reflect well and contemplate the mind … Through the long night the mind has been stained by greed, by hatred, by delusion. Bhikṣus, **when the mind is troubled, beings are troubled; when the mind is pure, beings are pure.**
 
 The structure of this passage is complete — the mind is stained by craving, aversion, and delusion, but **this staining is "long-night" and ongoing, not original**; it presupposes that the mind has a nature that can be purified. The mind is not dirty by nature; it is covered over by later defilement.
 

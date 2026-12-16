@@ -42,7 +42,7 @@ The final layer of the passage is an exchange between the Buddha and Śāriputra
 
 This exchange looks like a small summation, but in fact it forecloses one reading in advance and opens another. What it forecloses is the reading "the father lied." What it opens is the question — **what, exactly, is the relationship between skillful means and the real?**
 
-The Buddha then applies the parable: "So too, the Tathāgata is the father of all the world. ... He produces beings within the burning house of the three realms in order to save them from the fires of birth, aging, sickness, death, sorrow, suffering, ignorance, and the three poisons." The verse section gives the four lines most often quoted from the entire Lotus:
+The Buddha then applies the parable: "So too, the Tathāgata is the father of all the world. ... He produces beings within the burning house of the three realms in order to save them from the fires of birth, aging, sickness, death, sorrow, suffering, delusion, and the three poisons." The verse section gives the four lines most often quoted from the entire Lotus:
 
 > The three realms know no peace; they are like a burning house. They are filled with every suffering, supremely fearful.
 
@@ -60,7 +60,7 @@ Several details in this passage are worth pausing over.
 
 First, it lays out "all is burning" across the complete framework of the six sense-bases, six objects, six consciousnesses, six contacts, and six feelings. The Buddha is not making a vague claim that "the world is on fire." He is pointing to the location of the burning at every single node of cognition. The thing your eye sees is burning; the consciousness that arises when you see it is burning; the feeling that the seeing gives rise to is burning — from the outermost sense organ to the innermost emotion, the entire cognitive assembly line is on fire.
 
-Second, the cause of the burning is precisely identified as three: craving, aversion, delusion — together with the existential, structural scorching of birth, aging, sickness, death, sorrow, lamentation, and distress. This is the earliest version of what the Lotus burning house will call "the fire of the three poisons" plus "the fire of birth, aging, sickness, and death."
+Second, the cause of the burning is precisely identified as three: greed, hatred, delusion — together with the existential, structural scorching of birth, aging, sickness, death, sorrow, lamentation, and distress. This is the earliest version of what the Lotus burning house will call "the fire of the three poisons" plus "the fire of birth, aging, sickness, and death."
 
 Third, the audience for this teaching was extraordinary. They were a thousand former fire-worshipping ascetics, whose original religious practice had centered on tending sacred fire. For the Buddha to say "all is burning" to this group was an exceedingly precise pedagogical choice — to point at fire with fire, turning them from the fire they tended to the fire they were (the fire of the three poisons in their own hearts). The closing line records that the thousand monks, hearing what the Buddha said, gave rise to no further outflows, and their minds attained liberation.
 

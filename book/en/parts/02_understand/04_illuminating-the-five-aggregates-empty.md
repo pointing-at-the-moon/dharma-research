@@ -45,7 +45,7 @@ Four stages—from faith to realization, from involving characteristics to leavi
 
 ⚠️ The mirror analogy must be handled carefully here: a mirror reflects passively, while illuminating insight is the active contemplation of non-discriminative wisdom. The analogy is used only for its sense of "an innate capacity, obscured by obstructions, that becomes manifest once the obstructions are removed"—not for the sense of "passive reflection."
 
-Here is a more fitting image. When an animal faces a mirror, it mostly does not recognize that the figure within is itself—it becomes frightened, even attacks the reflection. This is exactly the ordinary person's state before the five aggregates: not knowing that the aggregates are manifestations of one's own mind, taking them for external entities, and so craving, fearing, and fighting them. A great ape can be trained to recognize that the figure in the mirror is itself. A human infant, at a certain age, also "recognizes" the person in the mirror as itself—and in that moment, subject and reflection are joined for the first time.
+Here is a more fitting image. When an animal faces a mirror, it mostly does not recognize that the figure within is itself—it becomes frightened, even attacks the reflection. This is exactly the ordinary person's state before the five aggregates: not knowing that the aggregates are manifestations of one's own mind, taking them for external entities, and so greed, fearing, and fighting them. A great ape can be trained to recognize that the figure in the mirror is itself. A human infant, at a certain age, also "recognizes" the person in the mirror as itself—and in that moment, subject and reflection are joined for the first time.
 
 **The shock of first encountering the Dharma has, structurally, the same shape as this "recognition"**—so *this* is how it all works; so *this* is how the so-called "self" is put together. From that moment on, the work of wiping the mirror finally has a direction.
 
@@ -63,7 +63,7 @@ The meaning is this: the Buddha's "the five aggregates are empty" is a correctiv
 
 - **The imagined nature (*parikalpita*) is empty**—the "self," the "mine," the "real and unchanging" that a person projects onto the five aggregates; these are genuinely empty
 - **The dependent nature (*paratantra*) is not empty**—the five aggregates as a flowing phenomenon produced by conditions are really functioning
-- **The perfected nature (*pariniṣpanna*) is not empty**—the essence of true suchness behind the five aggregates genuinely exists
+- **The perfected nature (*pariniṣpanna*) is not empty**—the essence of suchness behind the five aggregates genuinely exists
 
 The Saṃyuktāgama's similes for the five aggregates state this scope beautifully: **form is like foam, feeling like a bubble, perception like a mirage, formations like a plantain trunk, consciousness like a magical illusion.** Foam, a bubble, a mirage, a plantain trunk (peel away one layer and there is always another, with no solid core), a magical illusion—what these picture is not "does not exist," but "lacking inherent nature, arising and ceasing moment to moment, seeming to be there yet with no solid core." The flow of the five aggregates is real, but within that flow there is no solid, unchanging "self."
 

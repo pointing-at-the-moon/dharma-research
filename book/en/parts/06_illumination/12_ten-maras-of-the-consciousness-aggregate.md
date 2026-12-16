@@ -134,7 +134,7 @@ The first eight of the consciousness aggregate's ten graspings share a common st
 | 5 | Generating/non-generating | Taking the gathered dust-elements as the root cause, worshipping fire and water | The Kāśyapa Brahmins |
 | 6 | Returning/no-returning | Reckoning the emptiness within round brightness as the support of permanent extinction | The perception-less heaven |
 | 7 | Attached-craving/non-craving | Reckoning the round-constant solidified body as permanently abiding | The Asita seekers of long life |
-| 8 | Real/non-real | Seeing life as mutually penetrating, and so indulging craving without restraint | The *Ṭakkirāja* heavenly demon |
+| 8 | Real/non-real | Seeing life as mutually penetrating, and so indulging greed without restraint | The *Ṭakkirāja* heavenly demon |
 
 Each grasping has an Indian non-Buddhist counterpart. This looks as though the *Śūraṅgama* were drawing up "a blacklist of eight non-Buddhists"—but that is the surface reading. The previous chapter, addressing the formation aggregate's ten māras and their correspondence to the *Brahmajāla*'s sixty-two views, already corrected this structural reading with one verdict of Zǐxuán's:
 

@@ -1,6 +1,6 @@
 ## 2.10 The Mind Without Obstruction — Crossing Through Terror to Ultimate Nirvāṇa
 
-The last chapter ended in an uncomfortable place. "Because there is nothing to attain" comes down like a single stroke of a blade, and the manas consciousness—the part of us that perpetually deliberates and clings to an "I"—is told it isn't real. Its first response will not be relief. It will be fear.
+The last chapter ended in an uncomfortable place. "Because there is nothing to attain" comes down like a single stroke of a blade, and the manas—the part of us that perpetually deliberates and clings to an "I"—is told it isn't real. Its first response will not be relief. It will be fear.
 
 The next four lines of the Heart Sūtra are exactly what it takes to walk the rest of this road:
 
@@ -62,7 +62,7 @@ The whole arc—from longing to releasing, to turning inward, to crossing throug
 
 ### Manas → Equality Wisdom
 
-The mechanism of crossing through terror is stated precisely in Yogācāra: **the manas consciousness is transformed into equality wisdom** (*samatā-jñāna*).
+The mechanism of crossing through terror is stated precisely in Yogācāra: **the manas is transformed into equality wisdom** (*samatā-jñāna*).
 
 The manas is not annihilated—it is **transformed**. Yogācāra has a wonderfully vivid metaphor: the **charmed snake**. When a mantra has been recited over a snake, the snake is still there, but its venom is controlled. The bodhisattva dwells in saṃsāra; the "snake" of the manas is still present, but it no longer has any venom. **It is not killing the snake (that is the śrāvaka's path); it is letting the snake remain while doing no harm (this is the bodhisattva's path).**
 

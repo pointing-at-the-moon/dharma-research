@@ -99,7 +99,7 @@ The five aggregates are not five items arranged side by side. They are an assemb
 
 The output of each station is the input for the next. In the Āgama sūtras the Buddha pointed clearly to the engine driving this line: **imputing a self** → entering the sense faculties → contact → suffering and pleasure. The fuel for the whole mechanism is self-grasping—the assumption that within the five aggregates there is a "self."
 
-A more precise description is the moment of contact: eye-faculty + form-object + eye-consciousness, the conjunction of the three is "contact"; the instant contact arises, feeling immediately follows. This process is so fast you can barely detect it—but the Buddha says that right at this moment of contact, if you can know it as it truly is, the whole assembly line of suffering will not be set in motion.
+A more precise description is the moment of contact: eye-faculty + visible form + eye-consciousness, the conjunction of the three is "contact"; the instant contact arises, feeling immediately follows. This process is so fast you can barely detect it—but the Buddha says that right at this moment of contact, if you can know it as it truly is, the whole assembly line of suffering will not be set in motion.
 
 Form-aggregate is the entrance to this line. If at the entrance you already see clearly the true nature of form—impermanent, suffering, not-self—the later processing stations lose their raw material. You see the smartphone, but you do not immediately leap into the whole story: "my smartphone got scratched → I am so upset → I am such an unlucky person." Form is not different from emptiness, right at the second form-aggregate enters.
 

@@ -28,7 +28,7 @@ More striking still, the Cheng Weishi Lun points out that this seed differs in n
 
 This seed has three remarkable features.
 
-**First, its direction is reversed.** The overwhelming majority of the seeds in the ālaya-vijñāna are all doing the same one thing: running the self-reinforcing loop—craving, aversion, and delusion drive action; action leaves new seeds behind; the new seeds drive still more action of the same kind. The whole system flows downstream, with tremendous inertia. The bodhicitta seed points the exact opposite way: toward benefiting others, toward awakening. In a river where everything is flowing down, it is the first drop of water moving up.
+**First, its direction is reversed.** The overwhelming majority of the seeds in the ālaya-vijñāna are all doing the same one thing: running the self-reinforcing loop—greed, hatred, and delusion drive action; action leaves new seeds behind; the new seeds drive still more action of the same kind. The whole system flows downstream, with tremendous inertia. The bodhicitta seed points the exact opposite way: toward benefiting others, toward awakening. In a river where everything is flowing down, it is the first drop of water moving up.
 
 **Second, it grows by itself.** Throw an ordinary disturbance into a stable system and it is soon absorbed; nothing changes. The bodhicitta seed is not like this—once planted, it keeps growing through the hearing of the Dharma, the reflection, and the practice that follow. This is precisely what the Awakening of Mahāyāna Faith means by its theory of learning-habituation (*śruta-vāsanā*): once a pure seed enters the storehouse, it does not lie there quietly but grows stronger as you keep coming into contact with the Dharma.
 
