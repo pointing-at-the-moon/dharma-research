@@ -203,7 +203,7 @@ S7-P03 tested the *Heart Sūtra* awakening loop (illuminate → examine → deep
 | Deepen (entering prajñā) | Father wears filthy clothes and works alongside | Father |
 | Cross over (saving from all suffering) | Father convenes assembly and declares paternity | Father |
 
-Note: all four nodes are executed by the father. This is the shared feature of *Lotus* parables in contrast with the Jewel-in-the-Garment parable (where the son tells the story of himself). **The *Heart Sūtra*'s internal awakening loop is "externalized" in the *Lotus* parables** — Avalokiteśvara's inner contemplative loop is recast as the father's outward skillful action. This externalization is a recurring feature; subsequent papers on Medicinal Herbs, Phantom City, and Physician will see it again. The S7 capstone will return to this cross-parable observation as a unified loop-thesis.
+Note: all four nodes are executed by the father. This is the shared feature of *Lotus* parables in contrast with the Jewel-in-the-Garment parable (where the son tells the story of himself). **The *Heart Sūtra*'s internal awakening loop is "externalized" in the *Lotus* parables** — Avalokiteśvara's inner contemplative loop is recast as the father's outward skillful action. This externalization is a recurring feature; subsequent papers on Medicinal Herbs, Phantom City, and Physician see it again.
 
 ### 3.2 The Structural Comparison of the "Originally-Possessed-Yet-Unknown" Family
 

@@ -316,7 +316,7 @@ The Lifespan chapter is the chapter within the *Lotus* nearest to Huayan, yet it
 
 ### 6.4 The Pure Land Hidden Thread — 本壽無量 ↔ 無量壽
 
-In the Abstract and §1.4 this paper plants a hidden Pure Land thread: original-lifespan-without-measure (本壽無量) and Amitābha's "lifespan-without-measure" (無量壽, *Amitāyus*) come from a single source. This paper does not unfold this thread, for three reasons. First, the core task of this paper is the original-lifespan structure of the original-gate's inaugural opening; unfolding the Pure Land direction would scatter the argumentative focus. Second, "lifespan-without-measure" has its own independent doctrinal structure within the transmission of the Pure Land school, requiring an independent paper (or even an independent series) to handle. Third, Pointing-at-the-Moon's future Pure Land project has not yet formally launched; this paper only plants the seed without watering it. This hidden thread is reserved for formal development when the future Pure Land project launches.
+In the Abstract and §1.4 this paper plants a hidden Pure Land thread: original-lifespan-without-measure (本壽無量) and Amitābha's "lifespan-without-measure" (無量壽, *Amitāyus*) come from a single source. This paper does not unfold this thread, for three reasons. First, the core task of this paper is the original-lifespan structure of the original-gate's inaugural opening; unfolding the Pure Land direction would scatter the argumentative focus. Second, "lifespan-without-measure" has its own independent doctrinal structure within the transmission of the Pure Land school, requiring an independent paper (or even an independent series) to handle. Third, this paper only plants the seed without watering it.
 
 ### 6.5 A Single Closing Sentence
 
@@ -433,7 +433,6 @@ Original-lifespan-without-measure is not a factual statement about the Buddha; i
 | S7-P12 star–black-hole duality | §6.3 | This paper paves the way for P12's star–black-hole duality |
 | S8-P07 Samantabhadra "Requesting the Buddhas to Abide in the World" section | §2.3.3 | Cross-reference to the Ekottara passage — S8-P07 re-reads the same passage from the Huayan angle, this paper from the *Lotus* angle |
 | S8-P11 quantum non-locality and the separation premise | §4.3 | The two share the structural move of "abandoning some premise" |
-| Future Pure Land project | §6.4 | The hidden thread 本壽無量 ↔ 無量壽 |
 
 ## Pedagogical Hazards Cumulative Index
 
