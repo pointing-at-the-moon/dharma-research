@@ -768,7 +768,7 @@ Ten questions, one round per day. You do not need an answer to every question—
 
 **This is the concrete daily operation of the ten windows.** What this paper can do is only draw the shape of the ten windows clearly; the work of walking into each window must be done by yourself.
 
-### 6.4 Open Questions: Left for the Next Paper and the Reader
+### 6.4 Open Questions: S8-P12 and the Reader
 
 S8-P12, "The Single Mark of the Dharma-Realm in the Eight Movements," uses the "ten gates × ten vows" structure built in this paper as a basis to install the entire eight-movement series (faith / understanding / practice / inquiry / cutting / illumination / gathering / display) into a larger perfect-teaching structure. This paper deals only with one meta-level question internal to S8 (ten gates against ten vows); P12 deals with the meta-level question of the eight movements in totality (how the eight series compose a single mark in the dharma-realm). The open question of this paper is: **after reading this paper, can you, in your own daily practice, personally verify "one is ten"?**
 
