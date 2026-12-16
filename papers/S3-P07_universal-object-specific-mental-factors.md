@@ -721,7 +721,7 @@ The starting point of practice is not eliminating omnipresent factors (impossibl
 
 The omnipresent factors tell you "you are already operating" — you do not need to start from zero. The object-specifics tell you "you can choose the direction" — but choosing requires effort. Cycling is automatic (the omnipresent factors' "necessary presence"); liberation requires practice (transforming the object-specifics' "conditional presence" into "constant presence").
 
-Next, we will enter the third group of mental factors — the eleven wholesome factors (S3-P08), exploring the positive fuel of practice: faith, vigor, shame, dread-of-blame, non-greed, non-hatred, non-delusion, pliancy, non-heedlessness, equanimity-of-formations, and non-harming. If omnipresent factors are the engine and object-specifics the steering wheel, the wholesome factors are the fuel that drives this vehicle toward liberation.
+Next, we enter the third group of mental factors — the eleven wholesome factors (S3-P08), exploring the positive fuel of practice: faith, vigor, shame, dread-of-blame, non-greed, non-hatred, non-delusion, pliancy, non-heedlessness, equanimity-of-formations, and non-harming. If omnipresent factors are the engine and object-specifics the steering wheel, the wholesome factors are the fuel that drives this vehicle toward liberation.
 
 ---
 

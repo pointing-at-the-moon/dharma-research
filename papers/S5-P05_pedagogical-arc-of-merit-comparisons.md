@@ -476,9 +476,9 @@ Fifth, §28's "the bodhisattva does not receive merit" constitutes the climax of
 
 This paper has extracted from the merit comparisons' pedagogical arc two threads — "wholesome aspiration transformation" and "the Reward Paradox" — leaving open questions for subsequent papers.
 
-S5-P06 will analyze "abiding nowhere, yet giving rise to the mind" (§10) — "giving without abiding in marks" is precisely the heart-practice foundation of the merit comparisons, and "non-abiding" is the daily-life operation of "not receiving merit." §10 appears in the merit-comparison context (§10's "adorning the buddha-land" section follows §8's merit comparison, with §9 "one mark, no mark" in between), and their relationship warrants further investigation.
+S5-P06 analyzes "abiding nowhere, yet giving rise to the mind" (§10) — "giving without abiding in marks" is precisely the heart-practice foundation of the merit comparisons, and "non-abiding" is the daily-life operation of "not receiving merit." §10 appears in the merit-comparison context (§10's "adorning the buddha-land" section follows §8's merit comparison, with §9 "one mark, no mark" in between), and their relationship warrants further investigation.
 
-S5-P09 will analyze the §32 six similes — this paper has touched on the similes' function as a self-dismantling device; P09 will unfold the similes' own doctrinal structure. The six similes are not merely the merit comparisons' closure but the entire sūtra's closure — their full significance as the sūtra's self-dismantling device extends beyond the scope of merit comparisons alone.
+S5-P09 analyzes the §32 six similes — this paper has touched on the similes' function as a self-dismantling device; P09 unfolds the similes' own doctrinal structure. The six similes are not merely the merit comparisons' closure but the entire sūtra's closure — their full significance as the sūtra's self-dismantling device extends beyond the scope of merit comparisons alone.
 
 ---
 

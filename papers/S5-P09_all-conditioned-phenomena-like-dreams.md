@@ -552,7 +552,7 @@ Seeing the world as nirvāṇa. Seeing nirvāṇa as the world.
 
 This is the ultimate aim of the six similes. And it is the Diamond Sūtra's final teaching.
 
-P10 will be the final paper of S5 — bridging the *Bǎifǎ* (Hundred Dharmas) to the Diamond Sūtra, and synthesizing S3 (construction) with S5 (cutting). S3 spent fourteen papers precisely classifying all dharmas; S5 spent nine papers cutting through the substantial reality of all dharmas with the prajñā blade — P10 must answer the question: after the cutting, what remains? The hundred dharmas of the *Bǎifǎ Míngmén Lùn* are all like dreams, illusions, bubbles, and shadows — yet the illusory hundred dharmas remain the practitioner's map. Construction and deconstruction, language and transcendence, raft and far shore — P10 will seek dynamic equilibrium amid these tensions.
+P10 is the final paper of S5 — bridging the *Bǎifǎ* (Hundred Dharmas) to the Diamond Sūtra, and synthesizing S3 (construction) with S5 (cutting). S3 spent fourteen papers precisely classifying all dharmas; S5 spent nine papers cutting through the substantial reality of all dharmas with the prajñā blade — P10 must answer the question: after the cutting, what remains? The hundred dharmas of the *Bǎifǎ Míngmén Lùn* are all like dreams, illusions, bubbles, and shadows — yet the illusory hundred dharmas remain the practitioner's map. Construction and deconstruction, language and transcendence, raft and far shore — P10 seeks dynamic equilibrium amid these tensions.
 
 ---
 

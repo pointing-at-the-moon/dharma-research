@@ -715,7 +715,7 @@ The first sentence of the *Hundred Dharmas Treatise* is "all dharmas are without
 
 But the word "destination" must be used carefully. The "roadmap" of the Hundred Dharmas is not linear—one does not have to finish the first four categories before "arriving" at the fifth. Suchness pervades all domains and at all stages ever abides in its nature. When a practitioner is understanding the first category of mind-dharmas, the suchness of mind-dharmas is already there; when analyzing the fourth category of non-concurrent formations, the suchness of designated concepts is also there. The journey of the Hundred Dharmas is not from this shore to that shore, but from "not knowing you are home" to "knowing you have always been home."
 
-The next step for the S3 series—and its final step—is S3-P14, "Transformation into Wisdom: Coming Home." P13 has arrived at "home" (suchness); P14 will answer: how to move from knowing (the wisdom of hearing and reflection) to realization (non-discriminating wisdom), from the knowledge-map of the Hundred Dharmas to the living awakening of the four wisdoms fully luminous. The Hundred Dharmas begins with "all dharmas are without self" (P01), arrives at "the real nature of consciousness-only is none other than suchness" (P13), and comes home through "the transformation of consciousness into wisdom" (P14). The entire S3 series is the complete unfolding and return of this single sentence.
+The next step for the S3 series—and its final step—is S3-P14, "Transformation into Wisdom: Coming Home." P13 has arrived at "home" (suchness); P14 answers: how to move from knowing (the wisdom of hearing and reflection) to realization (non-discriminating wisdom), from the knowledge-map of the Hundred Dharmas to the living awakening of the four wisdoms fully luminous. The Hundred Dharmas begins with "all dharmas are without self" (P01), arrives at "the real nature of consciousness-only is none other than suchness" (P13), and comes home through "the transformation of consciousness into wisdom" (P14). The entire S3 series is the complete unfolding and return of this single sentence.
 
 ---
 
@@ -781,7 +781,7 @@ Every paper in this series operates within the domain of "the wisdom of hearing 
 
 *Cheng Weishi Lun*, fascicle 9, describes the path of seeing as "truly realizing the truth revealed by the two emptinesses"—"truly realizing" is not "understanding." Reading a hundred books about swimming is not the same as knowing how to swim. This series of academic papers is a swimming textbook—it can tell you the physics of water, the principles of buoyancy, and the techniques of the stroke, but you must jump into the water yourself.
 
-S3-P14, "Transformation into Wisdom," will further address the practice path from "knowing" to "realizing."
+S3-P14, "Transformation into Wisdom," further addresses the practice path from "knowing" to "realizing."
 
 ---
 
@@ -799,7 +799,7 @@ Fourth, "all dharmas are without self" and "the real nature of consciousness-onl
 
 The automobile analogy reaches its conclusion here: you have driven the entire journey of the Hundred Dharmas—the driver (mind-dharmas), the driving mindset (mental factors), the road and scenery (form-dharmas), the map and timetable (non-concurrent formations)—and finally discovered that the place you were trying to reach is the place you have always been. The car is still there, the road is still there, the scenery is still there, but you are no longer lost—you know you are home.
 
-The next step takes us to the final paper of the S3 series—S3-P14, "Transformation into Wisdom: Coming Home"—which will explore the ultimate destination of the Hundred Dharmas. If P13 tells you where "home" (suchness) is, P14 tells you how to truly come home. The four wisdoms fully luminous, the five stages of practice, the direct realization of the two selflessnesses—from knowing "all dharmas are without self" to living "all dharmas are without self," from reading the map of the Hundred Dharmas to no longer needing the map. The S3 series opens with "all dharmas are without self" and comes home through "transformation into wisdom"—the entire series is the complete journey from departure to homecoming.
+The next step takes us to the final paper of the S3 series—S3-P14, "Transformation into Wisdom: Coming Home"—which explores the ultimate destination of the Hundred Dharmas. If P13 tells you where "home" (suchness) is, P14 tells you how to truly come home. The four wisdoms fully luminous, the five stages of practice, the direct realization of the two selflessnesses—from knowing "all dharmas are without self" to living "all dharmas are without self," from reading the map of the Hundred Dharmas to no longer needing the map. The S3 series opens with "all dharmas are without self" and comes home through "transformation into wisdom"—the entire series is the complete journey from departure to homecoming.
 
 ---
 

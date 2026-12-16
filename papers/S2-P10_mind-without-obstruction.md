@@ -521,7 +521,7 @@ Heidegger, Martin. *Being and Time*. Translated by John Macquarrie and Edward Ro
 | S2-P06 The True Mark of All Dharmas: This Mind Is Unborn and Unceasing | Tathatā as the ontological ground of awakening — not acquisition but ceasing to obscure; P10's apratiṣṭhita-nirvāṇa rests on tathatā as its basis |
 | S2-P08 Ignorance as Perceptual Inversion | P08's perceptual inversion concretizes in the Buddha's four-gate excursion; P10's traversal of the four inversions is the fruition-level manifestation of P08's deconstruction of avidyā |
 | S2-P09 No Suffering, No Path, No Wisdom, No Attainment | Direct continuation: P09's "because there is nothing to attain" can trigger terror → P10 traverses terror → mind without obstruction |
-| S2-P11 (Preview) Three Kinds of Practitioners, One Heart Sūtra | P10 completes the individual awakening loop; P11 will ask: how does awakening become the path for all — three practitioners, exoteric-esoteric unity |
+| S2-P11 (Preview) Three Kinds of Practitioners, One Heart Sūtra | P10 completes the individual awakening loop; P11 asks: how does awakening become the path for all — three practitioners, exoteric-esoteric unity |
 
 ---
 

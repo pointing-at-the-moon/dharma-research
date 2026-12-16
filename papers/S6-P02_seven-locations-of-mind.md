@@ -254,7 +254,7 @@ The ultimate closure of the Seven Locations is not Ānanda "finding his mind." I
 
 This is the Seven Locations' pedagogical completion. All "locations" demolished, Ānanda now faces a naked question: that which kept searching, kept pointing, kept standing back up after each refutation to point again — what is it?
 
-This is not a question P02 can answer. P02's function is **demolition** — stripping away what you mistake for mind. The next step is **revelation** — the Ten Demonstrations of Seeing (P03) will not ask where mind is, but directly display the seeing-nature that does not arise or perish with its objects.
+This is not a question P02 can answer. P02's function is **demolition** — stripping away what you mistake for mind. The next step is **revelation** — the Ten Demonstrations of Seeing (P03) do not ask where mind is, but directly display the seeing-nature that does not arise or perish with its objects.
 
 The demolition of the Seven Locations is the prerequisite for the revelation of the Ten Demonstrations. Without first clearing every false answer, the practitioner who encounters "seeing-nature" in the Ten Demonstrations would immediately place it inside some location — looping back to the first location all over again.
 

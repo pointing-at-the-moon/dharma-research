@@ -295,7 +295,7 @@ The reading proposed in §3.5 — that Samantabhadra is not a historical figure 
 
 ### 7.3  Paving the way for P11 / P12
 
-S8-P11 has already treated the unfolded correspondence of "Ten Great Vows × Ten Profound Gates" beneath the frame of the Ten Windows. S8-P10 here formally argues the grounding of the correspondence, the 84-year gap, and the correspondence table itself. S8-P12 will address the S8 series' final sealing — the reverse ingathering of the *Avataṃsaka*, as "framing final volume," back into the eight-series whole (Faith, Understanding, Practice, Questioning, Cutting, Illumination, Embrace, Manifestation). The place of S8-P10 in this trilogy is to lock the symmetric structure of "Total Vow facing Total Gate" from both cultivational and doctrinal ends at once.
+S8-P11 has already treated the unfolded correspondence of "Ten Great Vows × Ten Profound Gates" beneath the frame of the Ten Windows. S8-P10 here formally argues the grounding of the correspondence, the 84-year gap, and the correspondence table itself. S8-P12 addresses the S8 series' final sealing — the reverse ingathering of the *Avataṃsaka*, as "framing final volume," back into the eight-series whole (Faith, Understanding, Practice, Questioning, Cutting, Illumination, Embrace, Manifestation). The place of S8-P10 in this trilogy is to lock the symmetric structure of "Total Vow facing Total Gate" from both cultivational and doctrinal ends at once.
 
 ### 7.4  Sealing verse
 

@@ -342,7 +342,7 @@ The unfolding of the jífēi formula across specific sūtra objects — from "al
 
 The reward paradox of the merit comparisons — using a reward mechanism to dismantle reward mechanisms: is the merit comparison itself also a large-scale kōan? See S5-P05.
 
-AI as the kōan mirror of the digital age — AI holds all knowledge but possesses no realization, constituting a perfect mirror: the way you ask reveals your level. This topic will be developed in the S4 series.
+AI as the kōan mirror of the digital age — AI holds all knowledge but possesses no realization, constituting a perfect mirror: the way you ask reveals your level. This topic is developed in the S4 series.
 
 ---
 

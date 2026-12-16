@@ -353,7 +353,7 @@ Fifth, **transcending suffering is the natural output of illuminating insight.**
 
 Sixth, **the awakening circuit closes here.** Avalokiteśvara → deep practice → illuminating insight → transcending suffering → back to Avalokiteśvara. Self-mastery is the default state after the transformation of the basis. The endpoint is the starting point.
 
-This paper provides the "general account." Next, S2-P05 will proceed to the "detailed analysis" — *form is not different from emptiness, emptiness is not different from form* — examining aggregate by aggregate how prajñā illuminates the emptiness of each.
+This paper provides the "general account." Next, S2-P05 proceeds to the "detailed analysis" — *form is not different from emptiness, emptiness is not different from form* — examining aggregate by aggregate how prajñā illuminates the emptiness of each.
 
 ---
 

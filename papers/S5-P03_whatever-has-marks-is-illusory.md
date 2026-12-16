@@ -421,11 +421,11 @@ Fifth, Subhūti's "wrong answer" at §26 is among the sūtra's most exquisite pe
 
 ### 6.2 Open Questions
 
-"Dharma should still be let go of, how much more so non-dharma" (§6) — if even the Buddha's teaching is a mark, is paratantra, must be jífēi'd, where does the motivation to practice come from? The full pedagogical implications of the raft analogy will be developed in S5-P04.
+"Dharma should still be let go of, how much more so non-dharma" (§6) — if even the Buddha's teaching is a mark, is paratantra, must be jífēi'd, where does the motivation to practice come from? The full pedagogical implications of the raft analogy is developed in S5-P04.
 
-In the merit-comparison passages, "upholding four lines of verse surpasses giving seven treasures" — how can the merit of speech surpass the merit of material giving? This concerns the merit theory of the jífēi structure itself as a pedagogical device, to be developed in S5-P05.
+In the merit-comparison passages, "upholding four lines of verse surpasses giving seven treasures" — how can the merit of speech surpass the merit of material giving? This concerns the merit theory of the jífēi structure itself as a pedagogical device, developed in S5-P05.
 
-"Give rise to a mind that abides nowhere" (§10) — if all marks are illusory, where do you "abide"? The answer is not "abide in the illumination of illusoriness" (that would be another mark), but "non-abiding" itself. The simultaneity of non-abiding and giving rise to mind will be developed in S5-P06.
+"Give rise to a mind that abides nowhere" (§10) — if all marks are illusory, where do you "abide"? The answer is not "abide in the illumination of illusoriness" (that would be another mark), but "non-abiding" itself. The simultaneity of non-abiding and giving rise to mind is developed in S5-P06.
 
 ---
 

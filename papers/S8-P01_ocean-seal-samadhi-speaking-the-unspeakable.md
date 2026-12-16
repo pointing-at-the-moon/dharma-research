@@ -85,7 +85,7 @@ Section 5 (*Middle-Way Corrections*) addresses three pedagogical hazards directl
 
 Section 6 (*Practice-Gate Correspondence*) is the new structural element introduced for the entire S8 series. It maps the doctrinal object of the paper onto the bodily entry of the corresponding Samantabhadra vow—in this case, paying reverence and respect to the buddhas as the bodily realization of "simultaneous sufficiency."
 
-Section 7 (*Conclusion*) closes the paper and opens the question that will be taken up in P02.
+Section 7 (*Conclusion*) closes the paper and opens the question that is taken up in P02.
 
 We may begin.
 
@@ -265,7 +265,7 @@ Read this passage word by word.
 
 "*Like the great ocean, which raises waves in response to the wind: when the wind ceases, the ocean water becomes clear, and there is no image it does not manifest*"—the analogy. When the great ocean is whipped up by wind, its surface is in motion and cannot reflect external objects. When the wind stops, the water becomes clear, and the images of external objects appear simultaneously on its surface. Deluded thought is the wind. The water of the mind is the ocean. The images of external objects are "all images."
 
-These three lines—"the ocean-seal is the original awakening of suchness; when delusion is exhausted and the mind clears, all images appear simultaneously"—are the doctrinal anchor for the entire S8 series. The four methodological declarations developed in section 3 below all converge upon these three lines. Later papers, particularly P07 (the dedicated paper on the ocean-seal samādhi), will return to this definition repeatedly.
+These three lines—"the ocean-seal is the original awakening of suchness; when delusion is exhausted and the mind clears, all images appear simultaneously"—are the doctrinal anchor for the entire S8 series. The four methodological declarations developed in section 3 below all converge upon these three lines. Later papers, particularly P07 (the dedicated paper on the ocean-seal samādhi), return to this definition repeatedly.
 
 #### C.2 Fazang's *Wǔjiào zhāng*, Fascicle 4: The Internal Textual Evidence
 
@@ -289,7 +289,7 @@ In fascicle 1 of his *Huayan jing suishu yanyi chao* (T1736), the fourth Huayan 
 
 > "Now, on what samādhi does the speaking of this scripture depend? Upon the ocean-seal samādhi. 'Ocean-seal' is a metaphor; it receives its name from the metaphor. The detailed exposition will be given in the commentary on the *Xianshou Pin*. Here a brief description: the fragrant ocean is calm, settled, deep, and unmoving; the bodily forms of the four continents all bear imprints within it, as a seal imprints an object. Or again: like calm waves stretching ten thousand leagues under a cloudless sky, the constellations and stars and moon manifest themselves all at once, neither coming nor going, neither existing nor non-existing, neither one nor different. In the wisdom-ocean of the *Tathāgata*, the waves of the *vijñāna* do not arise; it is settled, clear, and at the limit of brightness."[^25]
 
-Chengguan's phrase "*the wisdom-ocean of the* Tathāgata*; the waves of the* vijñāna *do not arise*" is his distinctive contribution. He explicitly identifies the "ocean" of "ocean-seal" with the *wisdom-ocean of the* Tathāgata, and the condition for the "imprint" with "the waves of *vijñāna* do not arise." This reading will be unfolded in detail in P07 (the dedicated paper on the ocean-seal samādhi).
+Chengguan's phrase "*the wisdom-ocean of the* Tathāgata*; the waves of the* vijñāna *do not arise*" is his distinctive contribution. He explicitly identifies the "ocean" of "ocean-seal" with the *wisdom-ocean of the* Tathāgata, and the condition for the "imprint" with "the waves of *vijñāna* do not arise." This reading is unfolded in detail in P07 (the dedicated paper on the ocean-seal samādhi).
 
 This concludes section 2. The relationship among the three layers is: layer A demonstrates that the āgamas have already reserved lexical and ontological space for an ocean-seal-style "simultaneous imprint" capacity; layer B provides two direct definitions of the ocean-seal samādhi from the *Avataṃsaka* itself; layer C provides the core Huayan-school commentary on the ocean-seal samādhi. Section 3 below now enters the central work of this paper—unfolding the four methodological declarations and demonstrating how they converge upon the simultaneously sufficient structure of the ocean-seal samādhi.
 
@@ -382,7 +382,7 @@ Papers P01 through P10 of S8 correspond to Samantabhadra's ten great vows in the
 | P09 | Vow 9: Constantly accord with sentient beings | Manifestation of dharma through entrusting events |
 | P10 | Vow 10: Dedicate all universally | Differentiated formation of the ten time periods |
 
-P11 and P12 are meta-level exceptions. The full argument for the correspondence will be developed in P10's section 6 (practice-gate correspondence)—the doctrinal apex of S8, where each correspondence is argued one by one through doctrinal meshing, historical-causal investigation, and the reverse case. This paper only sets up the framework.
+P11 and P12 are meta-level exceptions. The full argument for the correspondence is developed in P10's section 6 (practice-gate correspondence)—the doctrinal apex of S8, where each correspondence is argued one by one through doctrinal meshing, historical-causal investigation, and the reverse case. This paper only sets up the framework.
 
 #### Why This Is Permissible
 
@@ -418,7 +418,7 @@ If Fazang had seen the ten great vows, he might himself have rearranged the ten 
 
 The thesis that "Samantabhadra's ten great vows and the ten mystery gates constitute the cultivation-realization face and the expository face of one and the same round-teaching structure, and may be placed in one-to-one correspondence" has not, so far as the present author is aware, been explicitly proposed by any Huayan patriarch. When Fazang established the ten mystery gates, the ten great vows did not yet exist; Chengguan worked extensively with the *Puxian xingyuan* but did not systematically correspond it with the ten gates; later Huayan masters (Zongmi, Ziyuan, Jingyuan, etc.) likewise do not appear to have made this argument.[^31]
 
-S8 makes this correspondence the *structure of the series itself*, and will formally argue it in the practice-gate correspondence section of P10. This is the Waken project's original scholarly contribution to Huayan studies. This paper only establishes the framework and does not argue the correspondence in detail.
+S8 makes this correspondence the *structure of the series itself*, and formally argues it in the practice-gate correspondence section of P10. This is the Waken project's original scholarly contribution to Huayan studies. This paper only establishes the framework and does not argue the correspondence in detail.
 
 ### 3.5 The Meshing of the Four Declarations: Why They All Converge upon the Ocean-Seal Samādhi
 
@@ -470,7 +470,7 @@ Reading the black hole event horizon together with the failure point is a heuris
 
 Physical models will be updated, revised, and replaced over time—general relativity may be superseded by a future theory of quantum gravity, and the concept of the event horizon may be modified. The failure point, however, does not depend on any specific physical theory. Its validity does not rely on the progress of physics; it depends on the structural fact that "a linear symbolic system cannot express a simultaneously sufficient structure."
 
-The foreshadowing of this section stops here. The full pairing of the black hole and Indra's net is reserved for S8-P06 (the Indra's net mystery gate paper), which will present, under the ⚠️ marker, a complete treatment of "why contemporary physical metaphors—black holes, the holographic universe, quantum entanglement—can help us understand Indra's net but cannot be reduced to Indra's net itself."
+The foreshadowing of this section stops here. The full pairing of the black hole and Indra's net is reserved for S8-P06 (the Indra's net mystery gate paper), which presents, under the ⚠️ marker, a complete treatment of "why contemporary physical metaphors—black holes, the holographic universe, quantum entanglement—can help us understand Indra's net but cannot be reduced to Indra's net itself."
 
 ---
 
@@ -562,7 +562,7 @@ Second, *the ten mystery gates as writing posture*—each paper in the S8 series
 
 Third, *the failure point convention*—every paper marks explicitly where language stops. Failure is not oversight; it is reverence. "Pointing at the moon" in S8 is not a brand slogan; it is a literal practice.
 
-Fourth, *the radicalization of "scripture first, treatise second" at the structural level*—papers P01 through P10 of S8 correspond to Samantabhadra's ten great vows (the order set out in the sūtra) rather than to the ten mystery gates (the order constructed by the patriarchs). When the sūtra's order meets the order constructed by the patriarchs, the former takes precedence. The one-to-one correspondence between the ten vows and the ten gates is the Waken project's original scholarly contribution to Huayan studies and will be formally argued in the practice-gate correspondence section of P10.
+Fourth, *the radicalization of "scripture first, treatise second" at the structural level*—papers P01 through P10 of S8 correspond to Samantabhadra's ten great vows (the order set out in the sūtra) rather than to the ten mystery gates (the order constructed by the patriarchs). When the sūtra's order meets the order constructed by the patriarchs, the former takes precedence. The one-to-one correspondence between the ten vows and the ten gates is the Waken project's original scholarly contribution to Huayan studies and is formally argued in the practice-gate correspondence section of P10.
 
 The four declarations are not four things but four faces of one thing, whose doctrinal basis is the ocean-seal samādhi defined by Fazang's thirteen characters in the *Wàngjìn huányuán guān*: "the original awakening of suchness; when delusion is exhausted and the mind clears, all images appear simultaneously." The correspondence between this paper and the simultaneously sufficient correspondence gate is established by Fazang himself in *Wǔjiào zhāng* fascicle four—the chain of "ocean-seal samādhi → simultaneously sufficient correspondence gate → paying reverence and respect to the buddhas" is not constructed by the present author but read out of Fazang's own text.
 
@@ -582,9 +582,9 @@ If yes, then all the readers of the S3 series would be belittled at the opening 
 
 If no, then what exactly is the relationship between beginning teaching and round teaching?
 
-S8-P02 will address this question. A preview of the answer: *Yogācāra is the highest-resolution map of human cognition accessible to humans; the* Avataṃsaka *is the description of the dharmadhātu in which that map is embedded*. They stand in a container relationship, not a hierarchical relationship. The beginning teaching preserves the upper limit of cognition attainable by humans; the round teaching describes the larger structure in which human cognition is embedded. The beginning teaching is not replaced by the round teaching; it is *placed* by the round teaching in its proper position.
+S8-P02 addresses this question. A preview of the answer: *Yogācāra is the highest-resolution map of human cognition accessible to humans; the* Avataṃsaka *is the description of the dharmadhātu in which that map is embedded*. They stand in a container relationship, not a hierarchical relationship. The beginning teaching preserves the upper limit of cognition attainable by humans; the round teaching describes the larger structure in which human cognition is embedded. The beginning teaching is not replaced by the round teaching; it is *placed* by the round teaching in its proper position.
 
-P02 will take "unobstructed wide and narrow freedom" as its mystery-gate posture, corresponding to Samantabhadra's second vow, "praising the *Tathāgatas*"—praising the *Tathāgatas* at the level of speech-karma is precisely the "unobstructed wide and narrow" that best corresponds to P02's beginning-teaching / round-teaching relation.
+P02 takes "unobstructed wide and narrow freedom" as its mystery-gate posture, corresponding to Samantabhadra's second vow, "praising the *Tathāgatas*"—praising the *Tathāgatas* at the level of speech-karma is precisely the "unobstructed wide and narrow" that best corresponds to P02's beginning-teaching / round-teaching relation.
 
 See you in the next paper.
 
@@ -649,11 +649,11 @@ The pen of this paper stops here.
 | Paper | Relation to This Paper |
 |---|---|
 | **S7-P12 From Star to Black Hole** | Direct predecessor: S7 closes with the *she-xian* dyad—the star is the *Lotus*'s speaking-to-humans; the black hole is the *Avataṃsaka*'s self-speaking as the dharmadhātu. The word "stepped back" at the opening of section 1 here directly carries forward the *she-xian* structure of S7-P12. |
-| **S8-P02 The Position of Yogācāra in the Five-Teaching Classification** | Direct successor: section 7.3's open question is handed to P02, which will take "unobstructed wide and narrow freedom" as its mystery-gate posture and argue the container relationship between Yogācāra (beginning teaching) and the *Avataṃsaka* (round teaching). |
+| **S8-P02 The Position of Yogācāra in the Five-Teaching Classification** | Direct successor: section 7.3's open question is handed to P02, which takes "unobstructed wide and narrow freedom" as its mystery-gate posture and argue the container relationship between Yogācāra (beginning teaching) and the *Avataṃsaka* (round teaching). |
 | **S8-P06 No Distance to Cross** | Cross-paper foreshadowing: section 4's reading of the black hole / event horizon / failure point is a sketch; the full development of the physical metaphor is reserved for P06. |
-| **S8-P07 Ocean-Seal Samādhi and Requesting the Buddhas to Abide in the World** | Shared thematic deepening: P07 will take "free placement of the subtle and refined" as its mystery-gate posture and carry the cultivation-theoretical depth of the ocean-seal samādhi. This paper and P07 share Fazang's thirteen-character definition in the *Wàngjìn huányuán guān* as their doctrinal anchor. |
-| **S8-P10 The Final Fascicle of the *Samantabhadra-caryā-praṇidhāna* and Dedicating All Universally: Eighty-Four Years Between Socket and Plug** | Formal structural argument: the "ten great vows = cultivation face of the ten mystery gates" original thesis declared in section 3.4 above will be formally argued in the practice-gate correspondence section of P10 through doctrinal meshing, historical-causal investigation, and the reverse case. |
-| **S8-P11 Ten Vows under Ten Windows** | Meta-level review: P11 will systematically review the structure of the ten mystery gates themselves, and the "ten mystery gates as writing posture" established in section 3.2 above will there be reflexively discussed. |
+| **S8-P07 Ocean-Seal Samādhi and Requesting the Buddhas to Abide in the World** | Shared thematic deepening: P07 takes "free placement of the subtle and refined" as its mystery-gate posture and carry the cultivation-theoretical depth of the ocean-seal samādhi. This paper and P07 share Fazang's thirteen-character definition in the *Wàngjìn huányuán guān* as their doctrinal anchor. |
+| **S8-P10 The Final Fascicle of the *Samantabhadra-caryā-praṇidhāna* and Dedicating All Universally: Eighty-Four Years Between Socket and Plug** | Formal structural argument: the "ten great vows = cultivation face of the ten mystery gates" original thesis declared in section 3.4 above is formally argued in the practice-gate correspondence section of P10 through doctrinal meshing, historical-causal investigation, and the reverse case. |
+| **S8-P11 Ten Vows under Ten Windows** | Meta-level review: P11 systematically reviews the structure of the ten mystery gates themselves, and the "ten mystery gates as writing posture" established in section 3.2 above is there reflexively discussed. |
 | **S1-P01 The Butterfly Effect of Initial Aspiration** | Cross-series resonance: "each bow is innumerable bows" in section 6's practice-gate correspondence and "exponential amplification of uncontaminated seeds" in S1-P01 are two faces of the same doctrinal point—the seed-structure of initial aspiration and the temporal structure of Samantabhadra's practices and vows are one in the *Avataṃsaka*'s "simultaneously sufficient." |
 
 ---
@@ -720,7 +720,7 @@ The pen of this paper stops here.
 
 [^30]: Fazang passed away in the first year of the Xiantian era of Tang Emperor Xuanzong (712); the forty-fascicle *Avataṃsaka* (T0293) was translated by Prajñā Tripiṭaka between the twelfth and fourteenth years of the Zhenyuan era of Tang Emperor Dezong (796–798). Temporally, Fazang could not have seen the complete text of the ten great vows in the closing fascicle of the *Puxian xingyuan pin*. This historical circumstance is one of the grounds of legitimacy for S8's realignment of the ten mystery gates with the ten great vows.
 
-[^31]: The thesis "Samantabhadra's ten great vows and the ten mystery gates constitute the cultivation-realization face and the expository face of one and the same round-teaching structure, and may be placed in one-to-one correspondence" has not, so far as the present author is aware, been explicitly proposed by any Huayan patriarch (Zhiyan, Fazang, Chengguan, Zongmi, Ziyuan, Jingyuan). The full correspondence argument will be unfolded in the practice-gate correspondence section of S8-P10 through doctrinal meshing, historical cause, and the reverse case—three layers.
+[^31]: The thesis "Samantabhadra's ten great vows and the ten mystery gates constitute the cultivation-realization face and the expository face of one and the same round-teaching structure, and may be placed in one-to-one correspondence" has not, so far as the present author is aware, been explicitly proposed by any Huayan patriarch (Zhiyan, Fazang, Chengguan, Zongmi, Ziyuan, Jingyuan). The full correspondence argument is unfolded in the practice-gate correspondence section of S8-P10 through doctrinal meshing, historical cause, and the reverse case—three layers.
 
 [^32]: *Dafangguang fo huayan jing* (40-fascicle), fascicle 40, closing *Puxian xingyuan pin*: "所有盡法界、虛空界，十方三世一切佛剎極微塵數諸佛世尊，我以普賢行願力故，起深信解，如對目前，悉以清淨身語意業，常修禮敬。一一佛所，皆現不可說不可說佛剎極微塵數身，一一身遍禮不可說不可說佛剎極微塵數佛" (translation given in main text). Taishō vol. 10, no. 293.
 
