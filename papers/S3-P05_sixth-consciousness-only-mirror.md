@@ -480,18 +480,18 @@ The precise Yogācāra positioning of S1-P06's "awareness as turning point" is n
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | This paper unfolds the sixth consciousness from the mind-dharmas; P01's trisvabhāva methodology pervades the analysis |
-| S3-P02 The Panorama of Eight Consciousnesses | This paper details the sixth consciousness within P02's three-transformation framework |
-| S3-P03 Ālaya-vijñāna: Hard Drive of Life | The ālaya holds the sixth consciousness's seeds (causal condition); current consciousness perfumes seeds back into the ālaya — a perfumation cycle |
-| S3-P04 Manas: The Invisible Ego | Manas is the sixth consciousness's faculty (dominant condition); manas's purity or defilement directly influences consciousness's basic orientation |
-| S3-P06 The First Five: Directness of Perception | The five take objects and pass them to consciousness for discrimination — this paper covers the "translator"; the next covers the "couriers" |
-| S3-P07 Omnipresent & Object-Specific Factors | This paper surveys consciousness's association with all 51 factors; P07 details the omnipresent five and object-specific five |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | This paper details the sixth consciousness within P02's three-transformation framework |
+| S3-P03 Ālaya-vijñāna: The Hard Drive of Life | The ālaya holds the sixth consciousness's seeds (causal condition); current consciousness perfumes seeds back into the ālaya — a perfumation cycle |
+| S3-P04 Manas-vijñāna: The Invisible Ego | Manas is the sixth consciousness's faculty (dominant condition); manas's purity or defilement directly influences consciousness's basic orientation |
+| S3-P06 The First Five Consciousnesses: Directness of Perception | The five take objects and pass them to consciousness for discrimination — this paper covers the "translator"; the next covers the "couriers" |
+| S3-P07 Omnipresent and Object-Specific Mental Factors: The Psychological Engine | This paper surveys consciousness's association with all 51 factors; P07 details the omnipresent five and object-specific five |
 | S3-P08 Wholesome Mental Factors | How wholesome factors associate with consciousness — detailed in P08 |
-| S3-P09 Root Afflictions | Discrimination-arisen vs. innate afflictions — expanded in P09 |
+| S3-P09 Root Afflictions and Indeterminates: The Engine of Saṃsāra | Discrimination-arisen vs. innate afflictions — expanded in P09 |
 | S3-P13 Unconditioned Dharmas | Wonderful contemplation wisdom is consciousness's ultimate transformation |
 | S3-P14 Transformation into Wisdom | Consciousness → wonderful contemplation wisdom is one of the four wisdoms; P14 integrates all four |
 | S1-P06 Awareness as Turning Point | "Awareness" precisely positioned as the sixth consciousness's reflexive observation of its own mental-factor activity |
 | S2-P03 Going Deep: Inward, Into the Formations | "Going deep" positioned as consciousness's deepening contemplation |
-| S2-P04 Illuminating Emptiness of Five Aggregates | "Illuminating" is executed by consciousness — the vijñāna-basis of prajñā contemplation |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates: An Insight Already Within | "Illuminating" is executed by consciousness — the vijñāna-basis of prajñā contemplation |
 
 ---
 

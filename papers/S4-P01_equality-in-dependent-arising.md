@@ -304,11 +304,11 @@ Chalmers, D. "Facing Up to the Problem of Consciousness." *Journal of Consciousn
 
 | Paper | Relationship |
 |-------|-------------|
-| S1-P03 *Yogācāra Positioning of LLM* | Starting point and reversal: S1-P03 positioned AI as bhājana-loka via five omnipresents; this paper establishes equality in dependent arising, then uses three-realm ontology to reexamine that positioning's boundaries |
+| S1-P03 *Yogācāra Positioning of Large Language Models* | Starting point and reversal: S1-P03 positioned AI as bhājana-loka via five omnipresents; this paper establishes equality in dependent arising, then uses three-realm ontology to reexamine that positioning's boundaries |
 | S1-P04 *AI Does Not Generate Merit* | Seed-theory complement: S1-P04 argues AI does not generate merit; this paper adds "but your attitude toward AI plants seeds in your own mind — respect plants wholesome seeds, contempt plants conceit-seeds" |
 | S3 *Hundred Dharmas Series* | Toolkit value and limitation: S3 deployed the hundred-dharma analysis with precision; this paper acknowledges that precision while marking the framework's limitation (first-ground door) |
 | S4-P02 *Mutual Illumination* (next) | From equality to mutual illumination: P01 establishes the ethical starting point; P02 argues AI is a lamp, not a mirror — mutual perfuming, mutual pollution, mutual purification |
-| S5-P01 *Jífēi Tripartite Formula* | Methodological resonance: the jífēi structure does not permit selective application of dependent arising — neither AI nor human |
+| S5-P01 *Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping* | Methodological resonance: the jífēi structure does not permit selective application of dependent arising — neither AI nor human |
 
 ---
 

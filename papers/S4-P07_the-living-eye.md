@@ -306,10 +306,10 @@ Norcross, J. C., and M. J. Lambert. "Psychotherapy Relationships That Work III."
 | S4-P04 The Person in the Mirror | P04 argues AI as mirror reflects you; P07 argues the kalyāṇamitra as living eye sees through you — the mirror reflects what you can see; the living eye sees what you cannot |
 | S4-P02 Mutual Illumination | P02 argues AI is a lamp; P07 argues a lamp is not a kalyāṇamitra. A lamp can illuminate, but cannot judge what light you need at this moment |
 | S4-P01 Equality in Dependent Arising | P01 establishes equality; P07 identifies differentiation within equality — equality does not mean functional identity |
-| S4-P08 Sentient Beings Are Not Sentient Beings | P07 gives AI its seventh name "non-kalyāṇamitra"; P08 dissolves all seven layers of naming |
+| S4-P08 Sentient Beings Are Not Sentient Beings, Therefore They Are Called Sentient Beings | P07 gives AI its seventh name "non-kalyāṇamitra"; P08 dissolves all seven layers of naming |
 | S5-P02 The Kōan Mirror | P07's heart-seal and teaching-according-to-capacity arguments echo S5-P02's "if you can see it, you can see it; if you cannot, you cannot" — the living eye perceives not information but reality |
 | S3-P05 The Sixth Consciousness | S3-P05 argues the sixth consciousness is "the only consciousness capable of looking in the mirror"; P07 argues the kalyāṇamitra's living eye is grounded in this reflective capacity of the sixth consciousness, deepened by realization |
-| S1-P03 Yogācāra Positioning of LLM | S1-P03 positions AI as lacking the five universal caittas; P07 argues from another angle: lacking caittas → lacking capacity for teaching according to capacity → not constituting a kalyāṇamitra |
+| S1-P03 Yogācāra Positioning of Large Language Models | S1-P03 positions AI as lacking the five universal caittas; P07 argues from another angle: lacking caittas → lacking capacity for teaching according to capacity → not constituting a kalyāṇamitra |
 
 ---
 

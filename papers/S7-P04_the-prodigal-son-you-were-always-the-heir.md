@@ -396,10 +396,10 @@ This paper does not cite modern secondary interpretive works.
 
 | Paper | Relation to the present paper |
 |---|---|
-| S2-P02 *Avalokiteśvara Awakening Loop* | §3.1 second test of the *Heart Sūtra* loop on a *Lotus* parable. The Prodigal Son's loop is fully executed by the father — an "externalization" of the originally internal loop. |
-| S6-P13 *Five Delusive Thinkings* | This paper extends S6-P13's "sudden in principle, gradual in phenomena" structural thesis. The "twenty years of removing excrement plus a single moment of recognizing the father" is the narrativized form of "gradual phenomena plus sudden principle." |
-| S7-P02 *One Great Cause and Open–Show–Awaken–Enter* | §3.1's loop verification is the application of S7-P02's "four-verb closed loop" to the Prodigal Son. |
-| S7-P03 *Burning House* | **Core dual and correction.** P03 handles "treating one as three" (cure for the power-seeker); P04 handles "treating three as one" (cure for the seeker of *śrāvaka* liberation). P03 found Madhyamaka–Yogācāra convergence; P04 finds divergence. §3.3 argues that this P03/P04 reversal discloses the issue-sensitivity of the Madhyamaka–Yogācāra relation. |
+| S2-P02 *Avalokiteśvara: The Four Links of the Awakening Loop* | §3.1 second test of the *Heart Sūtra* loop on a *Lotus* parable. The Prodigal Son's loop is fully executed by the father — an "externalization" of the originally internal loop. |
+| S6-P13 *The Five Delusive Thinkings and the Path to Cessation* | This paper extends S6-P13's "sudden in principle, gradual in phenomena" structural thesis. The "twenty years of removing excrement plus a single moment of recognizing the father" is the narrativized form of "gradual phenomena plus sudden principle." |
+| S7-P02 *The One Great Cause, the Four-Phase Awakening, and the Convergence of the Three Vehicles* | §3.1's loop verification is the application of S7-P02's "four-verb closed loop" to the Prodigal Son. |
+| S7-P03 *The Parable of the Burning House: The Father's Skillful Means and the Fire of the Three Realms* | **Core dual and correction.** P03 handles "treating one as three" (cure for the power-seeker); P04 handles "treating three as one" (cure for the seeker of *śrāvaka* liberation). P03 found Madhyamaka–Yogācāra convergence; P04 finds divergence. §3.3 argues that this P03/P04 reversal discloses the issue-sensitivity of the Madhyamaka–Yogācāra relation. |
 | S7-P05 The Parable of the Medicinal Herbs: One Rain, Differentiated Reception | The Prodigal Son handles "the inner turn of faith and understanding"; Medicinal Herbs will handle "the different effects of one teaching across capacities," pushing the lineage tension to a further level. |
 
 ---

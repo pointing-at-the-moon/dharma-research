@@ -453,12 +453,12 @@ This is the ultimate form of prajñā: illuminating everything, grasping nothing
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S2-P02 The Avalokiteśvara Awakening Loop | Establishes the practice subject → this paper uses the awakening loop as the starting point for eighteen-dhātu contemplation |
+| S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | Establishes the practice subject → this paper uses the awakening loop as the starting point for eighteen-dhātu contemplation |
 | S2-P03 Going Deep: Inward into the Formations | Prajñā methodology → eighteen-dhātu contemplation is the concrete deployment of deep prajñā |
-| S2-P05 Form Is Emptiness: Assembly Line of Suffering | Five-aggregate deconstruction → this paper continues with the twelve āyatanas and eighteen dhātus |
+| S2-P05 Form Is Emptiness: The Assembly Line of Suffering | Five-aggregate deconstruction → this paper continues with the twelve āyatanas and eighteen dhātus |
 | S2-P06 The True Mark of All Dharmas: This Mind Is Unborn and Unceasing | Six negations establish mind-nature → this paper uses mind-nature as the instrument, illuminating all eighteen dhātus as empty |
-| S1-P03 Yogācāra Positioning of LLM | The eight-consciousness system → this paper applies the eight-consciousness division of labor within the eighteen dhātus |
-| S5-P01 Diamond Prajñā: Jífēi Tripartite Formula | Kuiji's trisvabhāva mapping → methodological precedent for this paper's Superior Emptiness / As-Appropriate dialectic |
+| S1-P03 Yogācāra Positioning of Large Language Models | The eight-consciousness system → this paper applies the eight-consciousness division of labor within the eighteen dhātus |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | Kuiji's trisvabhāva mapping → methodological precedent for this paper's Superior Emptiness / As-Appropriate dialectic |
 | S2-P08 Ignorance as Perceptual Inversion | Eighteen dhātus deconstruct the structure of cognition → P08 asks why this structure traps you: ignorance |
 
 ---

@@ -321,15 +321,15 @@ The true mark of all dharmas is just so, originally so.[^12]
 
 | Cross-Reference Target | Position in This Paper | Linked Content |
 |---|---|---|
-| S7-P01 True Mark of All Dharmas · Ten Suchnesses | §1; closing line of §6.3 | P01's doctrinal bedrock and P12's closing line "the true mark of all dharmas is just so, originally so" form a head-tail inclusion |
-| S7-P02 Opening–Showing–Awakening–Entering | §2.2.1 | The Āgama "one path that purifies beings" → Lotus "one Buddha-vehicle" evolutionary line |
-| S7-P08 Non-Self-Existent Prophecy · Two Wings | §3.4 | Kuiji's Yogācāra-track reading and Pointing at the Moon's functional-duality reading are methodologically cognate |
-| S7-P09 Sadāparibhūta · Universal Reverence | §2.1.4 | Structural contrast between Samantabhadra's appearance and Sadāparibhūta's practice gate |
+| S7-P01 The True Mark of All Dharmas and the Ten Suchnesses | §1; closing line of §6.3 | P01's doctrinal bedrock and P12's closing line "the true mark of all dharmas is just so, originally so" form a head-tail inclusion |
+| S7-P02 The One Great Cause, the Four-Phase Awakening, and the Convergence of the Three Vehicles | §2.2.1 | The Āgama "one path that purifies beings" → Lotus "one Buddha-vehicle" evolutionary line |
+| S7-P08 Non-Self-Existent Prophecy Displayed at Both Ends: The Symmetrical Wings of the Devadatta Chapter and the Limits of a Seed-Reading | §3.4 | Kuiji's Yogācāra-track reading and Pointing at the Moon's functional-duality reading are methodologically cognate |
+| S7-P09 Sadāparibhūta Bodhisattva: The Universal Reverence Dharma-Gate and the Operationalization of Prediction | §2.1.4 | Structural contrast between Samantabhadra's appearance and Sadāparibhūta's practice gate |
 | S7-P11 Original Lifespan Without Measure | §2.1.1 | Longitudinal face of the stūpa (constant abiding of past Buddhas, in line with P11's remote original attainment) vs. lateral face (taken up by P12) (author's interpretation) |
 | S8-P01 Ocean Seal Samādhi and the Speaking of the Unspeakable | §2.3; §6.1 | Venue handoff gateway — the Avataṃsaka's opening "silent and unmoving" posture |
-| S8-P02 Three-Layer Container of Inception, Completion, Roundness | §3.4; §5 Correction Three | Full treatment of the side-by-side relation between functional-duality reading and hierarchical classification |
+| S8-P02 The Position of Yogācāra in the Five-Teaching Classification | §3.4; §5 Correction Three | Full treatment of the side-by-side relation between functional-duality reading and hierarchical classification |
 | S8 P03–P10 Ten Great Vows in Sequence | §2.4; §6.2 | Person handoff gateway — Samantabhadra's Ten Great Practice-Vows as the structural framework of the S8 series |
-| S8-P11 Ten Vows under the Ten Windows | §8 handoff table | Re-consolidation of Proposition Two in the final paper of S8 |
+| S8-P11 Ten Vows under Ten Windows | §8 handoff table | Re-consolidation of Proposition Two in the final paper of S8 |
 
 ## Pedagogical Hazards Cumulative Index
 

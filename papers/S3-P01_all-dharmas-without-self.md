@@ -425,11 +425,11 @@ S3's answer: **There are eight residents in the car, but none of them is the dri
 |-------|----------------------|
 | S1-P01 The Butterfly Effect of Initial Aspiration | S1-P01 asks "who is driving?"; S3-P01 begins to answer—the car has 100 parts, but no driver |
 | S1-P09 Preparing the Vessel | S1-P09 prepares the vessel; S3-P01 provides the toolkit—the Hundred Dharmas are the parts manual that follows the vessel |
-| S1-P10 The Thirty-Seven Factors of Awakening | S1-P10's thirty-seven factors are the methodology; S3's Hundred Dharmas are the object of that methodology—using the thirty-seven factors' awareness to examine the Hundred Dharmas |
+| S1-P10 The 37 Factors of Awakening: A Complete Methodology from 2500 Years Ago | S1-P10's thirty-seven factors are the methodology; S3's Hundred Dharmas are the object of that methodology—using the thirty-seven factors' awareness to examine the Hundred Dharmas |
 | S2-P03 Going Deep Inward into the Formations | S2-P03 illuminates the emptiness of the formations aggregate; S3-P01 disassembles it into 49 mental factors + 24 non-concurrent formations—from 1 aggregate to 73 dharmas |
 | S2-P04 Illuminating the Emptiness of the Five Aggregates | S2-P04 prajñā-observes emptiness + S3-P01 Yogācāra-observes existence = complementary. Prajñā illuminates the five aggregates as empty; Yogācāra unfolds the conditioned structure of the Hundred Dharmas |
 | S3-P02–P08 | This paper serves as the map for the entire series; subsequent papers explore each region in depth |
-| S5-P10 From Hundred Dharmas to Diamond (preview) | S3 constructs the toolkit → S5 tells you the toolkit is entirely dependent nature. The Hundred Dharmas are elevated from "real tools" to "illusory designations" |
+| S5-P10 From the Hundred Dharmas to the Diamond: Construction and Dimensional Ascent | S3 constructs the toolkit → S5 tells you the toolkit is entirely dependent nature. The Hundred Dharmas are elevated from "real tools" to "illusory designations" |
 
 ---
 

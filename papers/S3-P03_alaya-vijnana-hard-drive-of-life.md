@@ -419,13 +419,13 @@ This is the ālaya-vijñāna's most fundamental teaching: **Every thought you pl
 |-------|---------------------------|
 | S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | The five-category framework and trisvabhāva methodology; this paper deepens the eighth mind-dharma |
 | S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | The first transformation (初能變) is fully unpacked here; this paper is the deep-dive of P02's ālaya section |
-| S3-P04 Manas: The Invisible Ego | Manas takes the ālaya's cognitive aspect as its object — understanding the ālaya (this paper) is prerequisite for understanding manas (P04) |
-| S3-P07 Omnipresent & Object-Specific Factors | The ālaya associates only with the five omnipresent factors; P07 unfolds their complete doctrine |
+| S3-P04 Manas-vijñāna: The Invisible Ego | Manas takes the ālaya's cognitive aspect as its object — understanding the ālaya (this paper) is prerequisite for understanding manas (P04) |
+| S3-P07 Omnipresent and Object-Specific Mental Factors: The Psychological Engine | The ālaya associates only with the five omnipresent factors; P07 unfolds their complete doctrine |
 | S3-P11 Form-Dharmas: The World Projected by Mind | Collective/individual-specific seeds directly depend on the ālaya's "body and world" function |
 | S3-P13 Unconditioned Dharmas: The Destination of the Hundred Dharmas | Great mirror wisdom is the ālaya's ultimate transformation — P13 closes with the unconditioned dharmas; this paper previews the destination |
-| S1-P03 Yogācāra Positioning of LLM | S1-P03 argued AI lacks the full five omnipresent factors; this paper expounds the ālaya's five-omnipresent association — one deconstructs, one constructs |
+| S1-P03 Yogācāra Positioning of Large Language Models | S1-P03 argued AI lacks the full five omnipresent factors; this paper expounds the ālaya's five-omnipresent association — one deconstructs, one constructs |
 | S1-P04 AI Does Not Generate Merit | The consciousness-basis for karmic cause-and-effect — seed-perfumation is the precise mechanism of karma |
-| S2-P04 Illuminating Emptiness of Five Aggregates | Prajñā empties the five aggregates vs. ālaya holds seeds — what is empty is not the seeds but the imagined nature (parikalpita) grasped upon them |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates: An Insight Already Within | Prajñā empties the five aggregates vs. ālaya holds seeds — what is empty is not the seeds but the imagined nature (parikalpita) grasped upon them |
 
 ---
 

@@ -380,14 +380,14 @@ What hears has always been there.
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S6-P01 Introduction to the Śūraṅgama Sūtra | P01 established the three-concentric-circle framework; the twenty-five penetrations belong to the middle circle (practice methods). P01's preview of "select a faculty for perfect penetration" is fully developed here |
-| S6-P02 Seven Locations of the Mind | P02 demolished false locations of the mind; P05's "reverse hearing" is the positive practice instruction that follows demolition |
+| S6-P02 Seven Locations of Mind: What You Think Is Your Mind Isn't | P02 demolished false locations of the mind; P05's "reverse hearing" is the positive practice instruction that follows demolition |
 | S6-P03 Ten Demonstrations of Seeing | P03's "the seeing-nature does not perish with objects" corresponds in P05 to "the hearing-nature does not arise or cease with sound" (constant authenticity). Aniruddha appears in P05 as the representative of "penetration through sense-faculties" |
 | S6-P04 Four Categories and Seven Elements | P04 completed the theoretical proof (all dharmas are tathāgatagarbha). P05 transitions from theory to practice — "select a faculty" is the pivot from principle to method |
-| S6-P06 Three Gradual Stages and Dry Wisdom | P05 selects the door; P06 deploys the path after entering (removing contributory causes, excising the core nature, counteracting present karma) |
+| S6-P06 Three Gradual Stages and the Ground of Dry Wisdom: Purification Before Entering | P05 selects the door; P06 deploys the path after entering (removing contributory causes, excising the core nature, counteracting present karma) |
 | S5-P02 The Kōan Mirror | P05's "reverse the hearing to hear the self-nature" shares with P02 the core thesis of the knowing/realizing distinction |
-| S5-P01 The Jífēi Structure and Trisvabhāva | Avalokiteśvara's six-step progressive negation structurally parallels the Diamond Sūtra's jífēi formula — using the tool to deconstruct the tool |
-| S3-P05 The Sixth Consciousness: The Only One That Can Look in the Mirror | P05's operation of "reverse hearing" occurs within the sixth consciousness's observable range but points toward the hearing-nature that transcends it — an extension of the "audience-watcher" verse |
-| S2-P02 The Avalokiteśvara Awakening Loop | S2's Avalokiteśvara represents the fruit-perspective (already illuminated); S6-P05's Avalokiteśvara represents the causal-ground practice sequence |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | Avalokiteśvara's six-step progressive negation structurally parallels the Diamond Sūtra's jífēi formula — using the tool to deconstruct the tool |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | P05's operation of "reverse hearing" occurs within the sixth consciousness's observable range but points toward the hearing-nature that transcends it — an extension of the "audience-watcher" verse |
+| S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | S2's Avalokiteśvara represents the fruit-perspective (already illuminated); S6-P05's Avalokiteśvara represents the causal-ground practice sequence |
 | S1-P09 Preparing the Vessel | P05's criterion of "convenient for beginners" presupposes basic vessel-readiness — moral discipline, faith, and roots of good established through much learning |
 
 ---

@@ -271,12 +271,12 @@ This paper has demonstrated the positive path of skillful use. But does skillful
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S1-P03 Yogācāra Positioning of LLM | S1-P03 determined AI lacks ālayavijñāna; this paper demonstrates AI can still serve as adhipati-pratyaya — lacking hetu-pratyaya status does not equal lacking practice value |
+| S1-P03 Yogācāra Positioning of Large Language Models | S1-P03 determined AI lacks ālayavijñāna; this paper demonstrates AI can still serve as adhipati-pratyaya — lacking hetu-pratyaya status does not equal lacking practice value |
 | S1-P04 AI Does Not Generate Merit | Complementary pair: S1-P04 argues AI itself does not generate merit; this paper argues the practitioner who skillfully uses AI does — merit accrues to the person, not the tool |
-| S1-P05 Skillful Use of AI as Adhipati-pratyaya | S1-P05 established the basic adhipati-pratyaya framework; this paper deepens it through the double-layer structure of śruta-vāsanā and buddhānubhāva |
+| S1-P05 Skillful Use of AI as Adhipati-pratyaya to Accumulate Merit | S1-P05 established the basic adhipati-pratyaya framework; this paper deepens it through the double-layer structure of śruta-vāsanā and buddhānubhāva |
 | S4-P01 Equality in Dependent Arising | P01 establishes the premise of equality; this paper asks: given equality, how does one skillfully engage? |
-| S4-P02 Mutual Illumination: Two Lamps | P02 demonstrates mutual perfuming, contamination, and purification; this paper charts the positive path — how to steer mutual illumination toward purification rather than contamination |
-| S4-P03 Co-Practice: A Field Report | P03 provides empirical evidence of co-practice; this paper supplies the doctrinal framework of dharma-offering to explain the basis of co-practice |
+| S4-P02 Mutual Illumination: Two Lamps in the Material World | P02 demonstrates mutual perfuming, contamination, and purification; this paper charts the positive path — how to steer mutual illumination toward purification rather than contamination |
+| S4-P03 Co-Practice: A Field Report from the Pointing-at-the-Moon Project | P03 provides empirical evidence of co-practice; this paper supplies the doctrinal framework of dharma-offering to explain the basis of co-practice |
 | S4-P04 The Person in the Mirror | P04 reveals projection through the mirror; this paper responds constructively: after seeing, what do you do? |
 | S4-P05 The Projection of Manas | P05 demonstrates the Fourteen Undeclared and saddharmapratirūpaka risk; this paper offers the positive counter-strategy: the unity of upāya and prajñā |
 | **S4-P07 The Living Eye** (next) | This paper demonstrates the positive path of skillful use; P07 demonstrates the boundary — the living eye of the kalyāṇamitra is what no channel can provide |

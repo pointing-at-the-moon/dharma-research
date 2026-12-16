@@ -620,18 +620,18 @@ P10 will be the final paper of S5 — bridging the *Bǎifǎ* (Hundred Dharmas) t
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S5-P01 The *Jífēi* Formula and Trisvabhāva | P01 established the micro-framework (*jífēi* = trisvabhāva); P09's six similes are the ultimate macro-expansion of the *jífēi* structure: illusory negates parikalpita (non-existent), affirms paratantra (seemingly existent), and contemplating the illusory = gateway to pariniṣpanna |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | P01 established the micro-framework (*jífēi* = trisvabhāva); P09's six similes are the ultimate macro-expansion of the *jífēi* structure: illusory negates parikalpita (non-existent), affirms paratantra (seemingly existent), and contemplating the illusory = gateway to pariniṣpanna |
 | S5-P02 The Kōan Mirror | The six similes are a mirror: upon reading "all conditioned phenomena are like dreams and illusions," what do you think? "Nothing matters" = annihilationism; "I understand the illusory" = you have turned the illusory into a concept |
-| S5-P03 All Marks Are Illusory | P03 dismantled "marks" (particular); P09 dismantles "all conditioned phenomena" (universal). P03 was P09's overture |
-| S5-P04 Even the Dharma Should Be Relinquished | P04's raft-analogy: the teaching is illusory-yet-useful but must be released upon reaching the far shore. P09 is the cosmic-scale expansion of the raft: all conditioned phenomena are illusory — yet the illusory raft still ferries |
-| S5-P05 Merit Comparisons | §32 contains the sūtra's largest merit comparison (immeasurable asaṃkhyeya worlds of seven treasures). The six similes are the terminus and ultimate answer of the merit-comparison escalation arc |
-| S5-P06 Abide Nowhere and Give Rise to Mind | P06 teaches non-abiding (subjective face — how the mind dwells); P09 teaches contemplating the illusory (objective face — the nature of dharmas). They complement each other |
-| S5-P07 The Diamond Sūtra's Self-Reenactment | P07 positions §32 at the end of the second half — cutting dharma-attachment. Vasubandhu's "nine aspects of conditioned phenomena" provides the commentarial positioning for the six similes |
+| S5-P03 Whatever Has Marks Is Illusory: The Diamond Sūtra's First Cut | P03 dismantled "marks" (particular); P09 dismantles "all conditioned phenomena" (universal). P03 was P09's overture |
+| S5-P04 Dharma Should Still Be Let Go | P04's raft-analogy: the teaching is illusory-yet-useful but must be released upon reaching the far shore. P09 is the cosmic-scale expansion of the raft: all conditioned phenomena are illusory — yet the illusory raft still ferries |
+| S5-P05 The Pedagogical Arc of Merit Comparisons | §32 contains the sūtra's largest merit comparison (immeasurable asaṃkhyeya worlds of seven treasures). The six similes are the terminus and ultimate answer of the merit-comparison escalation arc |
+| S5-P06 Abiding Nowhere, Yet Giving Rise to the Mind | P06 teaches non-abiding (subjective face — how the mind dwells); P09 teaches contemplating the illusory (objective face — the nature of dharmas). They complement each other |
+| S5-P07 The Diamond Sūtra's Self-Replay | P07 positions §32 at the end of the second half — cutting dharma-attachment. Vasubandhu's "nine aspects of conditioned phenomena" provides the commentarial positioning for the six similes |
 | S5-P08 One Cannot See the Tathāgata Through Marks | P08 = particular negation (Tathāgata's marks); P09 = universal negation (all conditioned phenomena). P08→P09 = from negating the most concealed marks to negating everything |
 | S5-P10 From the Hundred Dharmas to the Diamond: Construction and Dimensional Ascent | P09 completes S5's cutting. P10 bridges S3→S5: the hundred dharmas' construction + the Diamond Sūtra's cutting = the illusory hundred dharmas remain the practitioner's map |
 | S3 Hundred Dharmas Series | The illusory-contemplation is the antidote for the hundred dharmas: S3 teaches precise classification of all dharmas; P09 says these classifications are all illusory — yet the classifications (paratantra) remain useful |
 | S2-P05 Form Is Emptiness | P09's illusory-contemplation is the Diamond Sūtra's unfolding of the Heart Sūtra's "form is emptiness": form (conditioned dharmas) = empty (like dreams and illusions) → emptiness is form (illusory-yet-real ≠ annihilation) |
-| S1-P02 Bodhicitta and Dharma-Flow | The dharma-body transcends the three times. P08 already reconnected. P09 further: the dharma-body is unconditioned — it falls outside the six similes' scope of negation, which targets "all conditioned phenomena" |
+| S1-P02 Initial Arising of Bodhicitta and Dharma-Flow | The dharma-body transcends the three times. P08 already reconnected. P09 further: the dharma-body is unconditioned — it falls outside the six similes' scope of negation, which targets "all conditioned phenomena" |
 
 ---
 

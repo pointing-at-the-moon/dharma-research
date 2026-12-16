@@ -392,9 +392,9 @@ The next time you pick up your smartphone, try observing: are you seeing the sma
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S2-P04 Illuminating the Emptiness of the Five Aggregates — An Insight Already Within | General account → detailed analysis: S2-P04 surveys the emptiness of the five aggregates from above; S2-P05 begins the aggregate-by-aggregate analysis starting from form |
-| S2-P03 Going Deep — Inward, into the Saṃskāra-skandha | The special position of volitional formations in the assembly line of suffering: prajñā sinking from perception into volitional formations is the critical depth of practice |
-| S2-P06 (preview) The Twelve Sense Bases and Eighteen Elements | The contact between faculty and object in S2-P05 will be expanded into a full analysis of the twelve sense bases in S2-P06 |
-| S1-P06 Awareness Is the Turning Point | Awareness at the moment of faculty-object contact = the critical function of attention (manaskāra) |
+| S2-P03 Going Deep: Inward, Into the Formations | The special position of volitional formations in the assembly line of suffering: prajñā sinking from perception into volitional formations is the critical depth of practice |
+| S2-P07 In Emptiness There Is No Form: Awareness of Sense-Bases, Objects, and Consciousness | The contact between faculty and object in S2-P05 is expanded into a full analysis of the twelve sense bases in S2-P07 |
+| S1-P06 Awareness as Turning Point | Awareness at the moment of faculty-object contact = the critical function of attention (manaskāra) |
 
 ---
 

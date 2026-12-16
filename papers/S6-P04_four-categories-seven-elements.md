@@ -395,11 +395,11 @@ The way home is not a single road. Twenty-five great ones each found their own d
 |-------|---------------------------|
 | S6-P02 Seven Locations of Mind | P02 destroys the mind's false locations → P04 subsumes all dharmas into tathāgatagarbha: progression from "the mind is not there" to "all dharmas are tathāgatagarbha" |
 | S6-P03 Ten Demonstrations of Seeing | P03's recursive question "Who is the one who realized you were seeing?" = P04's entry point; P03's "carrying delusion to reveal truth" → P04's "within appearance, precisely the nature" upgrade |
-| S6-P05 Twenty-Five Penetrations | P04's conclusion "knew, but has not yet come home" → P05 "the way home is not a single road" |
+| S6-P05 Twenty-Five Perfect Penetrations: The Door That Fits You | P04's conclusion "knew, but has not yet come home" → P05 "the way home is not a single road" |
 | S6-P08–P10 Fifty Skandha-Māras | P04's five-aggregate delusion typology (solid/insubstantial luminous/interpenetrating/hidden/inverted) = structural framework for P08–P10 |
-| S2-P04 Illuminating Emptiness of Five Aggregates | Prajñā "illuminated the emptiness of all five aggregates" = emptying parikalpita ↔ Śūraṅgama "five aggregates are originally tathāgatagarbha" = revealing pariniṣpanna |
-| S5-P01 Diamond Sūtra Jífēi Tripartite Formula | S5's *jífēi* dismantles attachment → S6's *shì míng* reveals the original face |
-| S3-P05 Sixth Consciousness: The Only Mirror-Gazer | The mind-faculty (mind-entrance) in the Śūraṅgama's perspective = fatigue-appearance upon the tathāgatagarbha; S3's analytical tools are themselves within the tathāgatagarbha |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates: An Insight Already Within | Prajñā "illuminated the emptiness of all five aggregates" = emptying parikalpita ↔ Śūraṅgama "five aggregates are originally tathāgatagarbha" = revealing pariniṣpanna |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | S5's *jífēi* dismantles attachment → S6's *shì míng* reveals the original face |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | The mind-faculty (mind-entrance) in the Śūraṅgama's perspective = fatigue-appearance upon the tathāgatagarbha; S3's analytical tools are themselves within the tathāgatagarbha |
 
 ---
 

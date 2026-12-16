@@ -261,7 +261,7 @@ This observation has bearing on the rest of S7. When we treat the conjured-city,
 
 S7-P03 on the burning house first tested the applicability of the S2-P02 Avalokiteśvara awakening loop (照見 → 省察 → 行深 → 度苦) on a Lotus parable, with affirmative results. S7-P04 on the prodigal son extended the verification. The present paper continues the test on the medicinal-herbs parable:
 
-| S2-P02 Heart Sūtra Loop | S7-P05 Medicinal Herbs Loop |
+| S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | S7-P05 Medicinal Herbs Loop |
 |---|---|
 | Illuminate (seeing the five aggregates as empty) | Observe capacities (observing beings' sharp and dull faculties) |
 | Reflect (reflecting on grasping) | Universal cover (great cloud covers the trichiliocosm) |
@@ -364,10 +364,10 @@ The next paper takes up the conjured city. The conjured city is an expedient nir
 
 | Paper | Relation to the present paper |
 |---|---|
-| S1-P04 *Ālaya-vijñāna and Seeds* | Background for Thesis Two's seed-theory. The divergence between functional and ontological *gotra* traces back to different interpretations of ālaya-vijñāna seeds. |
-| S2-P02 *Avalokiteśvara Awakening Loop* | The medicinal-herbs parable's "one rain → differentiated reception → differentiated growth" structure may be read as the awakening loop unfolded at the collective level. |
-| S7-P03 *Burning House* | **Core triad.** P03 treats "treating one as three" (cure for ordinary beings); P05 treats "treating three as one" (cure for Mahāyāna practitioners). Jizang's "three parables cure three diseases" unites both with the Prodigal Son into a triple unit. |
-| S7-P04 *Prodigal Son* | **Direct dual.** P04 corrects the śrāvaka's upward conflation; P05 corrects the Mahāyāna practitioner's downward erasure. The second and third parables in Vasubandhu's seven-parable system. This paper continues P04's methodological stance of "presenting divergence without feigning resolution." |
+| S1-P04 *AI Does Not Generate Merit* | Background for Thesis Two's seed-theory. The divergence between functional and ontological *gotra* traces back to different interpretations of ālaya-vijñāna seeds. |
+| S2-P02 *Avalokiteśvara: The Four Links of the Awakening Loop* | The medicinal-herbs parable's "one rain → differentiated reception → differentiated growth" structure may be read as the awakening loop unfolded at the collective level. |
+| S7-P03 *The Parable of the Burning House: The Father's Skillful Means and the Fire of the Three Realms* | **Core triad.** P03 treats "treating one as three" (cure for ordinary beings); P05 treats "treating three as one" (cure for Mahāyāna practitioners). Jizang's "three parables cure three diseases" unites both with the Prodigal Son into a triple unit. |
+| S7-P04 *The Parable of the Prodigal Son* | **Direct dual.** P04 corrects the śrāvaka's upward conflation; P05 corrects the Mahāyāna practitioner's downward erasure. The second and third parables in Vasubandhu's seven-parable system. This paper continues P04's methodological stance of "presenting divergence without feigning resolution." |
 | S7-P06 The Parable of the Conjured City | The medicinal-herbs parable establishes "capacity-differences are real" as a premise. The conjured-city parable will press the further question: how can an expedient nirvāṇa designed on the basis of those differences avoid being mere deception? |
 
 ---

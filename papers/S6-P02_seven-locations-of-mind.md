@@ -374,12 +374,12 @@ This is not rhetoric. It is the subject of the next paper.
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S6-P01 Introduction to the Śūraṅgama: The Practitioner's Diagnostic Mirror | P01 establishes the full sūtra framework and three-concentric-circle structure; P02 opens the inner circle's first pillar |
+| S6-P01 Introduction to the Śūraṅgama Sūtra: The Practitioner's Diagnostic Mirror | P01 establishes the full sūtra framework and three-concentric-circle structure; P02 opens the inner circle's first pillar |
 | S6-P03 Ten Demonstrations of Seeing: The Seeing-Nature Does Not Perish with Objects | P02 demolishes (Seven Locations strip the false mind) → P03 reveals (Ten Demonstrations display the seeing-nature). Demolition is the prerequisite for revelation |
 | S5-P02 The Kōan Mirror | P02's core tension of "knowing ≠ realizing" extends the kōan mirror methodology from S5-P02 |
-| S5-P10 Diamond Sūtra Series Conclusion | S5-P10's closing question — "Who is it that wields the Diamond Blade?" — is the entry point for P02's Seven Locations |
-| S3-P12 Dharmas Dissociated from Mind | S3-P12 demonstrates "direction" (diś) as conceptual designation → P02 applies this to expose the structural presupposition of the Seven Locations |
-| S3-P05 The Sixth Consciousness: The Only Mirror-Gazer | P02's four-aspect analysis resonates with S3-P05's Yogācāra reading of consciousness structure |
+| S5-P10 From the Hundred Dharmas to the Diamond: Construction and Dimensional Ascent | S5-P10's closing question — "Who is it that wields the Diamond Blade?" — is the entry point for P02's Seven Locations |
+| S3-P12 Non-Concurrent Formations: Conceptual Constructs | S3-P12 demonstrates "direction" (diś) as conceptual designation → P02 applies this to expose the structural presupposition of the Seven Locations |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | P02's four-aspect analysis resonates with S3-P05's Yogācāra reading of consciousness structure |
 | S2-P04 Illuminating the Emptiness of the Five Aggregates | S2's "illuminating" (照見) is fruition-stage language; S6-P02's "examining mind" is the causal-stage self-inspection |
 
 ---

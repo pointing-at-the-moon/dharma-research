@@ -376,7 +376,7 @@ The argument has unfolded in three layers: **textual fact** (the four-step closi
 
 - **P05 〈Rejoicing in Merit and Virtue and the Gate of Perfect-Luminous Host-Companion Completion〉**: §1.3, §3.2, §VI (Meghaśrī as First Abode as the concrete instance of "faith-consummation entering abodehood").
 - **P11 〈Ten Great Vows under Ten Windows〉**: §1.2 (the overall architecture of the Vow 9 × tenth-profound-gate pairing).
-- **P10 〈*Pǔ jiē huí xiàng* × The Gate of the Distinct Formation of the Ten Time-Periods Mutually Permeating〉**: §1.4, §VI (Vow 9 and Vow 10 as two phases of one act).
+- **S8-P10 〈The Final Fascicle of the *Samantabhadra-caryā-praṇidhāna* and Dedicating All Universally: Eighty-Four Years Between Socket and Plug〉**: §1.4, §VI (Vow 9 and Vow 10 as two phases of one act).
 
 ---
 

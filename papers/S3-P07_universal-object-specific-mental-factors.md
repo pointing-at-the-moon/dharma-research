@@ -787,16 +787,16 @@ Lazarus, R. S., and S. Folkman. *Stress, Appraisal, and Coping*. New York: Sprin
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S1-P06 Awareness as Turning Point | The attention mental factor (appropriate vs. inappropriate attention) receives its complete mental-factor theoretical basis here; "awareness is the turning point" = omnipresent factors provide the material + object-specifics provide the tools |
-| S2-P03 Going Deep into Formations | "Going deep inward into the formation aggregate" — formations = six bodies of volition = the volition mental factor; the feeling→craving breakpoint is fully developed here through the feeling mental factor |
-| S2-P04 Illuminating Emptiness of Five Aggregates | Feeling and perception aggregates developed here from the omnipresent-mental-factor perspective |
+| S2-P03 Going Deep: Inward, Into the Formations | "Going deep inward into the formation aggregate" — formations = six bodies of volition = the volition mental factor; the feeling→craving breakpoint is fully developed here through the feeling mental factor |
+| S2-P04 Illuminating the Emptiness of the Five Aggregates: An Insight Already Within | Feeling and perception aggregates developed here from the omnipresent-mental-factor perspective |
 | S2-P05 Form Is Emptiness | Contact→feeling→perception→volition = the microscopic mechanism of S2-P05's "assembly line of suffering" |
 | S2-P08 Ignorance as Perceptual Inversion | The feeling→craving→grasping→becoming chain developed here through the feeling mental factor; three feelings/three underlying tendencies = ignorance operating through feeling |
-| S3-P01 All Dharmas Without Self | The fifty-one mental factors' six-group classification developed here through omnipresent factors and object-specifics; the four universalities is this paper's core analytical tool |
+| S3-P01 All Dharmas Are Without Self: The Framework of the Hundred Dharmas | The fifty-one mental factors' six-group classification developed here through omnipresent factors and object-specifics; the four universalities is this paper's core analytical tool |
 | S3-P03 Ālaya-vijñāna | "Solely unobscured, five omnipresent factors" — eighth consciousness configuration developed here through four-group differences |
-| S3-P04 Manas | "Eight great, omnipresent factors, object-specific wisdom" — manas associating only with wisdom among the object-specifics, argued here |
-| S3-P05 Sixth Consciousness | "Associated factors fifty-one" — sixth consciousness's association with all factors, developed here from the omnipresent/object-specific perspective; "in activating body and speech, supreme" = volition and three karmas |
-| S3-P06 First Five | "Omnipresent factors, object-specifics, eleven wholesome…" — first five's thirty-four factors, developed here from the omnipresent/object-specific perspective |
-| S5-P01 Diamond Prajñā Tripartite Formula | "They are not omnipresent factors; they are named omnipresent factors" — S3's mental-factor framework will be deconstructed by S5's neither-negation formula |
+| S3-P04 Manas-vijñāna: The Invisible Ego | "Eight great, omnipresent factors, object-specific wisdom" — manas associating only with wisdom among the object-specifics, argued here |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | "Associated factors fifty-one" — sixth consciousness's association with all factors, developed here from the omnipresent/object-specific perspective; "in activating body and speech, supreme" = volition and three karmas |
+| S3-P06 The First Five Consciousnesses: Directness of Perception | "Omnipresent factors, object-specifics, eleven wholesome…" — first five's thirty-four factors, developed here from the omnipresent/object-specific perspective |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | "They are not omnipresent factors; they are named omnipresent factors" — S3's mental-factor framework will be deconstructed by S5's neither-negation formula |
 
 ---
 

@@ -415,12 +415,12 @@ This is why "deeply practicing prajñāpāramitā" is so critical. What you are 
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S2-P02 The Avalokiteśvara Awakening Loop | Establishes the practice subject → this paper continues the doctrinal pivot after "illumination" |
+| S2-P02 Avalokiteśvara: The Four Links of the Awakening Loop | Establishes the practice subject → this paper continues the doctrinal pivot after "illumination" |
 | S2-P03 Going Deep: Inward into the Formations | Prajñā methodology → the six negations are what deep prajñā reveals |
-| S2-P05 Form Is Emptiness: Assembly Line of Suffering | Completes five-aggregate deconstruction → this paper pivots from deconstruction to direct pointing |
-| S5-P01 Diamond Prajñā: Jífēi Tripartite Formula | Kuiji mapping vs. Pointing mapping → methodological precedent for the dual-path approach |
-| S1-P02 Bodhicitta and Dharma-Flow | Dharma body transcends the three times → doctrinal root of "no increase, no decrease" |
-| S2-P07 No Form in Emptiness | After establishing mind-nature → unfolds twelve sense-fields analysis |
+| S2-P05 Form Is Emptiness: The Assembly Line of Suffering | Completes five-aggregate deconstruction → this paper pivots from deconstruction to direct pointing |
+| S5-P01 Diamond Prajñā: The "Jífēi" Tripartite Formula as Trisvabhāva Mapping | Kuiji mapping vs. Pointing mapping → methodological precedent for the dual-path approach |
+| S1-P02 Initial Arising of Bodhicitta and Dharma-Flow | Dharma body transcends the three times → doctrinal root of "no increase, no decrease" |
+| S2-P07 In Emptiness There Is No Form: Awareness of Sense-Bases, Objects, and Consciousness | After establishing mind-nature → unfolds twelve sense-fields analysis |
 
 ---
 

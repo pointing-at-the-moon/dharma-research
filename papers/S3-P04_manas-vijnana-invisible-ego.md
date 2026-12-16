@@ -492,13 +492,13 @@ This upgrade cannot be completed by reading a paper. But knowing the architectur
 
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
-| S3-P02 Three Transformations: Panorama of Eight Consciousnesses | The second transformation is fully unfolded here; this paper is the deep-dive into P02's manas sector |
+| S3-P02 The Three Transformations: A Panorama of the Eight Consciousnesses | The second transformation is fully unfolded here; this paper is the deep-dive into P02's manas sector |
 | S3-P03 Ālaya-vijñāna: The Hard Drive of Life | Manas takes the ālaya's perceiving aspect as its object — P03 is the direct prerequisite; "sixth-eighth non-correspondence" seen from both ends |
-| S3-P05 The Sixth Consciousness: The Only Mirror | Manas is the sixth consciousness's cognitive root (basis for defilement and purity) — this paper analyzes the basis; P05 analyzes how the sixth operates upon it |
-| S3-P07 Omnipresent and Object-Specific Factors | Manas associates with five omnipresent factors and object-specific wisdom; P07 unfolds these mental factors in full |
-| S3-P09 Root Afflictions and Indeterminate Factors | Manas's four afflictions are a subset of the root afflictions; P09 unfolds the complete six root afflictions |
+| S3-P05 The Sixth Consciousness: The Only Mind That Can Look in the Mirror | Manas is the sixth consciousness's cognitive root (basis for defilement and purity) — this paper analyzes the basis; P05 analyzes how the sixth operates upon it |
+| S3-P07 Omnipresent and Object-Specific Mental Factors: The Psychological Engine | Manas associates with five omnipresent factors and object-specific wisdom; P07 unfolds these mental factors in full |
+| S3-P09 Root Afflictions and Indeterminates: The Engine of Saṃsāra | Manas's four afflictions are a subset of the root afflictions; P09 unfolds the complete six root afflictions |
 | S3-P10 Secondary Afflictions | Manas associates with eight major secondary afflictions; P10 unfolds all twenty secondary afflictions |
-| S3-P13 Unconditioned Dharmas: Endpoint of the Hundred | Equality wisdom is manas's ultimate transformation; P13 closes with unconditioned dharmas |
+| S3-P13 Unconditioned Dharmas: The Destination of the Hundred Dharmas | Equality wisdom is manas's ultimate transformation; P13 closes with unconditioned dharmas |
 | S3-P14 Transformation into Wisdom: Coming Home | The five transformation stages are introduced here; P14 completes the closure with the four wisdoms' full illumination |
 | S1-P06 Awareness as Turning Point | Awareness is the starting point of manas's transformation — S1-P06 analyzes attention and awareness; this paper argues awareness alone requires prolonged subsequent cultivation |
 | S1-P09 Preparing the Vessel | The loosening of manas's self-grasping is the core prerequisite for becoming a dharma-vessel |
