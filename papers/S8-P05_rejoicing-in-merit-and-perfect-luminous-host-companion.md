@@ -91,7 +91,7 @@ Faith, here, is not merely assent to a proposition; faith is the "source of the 
 
 #### 2.2.2. The "Tathāgata's Manifestation" Chapter: Bodhi Universally Imprints All Mental Activity
 
-The "Rulai chuxian" (Tathāgata's Manifestation) chapter of the *Eighty-fascicle Avataṃsaka* (T0279, fasc. 52) offers a definitional formulation of the Ocean-Seal Samādhi. Its full unfolding is reserved for S8-P07; the present paper takes only the sentence directly bearing on rejoicing: *as the ocean-seal manifests the bodies of beings, it is therefore called the great ocean; as bodhi universally imprints all mental activity, it is therefore called perfect awakening.*
+The "Rulai chuxian" (Tathāgata's Manifestation) chapter of the *Eighty-fascicle Avataṃsaka* (T0279, fasc. 52) offers a definitional formulation of the Ocean-Seal Samādhi. Its full unfolding is given in S8-P07; the present paper takes only the sentence directly bearing on rejoicing: *as the ocean-seal manifests the bodies of beings, it is therefore called the great ocean; as bodhi universally imprints all mental activity, it is therefore called perfect awakening.*
 
 The seven characters *bodhi universally imprints all mental activity* (菩提普印諸心行) are the pivot: **the substance of perfect awakening is bodhi's universal imprinting of all mental activity**.[^7] The mental activity of every sentient being — the wholesome mind of the practitioner of wholesome acts, the cultivating mind of the cultivator, the rejoicing mind of the rejoicer — is all simultaneously imprinted by bodhi. This lays the doctrinal seed for the dharmadhātu structure of rejoicing: the single thought of rejoicing is not isolated — within bodhi's universal imprinting, it arises simultaneously with all mental activity throughout the dharmadhātu.
 
@@ -254,7 +254,7 @@ We can now return to the three questions raised at the outset.
 
 ## IV. Position-by-Position Embracing: The Sequential and Interfused Gates
 
-The host-companion structure appears in Huayan's account of stage-sequence under two parallel registers — the **sequential gate** (*xíngbù mén* 行布門) and the **interfused gate** (*yuánróng mén* 圓融門). The present section establishes only the principle; the details of the fifty-two stages are reserved for S8-P09.
+The host-companion structure appears in Huayan's account of stage-sequence under two parallel registers — the **sequential gate** (*xíngbù mén* 行布門) and the **interfused gate** (*yuánróng mén* 圓融門). The present section establishes only the principle; the details of the fifty-two stages are treated in S8-P09.
 
 **The sequential gate**: Ten Faiths, Ten Abidings, Ten Practices, Ten Dedications, Ten Grounds, Equal Awakening, Marvelous Awakening — fifty-two stages ascending in sequence, each stage distinct, none to be skipped. This is "sequential array," and viewed from this angle the structure looks like a linear ladder.
 
