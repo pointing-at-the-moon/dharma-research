@@ -453,11 +453,11 @@ Construction and dimensional upgrade — S3's *Treatise on the Doors of the Hund
 | Paper | Relationship to This Paper |
 |-------|---------------------------|
 | S2-P01 The Heart Sūtra's Title as Teaching | The "title as teaching" analytical method: S5-P01 §1.0 inherits this approach to decode the three layers of "vajra" |
-| S5-P02 The Kōan Mirror — The Pedagogical Dimension of the Jífēi Formula (preview) | The jífēi formula is not merely an analyzable doctrinal formula; it is a mirror: how you read it exposes your depth of understanding of emptiness |
+| S5-P02 The Kōan Mirror: Pedagogical Architecture of the Diamond Sūtra and the Zhǐyuè Method | The jífēi formula is not merely an analyzable doctrinal formula; it is a mirror: how you read it exposes your depth of understanding of emptiness |
 | S5-P03 All Characteristics Are Illusory (preview) | Specific unfolding of the trisvabhāva mapping for the object "characteristics" |
 | S5-P05 The Reward Paradox of Merit Comparisons (preview) | The Diamond Sūtra's merit comparisons (seven treasures vs. four-line verse) and their interaction with the jífēi structure |
-| S5-P09 All Conditioned Phenomena Are Like Dreams (preview) | Specific unfolding of the trisvabhāva mapping for the object "conditioned phenomena" |
-| S5-P10 From the Hundred Dharmas to the Diamond Sūtra (preview) | S3 establishes a precise classification of one hundred dharmas; S5 tells you they are all paratantra — the toolkit undergoes dimensional upgrade |
+| S5-P09 All Conditioned Phenomena Are Like Dreams and Illusions | Specific unfolding of the trisvabhāva mapping for the object "conditioned phenomena" |
+| S5-P10 From the Hundred Dharmas to the Diamond: Construction and Dimensional Ascent | S3 establishes a precise classification of one hundred dharmas; S5 tells you they are all paratantra — the toolkit undergoes dimensional upgrade |
 | S3 Hundred Dharmas Series | The hundred-dharma classification system provides the foundation for this paper's paratantra (conventional designation) analysis |
 
 ---

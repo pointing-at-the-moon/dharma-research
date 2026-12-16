@@ -525,7 +525,7 @@ S5-P09 will analyze the §32 six similes — this paper has touched on the simil
 | S5-P03 Whatever Has Marks Is Illusory | The "marks" of merit (quantity, scale, comparison) are also illusory — but merit's "function" is the right use of paratantra |
 | S5-P04 Dharma Should Still Be Let Go | The merit comparisons' giving is a concrete case of the raft. Jewel-giving = right use of paratantra; clinging to merit = carrying the raft on land. §32 six similes = self-dismantling device, echoing the raft analogy's "reaching the shore and setting it down" |
 | S5-P07 The Diamond Sūtra's Self-Replay | P07's dual-layer structure positions the merit comparisons: first half uses external scales (afflictive obstruction), second half uses internal scales (cognitive obstruction). The merit comparisons are the dashboard measuring the sūtra's pedagogical progress |
-| S5-P06 Abiding Nowhere, Yet Giving Rise to Mind (preview) | §10's "giving without abiding in marks" is the heart-practice foundation of the merit comparisons; "non-abiding" is the daily operation of "not receiving merit" |
+| S5-P06 Abiding Nowhere, Yet Giving Rise to the Mind | §10's "giving without abiding in marks" is the heart-practice foundation of the merit comparisons; "non-abiding" is the daily operation of "not receiving merit" |
 | S5-P09 The Six Similes (preview) | §32 six similes are the merit comparisons' self-dismantling device and the sūtra's closure. P09 will unfold the similes' own doctrinal analysis |
 | S3 Hundred Dharmas Series | The *chanda* mental factor (one of five determinatives) and wholesome aspiration's theoretical foundation come from Yogācāra. S3 provides toolkit definitions; S5 unfolds their application in the Diamond Sūtra |
 
