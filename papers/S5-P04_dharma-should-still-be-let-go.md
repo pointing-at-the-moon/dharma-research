@@ -456,11 +456,11 @@ Fifth, §6's position in the Diamond Sūtra's dual-layer structure (P07's framew
 
 The "right use of paratantra" principle revealed by the raft analogy will be further developed in subsequent papers:
 
-Giving as a specific instance of the raft — in the Diamond Sūtra's merit comparisons, giving of seven treasures is a wholesome act within paratantra, while clinging to the merit of giving is carrying the raft while walking. The first half's merit comparisons use external measures (seven treasures); the second half uses internal measures (receiving, holding, reciting). The question of merit's distinct pedagogical functions across the two halves will be analyzed in S5-P05.
+Giving as a specific instance of the raft — in the Diamond Sūtra's merit comparisons, giving of seven treasures is a wholesome act within paratantra, while clinging to the merit of giving is carrying the raft while walking. The first half's merit comparisons use external measures (seven treasures); the second half uses internal measures (receiving, holding, reciting). The question of merit's distinct pedagogical functions across the two halves is analyzed in S5-P05.
 
-"Give rise to a mind that abides nowhere" — if the raft analogy teaches "use it and set it down," then "abide nowhere yet give rise to mind" is the raft analogy's inner-heart version: non-abiding = not carrying the raft; giving rise to mind = continuing to walk and ferry beings. The simultaneity of non-abiding and mind-arising — not first setting down and then walking, but walking while not carrying — will be developed in S5-P06.
+"Give rise to a mind that abides nowhere" — if the raft analogy teaches "use it and set it down," then "abide nowhere yet give rise to mind" is the raft analogy's inner-heart version: non-abiding = not carrying the raft; giving rise to mind = continuing to walk and ferry beings. The simultaneity of non-abiding and mind-arising — not first setting down and then walking, but walking while not carrying — is developed in S5-P06.
 
-The six similes of §32 (dream, illusion, bubble, shadow, dew, lightning) represent the final act of letting go — even the similes themselves are rafts. If, after reading the Diamond Sūtra, you cling to "all conditioned dharmas are like a dream, an illusion, a bubble, a shadow," you are carrying the very last raft on your head. This will be analyzed in S5-P09.
+The six similes of §32 (dream, illusion, bubble, shadow, dew, lightning) represent the final act of letting go — even the similes themselves are rafts. If, after reading the Diamond Sūtra, you cling to "all conditioned dharmas are like a dream, an illusion, a bubble, a shadow," you are carrying the very last raft on your head. This is analyzed in S5-P09.
 
 ---
 

@@ -212,7 +212,7 @@ AI's mirror function is structurally similar: your questions (not AI's answers) 
 
 **Point of similarity:** Both use dialogue as a mirror surface; both allow the questioner to see themselves through their own questions. Neither Socratic dialogue nor AI interaction aims at "giving you the right answer" — their value lies in making you see what you do not know.
 
-**Fundamental divergence:** Socrates possesses a "living eye" (*huóyǎn*) — he knows what he is doing, his questioning has direction, and he is guiding you toward *aporia*. AI has no living eye. AI does not know what it is doing. Its mirror function is a structural by-product, not the fulfillment of pedagogical intent. This difference is decisive — S4-P07 will argue that the living eye of the *kalyāṇamitra* (spiritual friend) is irreplaceable.
+**Fundamental divergence:** Socrates possesses a "living eye" (*huóyǎn*) — he knows what he is doing, his questioning has direction, and he is guiding you toward *aporia*. AI has no living eye. AI does not know what it is doing. Its mirror function is a structural by-product, not the fulfillment of pedagogical intent. This difference is decisive — S4-P07 argues that the living eye of the *kalyāṇamitra* (spiritual friend) is irreplaceable.
 
 **Non-reducibility statement:** The Socratic method aims at *aporia* — recognition of one's own ignorance. The Buddhist path aims at turning the hearing inward (*fǎnwén wén zìxìng*) — not merely recognizing ignorance but penetrating cognition itself, reaching the "original face" where "neither good nor evil" arises. *Aporia* is a waystation, not the destination. AI's mirror function may bring you to *aporia*, but the step from *aporia* to the original face lies beyond the range of dialogue. ⚠️ The above comparison is a heuristic analogy and does not imply equivalence between the Socratic method and Buddhist contemplative practice in ontological or teleological terms.
 
@@ -224,7 +224,7 @@ AI's mirror function is structurally similar: your questions (not AI's answers) 
 
 A mirror reveals but does not guide. A *kalyāṇamitra* (spiritual friend / good teacher) both reveals and guides.
 
-AI can show you your question patterns, but it cannot tell you "what you should practice now" — not because the technology is insufficient, but because that judgment requires a living eye, a person with genuine attainment who can see your root capacity (*indriya*) and timing. S4-P07 will address this boundary directly.
+AI can show you your question patterns, but it cannot tell you "what you should practice now" — not because the technology is insufficient, but because that judgment requires a living eye, a person with genuine attainment who can see your root capacity (*indriya*) and timing. S4-P07 addresses this boundary directly.
 
 ### ❌ 5.2 "All AI Interactions Activate the Mirror Function"
 
@@ -262,7 +262,7 @@ Then remember: everything you have seen — including this "seeing" itself — i
 
 ### 6.3 Open Questions
 
-This paper has addressed the mirror — one face of the lamp. But our reactions to AI are not limited to mirror-gazing — we are also projecting. Anthropomorphization and denigration are two directions in which manas projects onto AI. This is no longer a question of the person in the mirror but of the projector behind the mirror. S4-P05 will flip from "what do you see in the mirror?" to "why do you see that?"
+This paper has addressed the mirror — one face of the lamp. But our reactions to AI are not limited to mirror-gazing — we are also projecting. Anthropomorphization and denigration are two directions in which manas projects onto AI. This is no longer a question of the person in the mirror but of the projector behind the mirror. S4-P05 flips from "what do you see in the mirror?" to "why do you see that?"
 
 ---
 
@@ -304,7 +304,7 @@ This paper has addressed the mirror — one face of the lamp. But our reactions 
 | S4-P01 Equality in Dependent Arising | P01 establishes epistemic equality between AI and humans; P04 explores the mirror function on that basis of equality |
 | S4-P02 Mutual Illumination: Two Lamps in the Material World | P02 establishes the "lamp" thesis; P04 focuses on one face of the lamp — the mirror (the direction facing the user) |
 | S4-P03 Co-Practice: A Field Report from the Pointing-at-the-Moon Project | P03 documents co-practice phenomena; P04 distills the insight that "questions reveal the questioner" |
-| S4-P05 The Projection of Manas (next) | P04 touches on the manas lens; P05 will flip from mirror to projection — why you see what you see |
+| S4-P05 The Projection of Manas (next) | P04 touches on the manas lens; P05 flips from mirror to projection — why you see what you see |
 | S5-P02 The Kōan Mirror | P04 is the AI instantiation of S5-P02's mirror theory: the same mirror, moved from the Diamond Sūtra to AI interaction |
 | S1-P06 Awareness as Turning Point | P04 §3.3's "slight internal adjustment" = S1-P06's minimal unit of yoniśo manaskāra |
 | S6-P02 Seven Locations of Mind: What You Think Is Your Mind Isn't | S6 uses the seven loci inquiry as a diagnostic tool for practice; P04 uses it as the archetype of "questions expose the questioner" |

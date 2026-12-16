@@ -87,7 +87,7 @@ To foreshadow Proposition 2, consider a passage from the eighty-fascicle *Avata�
 
 > "Only in order to know the single true mark of all Buddha-dharmas does one practice vigorous effort."[^5]
 
-Equally relevant is the Avataṃsaka's characteristic statement of temporal mutual entry: "Entering all eons is not-an-eon; entering non-eons is all eons; entering all eons is a single thought-moment."[^6] The contrast is stark. The Lotus Sūtra presents the true mark of all dharmas through *ten parallel phrases*—a **radiative** description that unfolds multiple facets of reality for the hearer's reception. The Avataṃsaka presents the same reality through mutual entry—a **collapsive** description that compresses all facets back into a single density center. Both are truthful presentations of reality, but their pedagogical postures are entirely different. This contrast will be developed in full in S7-P12.
+Equally relevant is the Avataṃsaka's characteristic statement of temporal mutual entry: "Entering all eons is not-an-eon; entering non-eons is all eons; entering all eons is a single thought-moment."[^6] The contrast is stark. The Lotus Sūtra presents the true mark of all dharmas through *ten parallel phrases*—a **radiative** description that unfolds multiple facets of reality for the hearer's reception. The Avataṃsaka presents the same reality through mutual entry—a **collapsive** description that compresses all facets back into a single density center. Both are truthful presentations of reality, but their pedagogical postures are entirely different. This contrast is developed in full in S7-P12.
 
 ### 2.2 Commentarial Sources
 
@@ -168,7 +168,7 @@ This provides the śāstric foundation for a key claim advanced by the present p
 - If the receiver grasps the parable as substantially real (believing there is literally a burning house, literally three carts), this is **imagined grasping**.
 - If the receiver understands the parable as a dependently-arisen pedagogical medium (comprehending it as the Buddha's skillful arrangement), this constitutes **turning toward the perfected nature**.
 
-This structural principle forms the methodological backbone for the five parable papers S7-P03 through S7-P07, each of which will return to this pivot: the parable is dependent nature; the receiver's mode of reception determines whether it functions as defiled or purified dharma.
+This structural principle forms the methodological backbone for the five parable papers S7-P03 through S7-P07, each of which returns to this pivot: the parable is dependent nature; the receiver's mode of reception determines whether it functions as defiled or purified dharma.
 
 ---
 
@@ -363,7 +363,7 @@ This paper has returned from the Waken series' signature imprint—*zhūfǎ shí
 
 **Practice Guidance**: For the general practitioner, the three-register thesis has a concrete application. When encountering a passage or teaching on "the true mark of all dharmas," ask: *in which register is this speaking?* If the passage arouses faith and praises the Buddhas, it operates in the devotional register, and the appropriate response is faith and reverence. If the passage describes buddha-nature or explains the tathāgatagarbha, it operates in the ontological register, and the appropriate response is settling into recognition of the inner buddha-nature. If the passage analyzes cultivation steps or explains the interrelation of the three natures, it operates in the analytical register, and the appropriate response is attentive self-observation and transformational practice. The same "true mark of all dharmas," in different registers, offers different entry points for cultivation. This is the concrete expression of the Lotus Sūtra's "opening the provisional to reveal the real" as applied to daily practice.
 
-**Open Question**: The paper has established three complementary registers but leaves a deeper question: if Vasubandhu selected the devotional register, Jizang the ontological, and Kuiji the analytical, *which register should the Pointing-at-the-Moon project select?* The answer may be: as a research project spanning the AI era and the Dharma, Pointing-at-the-Moon must sustain all three registers simultaneously—the devotional register for Chinese-speaking practitioners over sixty-five, the ontological register for readers engaged with doctrinal depth, the analytical register for academic readers. This is not stylistic compromise but a faithful response to the "true mark of all dharmas" as a multi-register reality. This question will be reopened in S7-P12, "From Star to Black Hole," where the Lotus's radiative disclosure will be compared with the Avataṃsaka's "single true mark" (*yī shíxiàng*).
+**Open Question**: The paper has established three complementary registers but leaves a deeper question: if Vasubandhu selected the devotional register, Jizang the ontological, and Kuiji the analytical, *which register should the Pointing-at-the-Moon project select?* The answer may be: as a research project spanning the AI era and the Dharma, Pointing-at-the-Moon must sustain all three registers simultaneously—the devotional register for Chinese-speaking practitioners over sixty-five, the ontological register for readers engaged with doctrinal depth, the analytical register for academic readers. This is not stylistic compromise but a faithful response to the "true mark of all dharmas" as a multi-register reality. This question is reopened in S7-P12, "From Star to Black Hole," where the Lotus's radiative disclosure is compared with the Avataṃsaka's "single true mark" (*yī shíxiàng*).
 
 ---
 
@@ -419,11 +419,11 @@ This paper has returned from the Waken series' signature imprint—*zhūfǎ shí
 |-------|---------------------------|
 | Entire S1 series | The Pointing-at-the-Moon signature imprint "*zhūfǎ shíxiàng, běnlái rúshì*" originates in the Lotus Sūtra's Chapter 2; the present paper provides the canonical anchor for this signature. |
 | S1-P02, *Aspiration for Awakening and the Flow of Dharma* | Vasubandhu's "dharma-body equality" resonates with S1-P02's "dharma-body beyond the three times"; both emphasize the non-spatio-temporal character of the Buddhas' dharma-body. |
-| S2-P02, *Avalokiteśvara — The Awakening Loop* | The four-phase awakening loop articulated in S2-P02 is structurally parallel to the Lotus's "opening, showing, awakening, entering the Buddha's knowledge-vision." S7-P02 will develop this correspondence. |
+| S2-P02, *Avalokiteśvara — The Awakening Loop* | The four-phase awakening loop articulated in S2-P02 is structurally parallel to the Lotus's "opening, showing, awakening, entering the Buddha's knowledge-vision." S7-P02 develops this correspondence. |
 | Entire S3 series | The Yogācāra trisvabhāva toolkit constructed in S3 is the direct source of the analytical register in Proposition 1 of the present paper; Dharmapāla's passage on the dependent nature as pivot (Q11) is a shared foundation for S3 and S7. |
 | S5-P01, *The "Is-Not / Is-Called" Structure and Trisvabhāva* | S5-P01 maps the Diamond Sūtra's "is X, is-not X, is-called X" structure onto the three natures; the present paper maps the Lotus's "one vehicle" onto the three natures. Together they establish Pointing-at-the-Moon's methodological axis of "trisvabhāva readings of Mahāyāna sūtras." |
 | S7-P03 through S7-P07 | §3.5 of the present paper establishes the methodological principle that "the parable is a dependent-nature pedagogical manifestation," to be applied throughout the five parable papers. |
-| S7-P12, *From Star to Black Hole* | §2.1.4 of the present paper previews the "gathering-revealing dual" (Proposition 2); S7-P12 will develop the Lotus's radiative structure and the Avataṃsaka's collapsive structure in full. |
+| S7-P12, *From Star to Black Hole* | §2.1.4 of the present paper previews the "gathering-revealing dual" (Proposition 2); S7-P12 develops the Lotus's radiative structure and the Avataṃsaka's collapsive structure in full. |
 
 ---
 

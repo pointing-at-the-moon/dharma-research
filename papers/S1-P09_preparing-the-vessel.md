@@ -326,7 +326,7 @@ But if you want to go deeper — if you do not merely want to take a photo at th
 
 S1-P08 told you to stop seeking externally. [^19] This paper tells you: before you look inward, first confirm that your vessel can hold what you find.
 
-In the next paper (S1-P10), we will introduce the Buddha's most complete practice roadmap — the thirty-seven factors of awakening (saptatriṃśad-bodhipakṣa-dharmāḥ). [^20] But the prerequisite is: your vessel must be prepared first.
+In the next paper (S1-P10), we introduce the Buddha's most complete practice roadmap — the thirty-seven factors of awakening (saptatriṃśad-bodhipakṣa-dharmāḥ). [^20] But the prerequisite is: your vessel must be prepared first.
 
 Starting today, put down your phone for ten minutes.
 
@@ -403,7 +403,7 @@ See if you can do it.
 [^17]: Csikszentmihalyi, M. *Flow: The Psychology of Optimal Experience*. Harper & Row, 1990. Core of flow theory: the balance between challenge and skill.
 [^18]: *Saṃyukta Āgama* 《雜阿含經》, fascicle 24, sūtra 615, "the mind seeks externally, and then one must restrain it to seek the mind" (心於外求，然後制令求其心), *Taishō* vol. 2, No. 0099. See S1-P08 in this series for full discussion.
 [^19]: Shi Huijing 釋慧鏡, "Do Not Seek Outside — Take Refuge in Your Own Nature" (心不向外求——依止自性), Waken dharma-research, 2026.
-[^20]: The thirty-seven factors of awakening (saptatriṃśad-bodhipakṣa-dharmāḥ), the Buddha's most complete practice system, to be discussed in S1-P10 of this series.
+[^20]: The thirty-seven factors of awakening (saptatriṃśad-bodhipakṣa-dharmāḥ), the Buddha's most complete practice system, discussed in S1-P10 of this series.
 
 ---
 

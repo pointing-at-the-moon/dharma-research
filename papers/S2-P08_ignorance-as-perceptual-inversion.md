@@ -143,7 +143,7 @@ In his *Bore boluomiduo xinjing youzan* fascicle 2 (卷下), Kuiji develops a sy
 > 勝空者言，上無遠觀，下無近觀，此無獨覺隣近所觀，故契經言，為求獨覺者說應十二緣起法。又說，無明乃至老死唯有假名，自性空故今說為無。盡者，空也，空亦空故，說無無明盡乃至無老死盡。
 > "The Superior Emptiness position states: above, the distant contemplation [of the bodhisattva] is negated; below, the near contemplation [of the śrāvaka] is negated; here, the immediate contemplation of the pratyekabuddha is negated. Thus the sūtra says the twelve links of dependent origination are taught for those seeking pratyekabuddha-awakening. It further states: ignorance through aging-and-death are merely nominal designations; being empty of self-nature, they are now declared 'no.' 'Ending' means emptiness; emptiness too is empty, hence 'no ending of ignorance' through 'no ending of aging-and-death.'"[^10]
 
-This passage first locates the twelve links within the Heart Sūtra's structure — they correspond to the dharma contemplated by the pratyekabuddha. Śrāvakas contemplate the Four Noble Truths (to be treated in S2-P09), pratyekabuddhas contemplate the twelve links, bodhisattvas contemplate the emptiness of all dharmas. Prajñā's seeing transcends all three, so the objects contemplated by all three are "no" within prajñā.
+This passage first locates the twelve links within the Heart Sūtra's structure — they correspond to the dharma contemplated by the pratyekabuddha. Śrāvakas contemplate the Four Noble Truths (treated in S2-P09), pratyekabuddhas contemplate the twelve links, bodhisattvas contemplate the emptiness of all dharmas. Prajñā's seeing transcends all three, so the objects contemplated by all three are "no" within prajñā.
 
 Kuiji then develops the pivotal passage of his trisvabhāva analysis:
 

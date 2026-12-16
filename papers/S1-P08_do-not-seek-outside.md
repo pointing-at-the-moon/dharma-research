@@ -304,7 +304,7 @@ The person who does not know this is still looking outside.
 
 | Paper | Title | Relationship to This Paper |
 |-------|-------|---------------------------|
-| S1-P02 | First Arousing Bodhicitta and the Dharma Stream | A Dharma vessel must be pure—seeking externally fills it with craving (S1-P09 will elaborate) |
+| S1-P02 | First Arousing Bodhicitta and the Dharma Stream | A Dharma vessel must be pure—seeking externally fills it with craving (S1-P09 elaborates) |
 | S1-P06 | Awareness Is the Turning Point | Manaskāra enables awareness of seeking externally—**this paper argues why turning inward is necessary** |
 | S1-P07 | Deep into the Causal Chain | After turning inward, plant wholesome seeds for the future—the prerequisite is that you first stop seeking externally |
 

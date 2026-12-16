@@ -233,7 +233,7 @@ But a channel is still a channel. A channel can deliver water to your lips, but 
 
 The practical guidance for skillful use of AI reduces to three simple statements: approach AI with genuine questions (upāya), test AI's responses with prajñā (wisdom), and take what you have learned into actual practice (the first branch of dharma-offering).
 
-This paper has demonstrated the positive path of skillful use. But does skillful use have boundaries? Where are they? A channel can transmit the content of Dharma, but there is one thing a channel cannot give you — the living eye (*huó yǎn*) of a kalyāṇamitra. What is that? P07 will return to this question.
+This paper has demonstrated the positive path of skillful use. But does skillful use have boundaries? Where are they? A channel can transmit the content of Dharma, but there is one thing a channel cannot give you — the living eye (*huó yǎn*) of a kalyāṇamitra. What is that? P07 returns to this question.
 
 ---
 

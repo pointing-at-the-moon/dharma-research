@@ -104,7 +104,7 @@ This paper does not take sides. Instead, it asks a structural question: what doe
 
 ### 1.2 Position of This Paper
 
-This paper serves as the doctrinal foundation for the entire S5 series (The Cut: Diamond Sūtra). The nine subsequent papers — from "All Characteristics Are Illusory" (S5-P03) to "All Conditioned Phenomena Are Like Dreams" (S5-P09) — will all reference the trisvabhāva mapping framework established here.
+This paper serves as the doctrinal foundation for the entire S5 series (The Cut: Diamond Sūtra). The nine subsequent papers — from "All Characteristics Are Illusory" (S5-P03) to "All Conditioned Phenomena Are Like Dreams" (S5-P09) — all reference the trisvabhāva mapping framework established here.
 
 The companion paper S5-P02 addresses the Diamond Sūtra's kōan structure and pedagogical design; this paper focuses on the doctrinal argument. The relationship between the two mirrors the first and second layers of vajra: emptiness/structure and illumination/mirror.
 
@@ -405,9 +405,9 @@ The specific unfolding of the jífēi formula across different sūtra objects �
 
 A complete analysis of the kōan structure and mirror effect — the jífēi formula is not merely an analyzable doctrinal formula; it is a mirror: the way you read it exposes your depth of understanding of emptiness. This pedagogical dimension is detailed in S5-P02.
 
-The reward paradox of the merit comparisons — the Diamond Sūtra's recurring merit comparisons (seven treasures vs. four-line verse) and their interaction with the jífēi formula: is the reward mechanism itself a large-scale jífēi structure? This will be addressed in S5-P05.
+The reward paradox of the merit comparisons — the Diamond Sūtra's recurring merit comparisons (seven treasures vs. four-line verse) and their interaction with the jífēi formula: is the reward mechanism itself a large-scale jífēi structure? This is addressed in S5-P05.
 
-Construction and dimensional upgrade — S3's *Treatise on the Doors of the Hundred Dharmas* establishes a precise classification of one hundred dharmas; S5's Diamond Sūtra tells you they are all paratantra. This is not demolition but dimensional upgrade — the toolkit remains, but you no longer mistake the tools for real entities. The bridge from the Hundred Dharmas to the Diamond Sūtra will be completed in S5-P10.
+Construction and dimensional upgrade — S3's *Treatise on the Doors of the Hundred Dharmas* establishes a precise classification of one hundred dharmas; S5's Diamond Sūtra tells you they are all paratantra. This is not demolition but dimensional upgrade — the toolkit remains, but you no longer mistake the tools for real entities. The bridge from the Hundred Dharmas to the Diamond Sūtra is completed in S5-P10.
 
 ---
 

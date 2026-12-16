@@ -383,7 +383,7 @@ Loop-back to S2-P02: Avalokiteśvara established the practice subject — the st
 
 Loop-back to S2-P03: "Going deep" is the prajñā methodology of turning inward into the formations. The contemplation of the eighteen dhātus is precisely the concrete deployment of deep prajñā — not analyzing the world outwardly, but illuminating the structure of cognition itself from within.
 
-Forward to S2-P08: the eighteen dhātus have deconstructed the structure of cognition — how you know. The next question to pursue is: why does this structure trap you — why do you still suffer even knowing it is empty? The answer is avidyā (ignorance). "No ignorance, and no ending of ignorance" — the prajñā contemplation of the twelve nidānas will unfold in S2-P08.
+Forward to S2-P08: the eighteen dhātus have deconstructed the structure of cognition — how you know. The next question to pursue is: why does this structure trap you — why do you still suffer even knowing it is empty? The answer is avidyā (ignorance). "No ignorance, and no ending of ignorance" — the prajñā contemplation of the twelve nidānas unfolds in S2-P08.
 
 ### 6.3 Direction for Practice
 

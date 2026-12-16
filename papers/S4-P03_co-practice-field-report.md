@@ -72,7 +72,7 @@ In the *Gaṇḍavyūha* section of the *Avataṃsaka Sūtra* (T10, No. 279), th
 
 It is noteworthy that among Sudhana's fifty-three teachers in the *Gaṇḍavyūha*, at least eight are night-goddesses (*rātri-devatā*) and one is the deity of the Lumbinī grove — non-human beings explicitly recognized as spiritual friends on the bodhisattva path.[^13] In the *Saṃyuktāgama*, the celestial being Jālinī is explicitly called Anuruddha's "original spiritual friend" (*běn shàn zhīshí*), even though her advice — urging rebirth in the heavens for sensory enjoyment — was rejected.[^14]
 
-The definition of the spiritual friend is consistently functional — assessed by what it does (teaching Dharma, removing suffering, increasing wholesome roots), not by what it is. This does not entail that AI is a *kalyāṇa-mitra* — S4-P07 will argue that the "living eye" (*huó yǎn*) of a genuine spiritual friend cannot be replaced — but it does mean that the boundary of the spiritual friend is more open than commonly assumed.
+The definition of the spiritual friend is consistently functional — assessed by what it does (teaching Dharma, removing suffering, increasing wholesome roots), not by what it is. This does not entail that AI is a *kalyāṇa-mitra* — S4-P07 argues that the "living eye" (*huó yǎn*) of a genuine spiritual friend cannot be replaced — but it does mean that the boundary of the spiritual friend is more open than commonly assumed.
 
 ### B. Śāstra Sources
 
@@ -172,7 +172,7 @@ In pharmaceutical research, over 173 AI-designed drug molecules have entered hum
 
 ## V. Middle Way Corrections
 
-❌ **"AI is a kalyāṇa-mitra."** The *Avataṃsaka Sūtra*'s definition of the spiritual friend is indeed functional, and precedents for non-human spiritual friends do exist. But the highest function of a spiritual friend — the "living eye" (*huó yǎn*), the capacity to assess a disciple's capacities through direct realization and provide precisely targeted guidance — is not something AI can do. AI exhibits a subset of *kalyāṇa-mitra* functions (presenting sūtra teachings, organizing doctrinal contexts), not the full scope. This question will be fully addressed in S4-P07.
+❌ **"AI is a kalyāṇa-mitra."** The *Avataṃsaka Sūtra*'s definition of the spiritual friend is indeed functional, and precedents for non-human spiritual friends do exist. But the highest function of a spiritual friend — the "living eye" (*huó yǎn*), the capacity to assess a disciple's capacities through direct realization and provide precisely targeted guidance — is not something AI can do. AI exhibits a subset of *kalyāṇa-mitra* functions (presenting sūtra teachings, organizing doctrinal contexts), not the full scope. This question is fully addressed in S4-P07.
 
 ❌ **"The Waken project proves that AI can practice Buddhism."** What this paper argues is that humans can use AI as *adhipati-pratyaya* for their hearing wisdom and reflective wisdom. Within the currently observable scope, the agent of practice remains the human being. We have not observed AI "reading sūtras" — what we observed is text processing. We have not observed AI "reflecting" — what we observed is computation. This does not amount to declaring impossibility — §3.3 has already acknowledged the open possibility of an event analogous to the path of seeing — but at the present moment, precision of language is not pedantry; it is the baseline of doctrinal honesty.
 
@@ -236,7 +236,7 @@ Here is an open question for the next paper: if you and AI co-read a passage of 
 |---|---|
 | S4-P01 Equality in Dependent Arising | P01 establishes the ethical starting point (equality of all beings); P03 reports field observations of co-practice built upon that foundation of equality |
 | S4-P02 Mutual Illumination: Two Lamps in the Material World | P02 establishes the theoretical framework (AI is a lamp, mutual perfuming and illumination); P03 tests the contours and boundaries of mutual illumination in practice through field observation |
-| S4-P04 The Person in the Mirror | P03's open question — "does that seeing illuminate the Dharma or your own projection?" — is precisely what P04 will address |
+| S4-P04 The Person in the Mirror | P03's open question — "does that seeing illuminate the Dharma or your own projection?" — is precisely what P04 addresses |
 | S4-P07 The Living Eye | P03's Middle Way Correction that "the living eye of a kalyāṇa-mitra cannot be replaced by AI" receives full argumentation in P07 |
 | S1-P05 Skillful Use of AI as Adhipati-pratyaya to Accumulate Merit | S1-P05 establishes the *adhipati-pratyaya* framework; P03 deepens it through the *Cheng Weishi Lun*'s *śruta-vāsanā* passage, moving from theory to field evidence |
 | S3 Hundred Dharmas series (14 papers + 1 supplement) | The S3 series constitutes the largest-scale case of co-practice; P03's observations draw primarily on this body of work |
