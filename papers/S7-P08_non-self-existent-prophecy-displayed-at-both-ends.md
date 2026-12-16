@@ -309,7 +309,7 @@ We return to the thread left dangling at the end of S7-P02: the true touchstone 
 
 The formulation adopted by this paper — "*non-self-existent prophecy displayed at both ends*" — is a terminological revision responding to Jizang's Madhyamaka warning (§V) and is, simultaneously, the simplest possible description of the Devadatta Chapter's actual structure. It asserts no "limit" (for under Madhyamaka scrutiny "limit" is *prapañca*); it asserts only a structural fact: **a single prophecy-event has two symmetrical display-faces, belonging to two distinct theoretical tracks, which first converge in this event**.
 
-Following the present paper, the S7 series will proceed to the treatment of the *Encouragement to Uphold* and *Peaceful Conduct* chapters (S7-P09). If the Devadatta Chapter addresses the structural question of "whether prophecy can accommodate the two ends," then *Encouragement to Uphold* will address the practical question of "how the upholder of the sūtra carries the weight of those two ends through time." The formal analysis of prophecy theory must now be brought to ground in the temporality of sūtra-upholding practice.
+Following the present paper, the S7 series proceeds to the treatment of the *Bodhisattva Never-Disparaging* chapter (S7-P09). If the Devadatta Chapter addresses the structural question of "whether prophecy can accommodate the two ends," then the *Bodhisattva Never-Disparaging* chapter addresses the practical question of "how prophecy turns into action." The formal analysis of prophecy theory must be brought to ground in the practice of universal reverence.
 
 ---
 
@@ -349,17 +349,17 @@ This paper does not rely on modern secondary scholarship for its citations. All 
 | Section of This Paper | Related Paper | Doctrinal Link |
 |---|---|---|
 | §0 Opening | S7-P02 *huì-sān-guī-yī* | The present paper picks up the thread left dangling by P02: the true touchstone of "three returning to one" lies not in *śrāvaka* prophecies but at the two ends of extreme evil and extreme weakness |
-| §I Documentary Triangle | S7-P07 Garment-Jewel / Topknot-Jewel | P07 foreshadowed that "prophecy presupposes originally-present seeds"; the present paper recovers the original configuration of the Devadatta Chapter through the documentary triangle |
+| §I Documentary Triangle | S7-P07 The Robe-Jewel and the Topknot-Jewel: Two Modes of the Intrinsic Treasure | P07 foreshadowed that "prophecy presupposes originally-present seeds"; the present paper recovers the original configuration of the Devadatta Chapter through the documentary triangle |
 | §II Āgama Prophecy Grammar | S7-P01 *upāya-kauśalya* | P01 addressed continuity between the *Lotus* and the Āgama; the present paper quantifies this as 95% continuity / 5% break-point |
-| §III Vasubandhu → Kuiji Yogācāra Confluence | S7-P05 Medicinal-Herbs Parable | P05 deployed Vasubandhu's seven-pride system; the present paper deploys Vasubandhu's six-prophecy-loci system and extends it to Kuiji's *Xuánzàn* |
+| §III Vasubandhu → Kuiji Yogācāra Confluence | S7-P05 The Parable of the Medicinal Herbs: One Rain, Differentiated Reception | P05 deployed Vasubandhu's seven-pride system; the present paper deploys Vasubandhu's six-prophecy-loci system and extends it to Kuiji's *Xuánzàn* |
 | §III Seed-Statement | S3 *Baifa mingmen* series | The Yogācāra theory of seeds was systematically unfolded in S3; the present paper is its speech-act-pragmatic application to *Lotus* prophecy |
-| §IV Zhiyi Perfect Teaching | S7-P06 Illusory City | The "expedient/real" dialectic of P06 and Zhiyi's "transforming poison into medicine" metaphor in §IV both belong to Tiantai's perfect-teaching grammar |
+| §IV Zhiyi Perfect Teaching | S7-P06 The Parable of the Conjured City | The "expedient/real" dialectic of P06 and Zhiyi's "transforming poison into medicine" metaphor in §IV both belong to Tiantai's perfect-teaching grammar |
 | §V Madhyamaka Warning | S5 *Vajracchedikā* series | The Madhyamaka tetralemma of S5 is invoked in §V.1 to prevent seed-language from being ontologized |
 | §VI Dual-Track Confluence | S7-P01, P02 (retrospective revision pending) | The present paper formally upgrades S7 Thesis I to "dual-track *tathāgatagarbha* + Yogācāra confluence"; the thesis-statements of P01 and P02 will be revised accordingly |
 | §VI *Mahāparinirvāṇa* Parallel | S6 *Śūraṅgama* series | S6's "seven-place investigation of mind" in the *Śūraṅgama* and the *Mahāparinirvāṇa*'s *tathāgatagarbha* doctrine belong to the same *dharmakāya*-equality track |
-| §VII *Vinaya* Triple Sealing | S7-P03 Burning House | P03's *upāya* doctrine and the present paper's *Vinaya* contrast jointly point to the structural necessity of "*upāya* without obstruction" |
+| §VII *Vinaya* Triple Sealing | S7-P03 The Parable of the Burning House: The Father's Skillful Means and the Fire of the Three Realms | P03's *upāya* doctrine and the present paper's *Vinaya* contrast jointly point to the structural necessity of "*upāya* without obstruction" |
 | §VIII Middle-Way Corrections | S2 *Prajñāpāramitā* series | All four corrections appeal to the simultaneous co-validity of the two-layer structure, echoing the two-truths framework of S2 |
-| Conclusion | S7-P09 *Encouragement to Uphold* (pending) | Formal analysis of prophecy (present paper) → temporality of sūtra-upholding practice (P09): from structural question to practical question |
+| Conclusion | S7-P09 Sadāparibhūta Bodhisattva: The Universal Reverence Dharma-Gate and the Operationalization of Prediction | Formal analysis of prophecy (present paper) → the operationalization of prophecy (P09): from structural question to practical question |
 
 ---
 
