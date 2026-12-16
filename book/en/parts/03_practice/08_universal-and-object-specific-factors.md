@@ -12,7 +12,7 @@ First, a map of the whole, so you know where this chapter sits:
 
 - **The five omnipresent factors**: contact, attention, feeling, perception, volition—**present in every moment**. This chapter.
 - **The five object-specifics**: desire, resolve, mindfulness, concentration, discerning wisdom—**arising only under conditions**. This chapter.
-- **The eleven wholesome factors**: trust, vigor, shame, dread-of-blame… the fuel that turns the mind in a wholesome direction. 3.9.
+- **The eleven wholesome factors**: faith, vigor, shame, dread-of-blame… the fuel that turns the mind in a wholesome direction. 3.9.
 - **The six root afflictions**: greed, hatred, delusion, conceit, doubt, bad view—the engine of saṃsāra. 3.10.
 - **The twenty secondary afflictions**: the various secondary defilements that branch off from the root afflictions. 3.11.
 - **The four indeterminates**: regret, sleep, applied-thought, sustained-thought—undecided as to wholesome or unwholesome, depending on the situation. Handled together with 3.10.
@@ -107,4 +107,4 @@ Now we have both the engine and the steering wheel. The engine is the five omnip
 
 But one thing is still missing: **fuel**.
 
-The steering wheel knows to turn toward the wholesome, and the engine has power—but where does the positive drive come from that keeps this car moving steadily toward liberation? —From **the eleven wholesome factors**. Trust, vigor, shame, dread-of-blame, non-greed, non-hatred, non-delusion, pliancy, non-heedlessness, equanimity-of-formations, non-harming. In the next chapter, we open this group.
+The steering wheel knows to turn toward the wholesome, and the engine has power—but where does the positive drive come from that keeps this car moving steadily toward liberation? —From **the eleven wholesome factors**. Faith, vigor, shame, dread-of-blame, non-greed, non-hatred, non-delusion, pliancy, non-heedlessness, equanimity-of-formations, non-harming. In the next chapter, we open this group.
