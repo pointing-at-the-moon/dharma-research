@@ -657,8 +657,6 @@ The unconditioned of space: a designation of the absence of obstruction by form�
 
 The first five each have their context: space describes spatial non-obstruction, cessation-through-discrimination describes practice-based liberation, cessation-not-through-discrimination describes the absence of conditions, the unconditioned of the imperturbable describes the equanimity of deep absorption, and the cessation of perception and feeling describes the stilling of the attainment of cessation. Suchness unconditioned does not describe any particular "state"—it is the "real nature" of all of these.
 
-The twofold exclusion in fascicle 9 of the *Cheng Weishi Lun* confirms this once more: the real nature of consciousness-only = excluding the false (not the thoroughly imagined) + excluding the conventional (not the other-dependent) = the perfectly accomplished nature = suchness.
-
 The *Pañcaskandhaka* defines suchness as "dharma-nature, dharma-selflessness."[^81] The *Samuccaya* reveals its multiple facets through seven questions—selflessness, emptiness, signlessness, ultimate reality, supreme meaning, dharma-realm. The *Yogācārabhūmi* confirms: "Because it is of one flavor in all places, the perfectly accomplished nature has no established distinctions of category or number."
 
 The *Cheng Weishi Lun*'s classification brings this panorama to full integration: among the six unconditioned dharmas, the first five are "provisionally established"—different meanings designated upon suchness; the sixth, suchness unconditioned, is the sole real nature—as the treatise's verse puts it, "it is also suchness … it is the real nature of consciousness-only."
@@ -666,12 +664,6 @@ The *Cheng Weishi Lun*'s classification brings this panorama to full integration
 An analogy: suchness is like white light; the first five unconditioned dharmas are like the different colors refracted when white light passes through different prisms. The unconditioned of space is white light's manifestation at "the absence of form," cessation-through-discrimination is its manifestation at "the elimination of afflictions," the unconditioned of the imperturbable and the cessation of perception and feeling are its manifestations in "deep absorption," and cessation-not-through-discrimination is its manifestation at "the absence of conditions." The colors are real (other-dependently existent), but white light is the source (the perfectly accomplished nature).
 
 The *Saṃdhinirmocana*'s teaching here comes full circle: "the equal suchness of all dharmas"—not only "suchness unconditioned" is suchness, but the nature of all dharmas (including the first five unconditioned dharmas) is the same suchness, equal and without differentiation. The six unconditioned dharmas are not six different "things" but the same suchness manifesting in six different contexts.
-
-The *Saṃdhinirmocana*'s account of the relation among the three natures is the most concise statement: "Upon the other-dependent characteristic, with the absence of grasping at the thoroughly imagined characteristic as condition, the perfectly accomplished characteristic can be known." Without leaving the other-dependent, remove the thoroughly imagined, and the perfectly accomplished appears of itself.
-
-This is why suchness is "unconditioned because, at all times and forever, the dharma-nature of dharmas abides"—it is not that practice makes suchness begin to exist; suchness has always abided, and practice only removes what covers it.
-
-The ten suchnesses realized on the ten grounds are likewise not ten different suchnesses: the all-pervading suchness, the supreme suchness, the suchness of the excellent outflow...what is realized on each ground is the same suchness revealed at a deeper level. The "all-pervading suchness"—"no dharma is without it"—confirms from the very first ground that the essence of suchness is to pervade all places.
 
 ✅ Core thesis: Suchness unconditioned is the core of the six unconditioned dharmas—the first five are provisionally established meanings upon suchness; suchness is the sole real nature of consciousness.
 
@@ -683,6 +675,8 @@ Having unified the six unconditioned dharmas under the axis of suchness, we must
 
 "Revealed by the two emptinesses"—these four characters are pivotal. Suchness is not an object that can be "found"; it is "revealed" through "emptiness" (the removal of the thoroughly imagined). You cannot "seize" suchness, but you can remove what obscures it (the two self-grasping), and suchness naturally becomes manifest.
 
+The twofold exclusion in fascicle 9 of the *Cheng Weishi Lun* confirms this once more: the real nature of consciousness-only = excluding the false (not the thoroughly imagined) + excluding the conventional (not the other-dependent) = the perfectly accomplished nature = suchness.
+
 But suchness is not a world sealed off from conditioned dharmas. The *Cheng Weishi Lun*'s most profound teaching is: transformation of the basis does not mean departing from the other-dependent to find the perfectly accomplished; it means turning away from the thoroughly imagined "upon" the other-dependent and turning toward the perfectly accomplished "within" the other-dependent. The three natures are three dimensions of the same dharma:
 
 In a flower—the flower is a dependently arisen composite (other-dependent); grasping it as an independently real "my flower" is the thoroughly imagined; the nature of the flower is suchness (perfectly accomplished).
@@ -690,6 +684,12 @@ In a flower—the flower is a dependently arisen composite (other-dependent); gr
 In an affliction—the affliction is dependently arisen (other-dependent); grasping it as "the real 'I' suffering" is the thoroughly imagined; the nature of the affliction is also suchness (perfectly accomplished).
 
 In every dharma of the Hundred Dharmas—every dharma is a dependently arisen conditioned dharma; every dharma can be subject to false superimposition by the thoroughly imagined; and the real nature of every dharma is suchness.
+
+The *Saṃdhinirmocana*'s account of the relation among the three natures is the most concise statement: "Upon the other-dependent characteristic, with the absence of grasping at the thoroughly imagined characteristic as condition, the perfectly accomplished characteristic can be known." Without leaving the other-dependent, remove the thoroughly imagined, and the perfectly accomplished appears of itself.
+
+This is why suchness is "unconditioned because, at all times and forever, the dharma-nature of dharmas abides"—it is not that practice makes suchness begin to exist; suchness has always abided, and practice only removes what covers it.
+
+The ten suchnesses realized on the ten grounds are likewise not ten different suchnesses: the all-pervading suchness, the supreme suchness, the suchness of the excellent outflow...what is realized on each ground is the same suchness revealed at a deeper level. The "all-pervading suchness"—"no dharma is without it"—confirms from the very first ground that the essence of suchness is to pervade all places.
 
 ### 3.8 The Complete Arc of the Five Categories — From Consciousness to Suchness
 

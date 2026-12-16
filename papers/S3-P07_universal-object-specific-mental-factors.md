@@ -238,13 +238,13 @@ The place of mindfulness, concentration, and wisdom among the object-specific fa
 
 Mindfulness faculty, concentration faculty, wisdom faculty — these three as "faculties" are foundational powers of the bodhisattva path, cultivated in reliance on renunciation, detachment, cessation, and relinquishment. The "Departing from the World" chapter reveals still more directly what mindfulness and concentration mean in bodhisattva practice:
 
-> "Delighting in right mindfulness, because the mind is not scattered; delighting in wisdom, because it discriminates all dharmas… delighting in the gates of samādhi, because through one gate of samādhi one enters all gates of samādhi."[^34]
+> "Delighting in right mindfulness, because the mind is not distracted; delighting in wisdom, because it discriminates all dharmas… delighting in the gates of samādhi, because through one gate of samādhi one enters all gates of samādhi."[^34]
 
-Right mindfulness keeps the mind from scattering, wisdom enables discernment of all dharmas, samādhi enables one gate to open all gates. The same chapter adds:
+Right mindfulness keeps the mind from distraction, wisdom enables discernment of all dharmas, samādhi enables one gate to open all gates. The same chapter adds:
 
-> "Mindfulness and wisdom follow awakening without ever scattering… Right mindfulness observes, taming one's own emotions, guarding others' intentions."[^35]
+> "Mindfulness and wisdom follow awakening without ever being distracted… Right mindfulness observes, taming one's own emotions, guarding others' intentions."[^35]
 
-"Mindfulness and wisdom follow awakening" — mindfulness and wisdom always turn in step with awareness, never scattering. "Taming one's own emotions" is the self-benefit function of mindfulness, concentration, and wisdom; "guarding others' intentions" is the other-benefit manifestation of the bodhisattva vow. The object-specific factors of mindfulness, concentration, and wisdom in bodhisattva practice are not merely personal meditation tools but core capacities for benefiting both self and other.
+"Mindfulness and wisdom follow awakening" — mindfulness and wisdom always turn in step with awareness, never distracted. "Taming one's own emotions" is the self-benefit function of mindfulness, concentration, and wisdom; "guarding others' intentions" is the other-benefit manifestation of the bodhisattva vow. The object-specific factors of mindfulness, concentration, and wisdom in bodhisattva practice are not merely personal meditation tools but core capacities for benefiting both self and other.
 
 #### 2.9 Laṅkāvatāra Sūtra: Five Dharmas and Three Self-Natures — The Deep Structure of Perception and Wisdom
 
@@ -284,7 +284,7 @@ Perception: "Taking images of objects as its nature; designating various names a
 
 Volition: "Causing the mind to act as its nature; deploying the mind toward wholesome and other categories as its function — because it can apprehend the aspects of proper causes and the like, driving one's own mind to create what is wholesome and so forth."[^44]
 
-The treatise concludes: "Since these five belong to the omnipresent category, they definitely associate with the storehouse consciousness; their omnipresent character will be explained at length later."[^45]
+The treatise concludes: "Since these five belong to the omnipresent category, they definitely associate with the store consciousness; their omnipresent character will be explained at length later."[^45]
 
 #### 2.11 Cheng Weishi Lun, Fascicle 5: Object-Specific Definitions, Four Universalities, and Specific-Object Arising
 
@@ -489,7 +489,7 @@ Volition operates in three phases (though logically structured, they co-arise si
 
 **Activating volition** — putting the decision into action. After the decision, activating volition drives the body (walking toward the bakery) or speech (telling the clerk "I'd like one").
 
-These are not three different mental factors but three functional aspects of the single factor of volition. As discussed in S3-P05, "in activating body and speech, it alone is supreme; projecting and completing, it draws the pull of karmic force"[^85] refers precisely to the capacity of the sixth consciousness's volition to set bodily and verbal karma in motion — among the eight consciousnesses, only the mind-consciousness's volition can complete the full karmic process of deliberation→decision→activation. The Buddha's teaching that "mental action is weightiest"[^86] receives precise theoretical support: mental karma (deliberative and decisive volition) is the root of bodily and verbal karma: first comes the mind's decision, and only then the actions of body and speech. "Mind is the root of dharmas; mind is chief, mind is the driver" — the volition mental factor is precisely that power which "drives" everything.
+These are not three different mental factors but three functional aspects of the single factor of volition. As discussed in S3-P05, "in activating body and speech, it alone is supreme; projecting and completing, it draws the pull of karmic force"[^85] refers precisely to the capacity of the sixth consciousness's volition to set bodily and verbal karma in motion — among the eight consciousnesses, only the mental consciousness's volition can complete the full karmic process of deliberation→decision→activation. The Buddha's teaching that "mental action is weightiest"[^86] receives precise theoretical support: mental karma (deliberative and decisive volition) is the root of bodily and verbal karma: first comes the mind's decision, and only then the actions of body and speech. "Mind is the root of dharmas; mind is chief, mind is the driver" — the volition mental factor is precisely that power which "drives" everything.
 
 ### 3.2 The Five Object-Specifics: The On-Demand Steering Wheel
 
@@ -543,7 +543,7 @@ Three key terms:
 
 **Clearly remembering without forgetting** — this is not ordinary memory (that is perception's function among the omnipresent factors) but "clear and lucid maintaining." Perception's image-taking is present-moment identification; mindfulness's clear remembering is the stable retention of what has been previously learned. "Right mindfulness" in practice means exactly this: when meditating on the breath, "the breath" is a previously experienced object (you have already learned how to observe it), and mindfulness's function is to keep the mind steadily on this object without letting it slip away.
 
-**Serving as the basis for concentration** — mindfulness is the basis for concentration. "Because it can lead to concentration" — mindfulness holds the object, the mind does not scatter, and concentration can be established. This is a clear causal chain: previous experience (having the seed of an object) → mindfulness arises (clear, unforgetting) → concentration is established (mind focused, not scattered) → wisdom develops (discernment within concentration). The four are linked; the sequential order of practice is here.
+**Serving as the basis for concentration** — mindfulness is the basis for concentration. "Because it can lead to concentration" — mindfulness holds the object, the mind is not distracted, and concentration can be established. This is a clear causal chain: previous experience (having the seed of an object) → mindfulness arises (clear, unforgetting) → concentration is established (mind focused, not scattered) → wisdom develops (discernment within concentration). The four are linked; the sequential order of practice is here.
 
 #### 3.2.5 Concentration: The Yogācāra Position of Calm — One-Pointedness of Mind
 
@@ -868,9 +868,9 @@ Lazarus, R. S., and S. Folkman. *Stress, Appraisal, and Coping*. New York: Sprin
 
 [^33]: 華嚴經 *Avataṃsaka Sūtra* (80) fasc. 36: Ten Grounds, fourth ground — mindfulness, concentration, and wisdom faculties in the thirty-seven factors. T10, No. 0279.
 
-[^34]: 華嚴經 *Avataṃsaka Sūtra* (80) fasc. 54: 「樂正念心不散亂故」 "Delighting in right mindfulness because the mind is not scattered." T10, No. 0279.
+[^34]: 華嚴經 *Avataṃsaka Sūtra* (80) fasc. 54: 「樂正念心不散亂故」 "Delighting in right mindfulness because the mind is not distracted." T10, No. 0279.
 
-[^35]: 華嚴經 *Avataṃsaka Sūtra* (80) fasc. 58: 「念慧隨覺未曾散亂……正念觀察，調伏己情，守護他意」 "Mindfulness and wisdom follow awakening without scattering… taming one's own emotions, guarding others' intentions." T10, No. 0279.
+[^35]: 華嚴經 *Avataṃsaka Sūtra* (80) fasc. 58: 「念慧隨覺未曾散亂……正念觀察，調伏己情，守護他意」 "Mindfulness and wisdom follow awakening without ever being distracted… taming one's own emotions, guarding others' intentions." T10, No. 0279.
 
 [^36]: 大乘入楞伽經 *Laṅkāvatāra Sūtra* fasc. 5: Definition of the five dharmas and their relationship to self-natures. T16, No. 0672.
 
