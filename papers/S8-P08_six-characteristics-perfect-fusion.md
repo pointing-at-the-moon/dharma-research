@@ -571,7 +571,7 @@ The sentence "first-aspiration-equals-enlightenment" carries a serious risk of m
 
 The key to correcting this misreading is: **"first-aspiration-equals-enlightenment" is not a declaration of personal achievement; it is the event of perfect fusion of the six characteristics in the *dharmadhātu*'s dependent origination**. The sentence does not say "this person aroused the aspirational mind and so became a buddha"; it says "under the structure of the perfect fusion of the six characteristics in the *dharmadhātu*'s dependent origination, the event of arousing the aspirational mind itself possesses the entire structure of the event of full enlightenment." The person who arouses the mind is not a buddha *because* "she aroused the mind"; she shares the same structure with the event of full enlightenment because "the action of her arousal participates in the perfect fusion of the six characteristics in the *dharmadhātu*'s dependent origination." The emphasis is not on "her," but on "the structure of the event."
 
-§V.❌4 will, on the basis of this corrective, address the cheapening of "first-aspiration-equals-enlightenment" directly. The present sub-section gives only the preview.
+§V.❌4 will, on the basis of this corrective, address the cheapening of "first-aspiration-equals-enlightenment" directly. The present sub-section only sketches it.
 
 ---
 ## IV. Cross-Series Articulations
@@ -618,7 +618,7 @@ But this entry is not a "leaving Yogācāra." Once the S3 reader has entered Hua
 
 ### 4.2 Articulation with S8-P05 *Faith-Completion Subsumption*: A Two-Voice Reading of "First-Aspiration-Equals-Enlightenment"
 
-§3.6 has already given the present paper's *structural-face* commitment to Fazang's culminating sentence and has previewed S8-P05's *positional-face* commitment. The present sub-section closes the coordination of the two papers in a single table:
+§3.6 has already given the present paper's *structural-face* commitment to Fazang's culminating sentence and has pointed to S8-P05's *positional-face* commitment. The present sub-section closes the coordination of the two papers in a single table:
 
 | Paper | Same citation | Face committed | Core exposition |
 |---|---|---|---|
@@ -710,7 +710,7 @@ This paper carries five points of likely failure with respect to the six-charact
 
 *Second*, **understand the sentence from the angle of "event" rather than "individual"** (§3.6.4). "First-aspiration-equals-enlightenment" does not say "this person aroused the mind and so became a buddha"; it says "under the structure of perfect fusion of the six characteristics in the *dharmadhātu*'s dependent origination, the event of arousing the aspirational mind itself possesses the entire structure of the event of full enlightenment." The person is not a buddha *because* "she aroused the mind"; she shares the same structure with the event of full enlightenment because "the action of her arousal participates in the perfect fusion of the six characteristics in the *dharmadhātu*'s dependent origination." The emphasis is not on "her," but on "the structure of the event."
 
-*Third*, **the "buddha-in-practice rather than buddha-in-position" distinction** (shared with S8-P05). The Huayan school carries an important position-doctrine concept: the bodhisattva at the faith-completion stage is a "buddha-in-practice" (in the sense of "practicing the buddha-path, she is a buddha"), not a "buddha-in-position" (in the sense of having reached the buddha-position). "First-aspiration-equals-enlightenment" speaks of the *buddha-in-practice*, not the *buddha-in-position*—the action of arousing the mind is already a buddha-action (buddha-in-practice), but this does not imply that the person has arrived at the buddha-position (buddha-in-position). This distinction is formally argued in S8-P05; the present sub-section gives only the preview.
+*Third*, **the "buddha-in-practice rather than buddha-in-position" distinction** (shared with S8-P05). The Huayan school carries an important position-doctrine concept: the bodhisattva at the faith-completion stage is a "buddha-in-practice" (in the sense of "practicing the buddha-path, she is a buddha"), not a "buddha-in-position" (in the sense of having reached the buddha-position). "First-aspiration-equals-enlightenment" speaks of the *buddha-in-practice*, not the *buddha-in-position*—the action of arousing the mind is already a buddha-action (buddha-in-practice), but this does not imply that the person has arrived at the buddha-position (buddha-in-position). This distinction is formally argued in S8-P05; the present sub-section only sketches it.
 
 ### ❌5 The "Six Characteristics = *Trisvabhāva*" Unification Claim
 
@@ -800,7 +800,7 @@ When you can let the six characteristics open simultaneously at the instant of o
 
 This conversion is not a denial of temporal practice—daily liturgy, long-term accumulation, gradual deepening, all of these still have meaning. But their meaning is not "the accumulation of quantity"; it is "the increasing fluency with which each present moment opens the six characteristics simultaneously." When your offering of homage moves from "thinking of the buddha-image while joining your palms" to "the simultaneous co-presence of the six characteristics at the instant of joined palms," your practice rises from the *behavioral layer* to the *dharma-realm layer*—precisely what S8-P11 stated in its introduction as "the same physical action, with the inner structure of time, space, and agency transforming from linear to interfusing."
 
-### 7.3 Preview of S8-P07 *Sāgaramudrā-Samādhi*
+### 7.3 Toward S8-P07 *Sāgaramudrā-Samādhi*
 
 The present paper is the first paper of the "basic instrument" stage of the S8 series. The next paper, S8-P07, unfolds "Vow 7, *Requesting the Buddhas to Abide in the World* × *Establishment of Subtle Mutual Containment*"—using Chengguan's "tenfold gloss on the *sāgaramudrā*" as its principal framework, treating the *sāgaramudrā-samādhi* (the ocean-seal *samādhi*) as the *samādhi* discourse on "imprinting the three times within a single thought."
 

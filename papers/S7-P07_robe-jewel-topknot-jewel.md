@@ -217,11 +217,11 @@ P07 establishes the series's most complete six-step loop so far, isomorphic with
 
 Both are six-step loops. Both move from non-knowing to knowing. Both move from static intrinsicality to dynamic actualization. But they differ in *where agency lies*: the Avalokiteśvara-loop's agency rests with the practitioner (self-reflection); the Robe-Jewel's agency rests with the encounter (the emergence of *adhipati-pratyaya*). Together they form the complete bilateral of awakening: sometimes by self-power reflexive gaze (Avalokiteśvara), sometimes by other-power encounter (Robe-Jewel); the former is an *interior loop*, the latter an *exterior loop*. The Lotus Sūtra supplies here the side that the Heart Sūtra did not unfold — awakening can begin not from inward reflection but from *being told*.
 
-### 4.2 Foreshadowing P08: The Prediction Chapters
+### 4.2 Toward P08: The Prediction Chapters
 
 The P07 articulation of "intrinsic treasure" lays the foundation for the logic of prediction in P08 (Devadatta). *Prediction presupposes intrinsic seed*: without the seed, there is nothing to predict. The Robe-Jewel answers *why prediction is possible* (because of intrinsicality); the Topknot-Jewel answers *why prediction must be given* (because intrinsicality requires a corresponding event of disclosure). P08 then addresses *who may be predicted* — including Devadatta (the extreme evildoer) and the Dragon Girl (non-human, non-male, not-adult). These cases will push the *universality* of intrinsicality to its limit. P09 (Sadāparibhūta) converts this universality into concrete practice: bow to every sentient being, because every sentient being bears a jewel in the robe.
 
-### 4.3 Preparing S8: From Star to Black Hole
+### 4.3 Toward S8: From Star to Black Hole
 
 The Lotus's "intrinsic treasure" is the necessary precondition of Huayan's *dharmadhātu-pratītyasamutpāda*. The *dharmadhātu* can be "one-is-all, all-is-one" only because each being intrinsically possesses the potential to *mutually identify* with the whole. In the Lotus this potential is called the Robe-Jewel; in the Huayan it is called *"manifesting inexhaustible ocean-lands within a single pore."* The "intrinsic–encounter" structure treated in P07 will be rearticulated in S8 as *Indra's Net* — each node intrinsically possessing the capacity to mirror every other, awaiting the corresponding arising of conditions. Without the Lotus first building the structures of *intrinsic* and *encounter*, Huayan's *inexhaustibility* would collapse into lyrical imagery without structural support.
 

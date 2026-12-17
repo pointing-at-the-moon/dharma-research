@@ -540,7 +540,7 @@ The entire cultivation of the formations-aggregate stage is contained in the fou
 - **S2-P03**, *Going Deep Inward into the Formations Aggregate (行深朝內深入行蘊)* — the prajñāpāramitā phenomenology of the *saṃskāra-skandha*; an early preparatory work for P11's formations-aggregate argument.
 - **S6-P09**, *The Ten Demons of the Vedanā Skandha: The Refinement of the Second Arrow* — the feeling-aggregate stage's "māra darkly enters the heart, causing the practitioner unawares to turn upon himself" (Jiāoguāng), the inward misjudgment of sensation, set in contrast to the reflexive misjudgment of P11.
 - **S6-P10**, *The Ten Māras of the Perception Aggregate — Craving's Mirror-Other* — the "dispatched essence to possess a person" structure of the mirror-other; the contrast and continuity for P11's "mirror-student" structure.
-- **S6-P12**, *The Ten Māras of the Consciousness Aggregate — The Final Demon-Revealing Mirror of Subtle Grasping* — the tenth māra "five present-nirvāṇa" of P11 is the entry point for P12.
+- **S6-P12**, *The Ten Snares of the Consciousness Aggregate* — the tenth māra "five present-nirvāṇa" of P11 is the entry point for P12.
 - **S5-P02**, *The Kōan-Mirror — The Reflexive Structure of "Watching the Performers"* — "watching the performers" is the reflexive structure of the sixth consciousness, and reappears at the formations-aggregate stage in a deeper form.
 
 ---
@@ -563,8 +563,8 @@ The entire cultivation of the formations-aggregate stage is contained in the fou
 | Observer's paradox (minimal analogy) | §4.1 |
 | The second arrow (P09 contrast) | §6.1 |
 | Dispatching essence to possess a person (P10 contrast) | §3.2, §6.1 |
-| Fixed-nature *śrāvaka* / *pratyekabuddha* (P12 forecast) | §6.2 |
-| One Buddha Vehicle of *Lotus* (S7 forecast) | §6.2 |
+| Fixed-nature *śrāvaka* / *pratyekabuddha* (P12) | §6.2 |
+| One Buddha Vehicle of *Lotus* (S7) | §6.2 |
 
 ---
 

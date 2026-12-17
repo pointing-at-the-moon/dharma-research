@@ -548,7 +548,7 @@ The phenomenological pairing of "ten cravings → ten mirror-others" is the pape
 
 Zǐxuán cuts to the bone in eight characters: ***cuì lì àixīn, lìng qí jīngmiào, gù tān shànqiǎo*** (淬利愛心，令其精妙，故貪善巧) — *he tempers and sharpens his loving-mind, making it subtle and refined; therefore he craves expedient skill*. The source of the ten perception-aggregate māras is not some external demon but the result of the practitioner's own loving-mind being sharpened by deep meditation. The previous "errant cogitations" (the feeling-aggregate māras) have been overcome — but what arises after their overcoming is not love-lessness but *tempered love*: love processed by meditation into a sharper, subtler, more target-precise form.
 
-### 6.2 Foreshadowing P11 — From Mirror-Teacher to Mirror-Student
+### 6.2 Toward P11 — From Mirror-Teacher to Mirror-Student
 
 Zǐxuán's critical adjudication — "while the perception aggregate is not yet exhausted, external māras are still drawn in; now that the perception aggregate is exhausted and the formations aggregate is laid bare, [the practitioner] generates errant views regarding his perceived objects, grasping these as right — and so we speak of mind-māras" — announces the structural transition that closes the perception-aggregate stage. **At the moment the perception aggregate is exhausted, the external māra exits the stage and the mind-māra enters.** The mirror-teacher disappears, but the mirror-student remains.
 
