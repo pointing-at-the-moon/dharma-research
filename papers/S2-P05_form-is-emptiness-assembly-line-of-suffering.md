@@ -243,7 +243,7 @@ Why say it twice? It is not repetition but two distinct pedagogical methods.
 "Not different" is *dismantling* (pò 破) — dismantling the mistaken cognition that form and emptiness are separate.
 "Is" is *establishing* (lì 立) — establishing the right view that form and emptiness are originally one.
 
-First dismantle, then establish. This paper calls this "double negation, double affirmation" (shuāngpò shuānglì 雙破雙立)[^16].
+First dismantle, then establish. Woncheuk's *Prajñāpāramitā-hṛdaya-sūtra Zàn* reads these four lines thus: "the first two lines state the thesis directly; the last two dispel outsiders' doubts." This paper summarises that thesis-then-dispelling structure as "double negation, double affirmation" (shuāngpò shuānglì 雙破雙立)[^16].
 
 "Form is emptiness": The table before you — its conditioned assembly of wood, nails, and a craftsman's skill — its very functioning is the manifestation of emptiness-nature. It is not that behind the table there is an "emptiness"; the table's very conditioned nature is emptiness.
 
@@ -430,7 +430,7 @@ The next time you pick up your smartphone, try observing: are you seeing the sma
 
 [^15]: *Madhyama Āgama* 《中阿含經》, translated by Gautama Saṅghadeva, Taishō vol. 1, No. 0026, fascicle 21. The analogy of a chicken feather and sinew placed in fire.
 
-[^16]: Woncheuk, *Prajñāpāramitā-hṛdaya-sūtra Zàn* 《般若波羅蜜多心經贊》, Taishō vol. 33, No. 1711, fascicle 1. Following Dharmapāla's interpretation of the four lines, mapping the three natures onto the four lines on form and emptiness. "Not different" functions as apophasis (negating separation); "is" functions as cataphasis (affirming identity) — which this paper, taking the two together, calls "double negation, double affirmation."
+[^16]: Woncheuk, *Prajñāpāramitā-hṛdaya-sūtra Zàn* 《般若波羅蜜多心經贊》, Taishō vol. 33, No. 1711, fascicle 1, 0545b02–b05: 「今依三性以釋四句，於四句中，初之二句標宗正說，後之二句遣外疑情。『色不異空』者，標俗不異真；『空不異色』者，標真不異俗。」 ("Now, on the basis of the three natures, I explain the four lines: of the four, the first two state the thesis directly, the last two dispel outsiders' doubts. 'Form is not different from emptiness' states that the conventional is not different from the ultimate; 'emptiness is not different from form' states that the ultimate is not different from the conventional.") Woncheuk then sets out the readings of Bhāviveka and Dharmapāla (from 0545b08); the Dharmapāla reading (from 0545c08) maps the three natures onto the four lines on form and emptiness. "Not different" functions as apophasis (negating separation); "is" functions as cataphasis (affirming identity). "Double negation, double affirmation" is this paper's own summary of that thesis-then-dispelling structure, not Woncheuk's term.
 
 [^17]: *Saṃyukta Āgama* 《雜阿含經》, translated by Guṇabhadra, Taishō vol. 2, No. 0099, fascicle 3, sūtra 63. Imputing a self → not separating from "mine" → entering the sense faculties → contact → suffering and pleasure.
 
