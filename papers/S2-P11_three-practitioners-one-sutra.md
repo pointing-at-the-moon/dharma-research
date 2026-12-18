@@ -526,7 +526,7 @@ Vygotsky, Lev S. *Mind in Society: The Development of Higher Psychological Proce
 [^40]: See note [^9].
 [^41]: See note [^10].
 [^42]: *Youzan*, fasc. 2: "Ordinary beings have deviant wisdom — hence 'right' awakening; śrāvakas have partial wisdom — hence 'equal'; bodhisattvas have incomplete wisdom — hence again 'right'; only the Buddha has perfect realization and alone bears the complete name." *Taishō* vol. 33, no. 1710.
-[^43]: Fazang's *Brief Commentary*, fasc. 1. Fazang's interpretation of "all Buddhas of the three times relying on prajñā": "no other path, only this single gate." *Taishō* vol. 33, no. 1712.
+[^43]: Fazang's *Brief Commentary*, fasc. 1. Fazang's gloss on "all Buddhas of the three times rely on prajñāpāramitā": 「謂三世諸佛更無異路，唯此一門，故云『依般若波羅蜜多故』也。」 ("That is, the Buddhas of the three times have no other path, only this single gate; hence it says 'relying on prajñāpāramitā.'") *Taishō* vol. 33, no. 1712, 0554c03–c04.
 [^44]: *Mahāprajñāpāramitāśāstra*, fasc. 34. Prajñā governs the five pāramitās; the five pāramitās without prajñā are merely conditioned merit that cannot progress toward bodhi. *Taishō* vol. 25, no. 1509.
 [^45]: *Mahāprajñāpāramitāśāstra*, fasc. 40: "Buddhas are called 'the unequalled'; prajñāpāramitā gives birth to the Buddhas; therefore it is called 'the unequalled-equalling pāramitā.'" *Taishō* vol. 25, no. 1509.
 [^46]: Fazang's *Brief Commentary*, fasc. 1. Twofold division: "Explicit speech generates wisdom-understanding and extinguishes the affliction-obstruction; secret speech, through recitation, generates merit and extinguishes the karmic-offense-obstruction. To extinguish the two obstructions and accomplish the two adornments, these two sections are taught." *Taishō* vol. 33, no. 1712.
@@ -534,7 +534,7 @@ Vygotsky, Lev S. *Mind in Society: The Development of Higher Psychological Proce
 [^48]: *Vajracchedikā-śāstra* (Bodhiruci trans.), fasc. 2 (0787a13–15), treatise text cited and commented on in the *Vajracchedikā-ṭīkā*, fasc. 5 (0832b26–28): "The merit of giving those precious treasures is a cause of affliction-stained [karma], because it can bring about affliction-laden results." Mark-grasping merit is conditioned. *Taishō* vol. 25, nos. 1511, 1512.
 [^49]: Vygotsky, Lev S. *Mind in Society: The Development of Higher Psychological Processes*. Ed. Michael Cole et al. Cambridge, MA: Harvard University Press, 1978. Chapter 6, "Interaction between Learning and Development." ZPD theory and the scaffolding concept.
 [^50]: *Mahāyānasaṃgrahabhāṣya* (Paramārtha trans.), fasc. 3: "Right hearing means hearing with focused reverence and without distortion." *Taishō* vol. 31, no. 1595.
-[^51]: *Youzan*, fasc. 2. Citing Maitreya's verse on the ten dharma practices: "Copying, making offerings, giving to others, listening, reading, retaining, correctly expounding, chanting, reflecting, cultivating." *Taishō* vol. 33, no. 1710.
+[^51]: *Youzan*, fasc. 2. Citing Maitreya's verse on the ten dharma practices (謂書寫供養，施他聽披讀，受持正開演，諷誦及思修): "Copying, making offerings, giving to others, listening, reading, retaining, correctly expounding, chanting, reflecting, cultivating." *Taishō* vol. 33, no. 1710, 0542b05–b08.
 
 ---
 
